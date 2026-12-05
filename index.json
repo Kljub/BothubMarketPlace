@@ -13,9 +13,16 @@
       "version": "1.1.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_aichat-1.1.0/plugin_aichat-1.1.0.zip",
       "sha256": "ec150a3be4607d4b6a9054a606b183106a8d03aa185b2742258a662e31272d02",
-      "size": 11577,
+      "size": 11577
+    },
+    {
+      "id": "plugin_aichat",
+      "version": "1.2.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_aichat-1.2.0/plugin_aichat-1.2.0.zip",
+      "sha256": "92d33b7cdf4dcc112f876625e38db211169638e6ddfc6407fbcf30f0cd496a77",
+      "size": 11584,
       "name": "AI Chat",
-      "description": "Chat with an AI (OpenAI, Anthropic, Groq, NVIDIA, Ollama or any OpenAI-compatible server): /ask, an event that answers mentions, conversation memory, persona prompts, optional web search.",
+      "description": "Chat with an AI (OpenAI, Anthropic, Groq, NVIDIA, Ollama or any OpenAI-compatible server): /ai ask, an event that answers mentions, conversation memory, persona prompts, optional web search.",
       "developer": {
         "name": "BotHub"
       },
@@ -50,7 +57,14 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_amp-1.0.0/plugin_amp-1.0.0.zip",
       "sha256": "245599a579a65eb90f65532a9c2daceef0e4450a020d42ed7f9985071790be3f",
-      "size": 33005,
+      "size": 33005
+    },
+    {
+      "id": "plugin_amp",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_amp-1.1.0/plugin_amp-1.1.0.zip",
+      "sha256": "43981546d136ee6d3cfd760d04e966499d66ce66d693558566fc15aa3fcf9efd",
+      "size": 32991,
       "name": "AMP Game Servers",
       "description": "AMP (CubeCoders) in Discord: log in with a button, list your game servers with state and players, start, stop and restart them, take backups, change settings and create new servers from deployment templates.",
       "developer": {
@@ -100,7 +114,14 @@
       "version": "1.2.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_anisearch-1.2.0/plugin_anisearch-1.2.0.zip",
       "sha256": "e8548b2089d62a3b53c0aca574bfad91dc7204254b07ce314cfcc89ead103b2b",
-      "size": 21125,
+      "size": 21125
+    },
+    {
+      "id": "plugin_anisearch",
+      "version": "1.3.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_anisearch-1.3.0/plugin_anisearch-1.3.0.zip",
+      "sha256": "2680148d167b10b259958282bd10db7bf65962f3d9c76667aa74d3a4ae04a510",
+      "size": 21117,
       "name": "AniSearch",
       "description": "Anime and manga search on AniList, plus new-episode notices for tracked anime.",
       "developer": {
@@ -153,9 +174,16 @@
       "version": "1.2.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_arcenciel-1.2.0/plugin_arcenciel-1.2.0.zip",
       "sha256": "836182aaa3ff3b43d5ffa4c8ebaa6f57dfd750b99a259573ed96fc00853b290d",
-      "size": 23105,
+      "size": 23105
+    },
+    {
+      "id": "plugin_arcenciel",
+      "version": "1.3.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_arcenciel-1.3.0/plugin_arcenciel-1.3.0.zip",
+      "sha256": "51edd418351e8030ff992f35b0ac72a0621a93da1bd32cdbfca304d735e3085c",
+      "size": 23111,
       "name": "ArcEnCiel",
-      "description": "AI images from arcenciel.io in Discord: /imagine, /img2img, /autotag and /arc-models.",
+      "description": "AI images from arcenciel.io in Discord: /arc imagine, /arc img2img, /arc autotag and /arc models.",
       "developer": {
         "name": "BotHub"
       },
@@ -190,6 +218,13 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_botlife-1.0.0/plugin_botlife-1.0.0.zip",
       "sha256": "abb3c6f6bc487cf2f5d91a00b753e89f688b8bf6a94bcc5cd7767c7052b6e31a",
+      "size": 45037
+    },
+    {
+      "id": "plugin_botlife",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_botlife-1.1.0/plugin_botlife-1.1.0.zip",
+      "sha256": "47976524fc57a32efa31782cd93d065414ad7c7e5689026db9259a8a425fba90",
       "size": 45037,
       "name": "BotLife",
       "description": "A life simulator like BitLife: be born, grow up, study, work, fall in love, buy houses, break the law and die, year by year in a private panel. Continue as your child.",
@@ -228,7 +263,14 @@
       "version": "1.1.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_casino-1.1.0/plugin_casino-1.1.0.zip",
       "sha256": "3f568c8d59fc4859c6f6afe122d7a5b8b5340b9f412cd7e8dfac5cf01adaacae",
-      "size": 18516,
+      "size": 18516
+    },
+    {
+      "id": "plugin_casino",
+      "version": "1.2.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_casino-1.2.0/plugin_casino-1.2.0.zip",
+      "sha256": "3d1e77a9c9cc050829086cb90c8f6ccc688a421f440dd751b9251232adc25897",
+      "size": 18537,
       "name": "Casino",
       "description": "Coinflip, dice, slots, roulette and blackjack with bets from the Economy module; the payout rate (RTP) is set per bot.",
       "developer": {
@@ -261,9 +303,16 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_cooldowns-1.0.0/plugin_cooldowns-1.0.0.zip",
       "sha256": "be230fd61bd4d2103c0da56ca3b1cfd82c5732f7fc03e589e9df11be20f8006a",
-      "size": 9332,
+      "size": 9332
+    },
+    {
+      "id": "plugin_cooldowns",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_cooldowns-1.1.0/plugin_cooldowns-1.1.0.zip",
+      "sha256": "b402a79497cde760b5941fd713cbf6500fe8a242d89944dcf37785a437a06f3a",
+      "size": 9355,
       "name": "Cooldown Reminders",
-      "description": "Members start a reminder for a cooldown (/cooldown daily) and get a message when it is over.",
+      "description": "Members start a reminder for a cooldown (/cooldown start daily) and get a message when it is over.",
       "developer": {
         "name": "BotHub"
       },
@@ -307,9 +356,16 @@
       "version": "1.2.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_criminal-1.2.0/plugin_criminal-1.2.0.zip",
       "sha256": "766a77415458358033c0460000ca403b0067af15140873d05a69fc02a1a176f3",
-      "size": 12515,
+      "size": 12515
+    },
+    {
+      "id": "plugin_criminal",
+      "version": "1.3.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_criminal-1.3.0/plugin_criminal-1.3.0.zip",
+      "sha256": "a576c3a3d705a3a4823ca8f44883c9cf706ae335d0d19804bf7e79fad9f6b58e",
+      "size": 12547,
       "name": "Criminal",
-      "description": "/steal: rob another member's wallet; /rob-bank: a crew robs a member's bank. Chances, loot, fines and cooldowns per bot; balances from the Economy module.",
+      "description": "/crime steal: rob another member's wallet; /crime rob-bank: a crew robs a member's bank. Chances, loot, fines and cooldowns per bot; balances from the Economy module.",
       "developer": {
         "name": "BotHub"
       },
@@ -366,6 +422,37 @@
         "events": 0,
         "services": 1,
         "nodes": 1,
+        "dashboard": 1
+      },
+      "voice": false
+    },
+    {
+      "id": "plugin_deadlock",
+      "version": "1.0.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_deadlock-1.0.0/plugin_deadlock-1.0.0.zip",
+      "sha256": "ed46998a12f822fa95ff53f7af7b2c7c8a1ecabb5ec8c336d3a967f8c909862e",
+      "size": 24265,
+      "name": "Deadlock Tracker",
+      "description": "Stats of Valve's Deadlock: members link up to 5 Steam accounts, then /deadlock stats shows rank, win rate, KDA and top heroes, /deadlock matches the recent matches and /deadlock leaderboard the server by rank (deadlock-api.com, no API key).",
+      "developer": {
+        "name": "BotHub"
+      },
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "icon": "🎯",
+      "category": "fun",
+      "sdk": {
+        "version": 1,
+        "permissions": [
+          "storage",
+          "http.outbound",
+          "discord.interactions.reply"
+        ]
+      },
+      "layers": {
+        "commands": 5,
+        "events": 0,
+        "services": 0,
+        "nodes": 4,
         "dashboard": 1
       },
       "voice": false
@@ -445,9 +532,16 @@
       "version": "1.2.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_forge-1.2.0/plugin_forge-1.2.0.zip",
       "sha256": "f96db3e5829b4d30edc4ed064a4739018efe04905cd1b23bfb75787560506087",
-      "size": 18863,
+      "size": 18863
+    },
+    {
+      "id": "plugin_forge",
+      "version": "1.3.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_forge-1.3.0/plugin_forge-1.3.0.zip",
+      "sha256": "6a6aeab54b84478734528d6b1656ef36c7e161b30ed46eb43787c1af11eed906",
+      "size": 18856,
       "name": "Stable Diffusion Forge",
-      "description": "AI images from your own Stable Diffusion WebUI Forge server in Discord: /forge-imagine and /forge-img2img with upscale and regenerate buttons.",
+      "description": "AI images from your own Stable Diffusion WebUI Forge server in Discord: /forge imagine and /forge img2img with upscale and regenerate buttons.",
       "developer": {
         "name": "BotHub"
       },
@@ -484,7 +578,14 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_forms-1.0.0/plugin_forms-1.0.0.zip",
       "sha256": "b6e92d169421c46fd1601c8fc6316474e32e22cdbbe4eb60861c85cf77d79beb",
-      "size": 11204,
+      "size": 11204
+    },
+    {
+      "id": "plugin_forms",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_forms-1.1.0/plugin_forms-1.1.0.zip",
+      "sha256": "142ff03c606aeb3cd23a395b896e2e5679f726298b2172a458a9d6e4d39354ef",
+      "size": 11216,
       "name": "Forms",
       "description": "Your own questions for members: a button opens the form, the answers arrive in a channel of your server, to accept or decline.",
       "developer": {
@@ -519,9 +620,16 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_globalbans-1.0.0/plugin_globalbans-1.0.0.zip",
       "sha256": "68764213feeea750567bc6a5537de75383f7d331ca1082fd738689575f186a63",
-      "size": 10917,
+      "size": 10917
+    },
+    {
+      "id": "plugin_globalbans",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_globalbans-1.1.0/plugin_globalbans-1.1.0.zip",
+      "sha256": "f4391db25abe4c45e79ba09d902d075f4acb243faf336b3f3d61a3899b3f6bb9",
+      "size": 10953,
       "name": "Global Bans",
-      "description": "A member banned on one server is banned on every server of the bot too; unbans can follow. /globalban and /globalunban by hand.",
+      "description": "A member banned on one server is banned on every server of the bot too; unbans can follow. /globalban add and /globalban remove by hand.",
       "developer": {
         "name": "BotHub"
       },
@@ -554,7 +662,14 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_jellyfin-1.0.0/plugin_jellyfin-1.0.0.zip",
       "sha256": "59bd6c9a3352564f1951ca73791c42d1937fc0db4c0e380258f9ec7db3174a13",
-      "size": 46301,
+      "size": 46301
+    },
+    {
+      "id": "plugin_jellyfin",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_jellyfin-1.1.0/plugin_jellyfin-1.1.0.zip",
+      "sha256": "840df58b50fc084c5a997bfc25a27ec2097d4d07ac6a5737719821b10c0cd46d",
+      "size": 46285,
       "name": "Jellyfin",
       "description": "Jellyfin for Discord: library search with posters, now playing, random picks, recommendations, Jellyseerr requests, account linking with Quick Connect and a role, favorites, music in voice, and new-content notices.",
       "developer": {
@@ -606,7 +721,14 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_lootcraft-1.0.0/plugin_lootcraft-1.0.0.zip",
       "sha256": "147b35aec960d018dc29b3b4090c5c882fb32a6e63f5fc98cd8e9e424fc29019",
-      "size": 17043,
+      "size": 17043
+    },
+    {
+      "id": "plugin_lootcraft",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_lootcraft-1.1.0/plugin_lootcraft-1.1.0.zip",
+      "sha256": "a0caeb8baa9336a3c60b01a8b6edfc40b7a28e81ca5ee7e759bb31ecb2d6eab3",
+      "size": 17079,
       "name": "Loot & Craft",
       "description": "Mine ores, coal and gems, smelt ores into bars, craft items and sell them for Economy money. Items, drops and recipes can be changed per bot.",
       "developer": {
@@ -692,7 +814,14 @@
       "version": "1.2.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_minigames-1.2.0/plugin_minigames-1.2.0.zip",
       "sha256": "7aa7ebd205a8ada16a689f4668e6ac4d384272d283d2e13b218298bc7e277b12",
-      "size": 54627,
+      "size": 54627
+    },
+    {
+      "id": "plugin_minigames",
+      "version": "1.3.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_minigames-1.3.0/plugin_minigames-1.3.0.zip",
+      "sha256": "e03affb9ae57a8fd07b58dbeae981093ec23a89ff5e4ff2d3ef59e3e3fdc5245",
+      "size": 54722,
       "name": "Minigames",
       "description": "Dice duels, 5 dice, higher or lower, scratch cards, double or steal, mastermind, hangman, match pairs (memory), lights out, 2048, Connect 4, chess, trivia, begging and fishing. Bets and rewards use the Economy module.",
       "developer": {
@@ -727,7 +856,14 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_musicquiz-1.0.0/plugin_musicquiz-1.0.0.zip",
       "sha256": "d9fc3ba3959518d8d4a0d3d143085d8ab66649ed7efc5b5d23b7d217f5097eed",
-      "size": 21926,
+      "size": 21926
+    },
+    {
+      "id": "plugin_musicquiz",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_musicquiz-1.1.0/plugin_musicquiz-1.1.0.zip",
+      "sha256": "06180a8c8102e7f6da1cd3e13af34a51038eff921cc77b15e07d2e991a7d58da",
+      "size": 21934,
       "name": "Music Quiz",
       "description": "Guess the song: 30 second clips play in the voice channel, members pick the right title or artist with buttons. Charts, genres, decades or any Deezer playlist, points and a server leaderboard.",
       "developer": {
@@ -762,7 +898,14 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_patreon-1.0.0/plugin_patreon-1.0.0.zip",
       "sha256": "dbdcd986dd0aa4b7c571db7441be0764c0cdc4396223329fe957835833bcae4b",
-      "size": 17508,
+      "size": 17508
+    },
+    {
+      "id": "plugin_patreon",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_patreon-1.1.0/plugin_patreon-1.1.0.zip",
+      "sha256": "019a5133b458f165c642e340bf96747a7beb64d362f0593b9bd238da13f75940",
+      "size": 17514,
       "name": "Patreon Linking",
       "description": "Patreon tiers become Discord roles: patrons who connected Discord in Patreon get the role of their tier on every server of the bot, automatically and without signing in again. Sync every few minutes plus webhooks, a role for former patrons, announcements of new patrons.",
       "developer": {
@@ -850,7 +993,14 @@
       "version": "1.7.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_plex-1.7.0/plugin_plex-1.7.0.zip",
       "sha256": "0998dc43e5bdedd7c1a763e1fb3ed79c3e884ceda68518abac5d851713a18341",
-      "size": 44990,
+      "size": 44990
+    },
+    {
+      "id": "plugin_plex",
+      "version": "1.8.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_plex-1.8.0/plugin_plex-1.8.0.zip",
+      "sha256": "fbe5487b9cf2721bd84fa97f67158419fd0c14b763b5797759fd4850792aa229",
+      "size": 44963,
       "name": "Plex",
       "description": "Plex for Discord: library search, now playing, random picks, recommendations, Overseerr requests, account linking with a role, and new-content notices.",
       "developer": {
@@ -936,9 +1086,16 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_profile-1.0.0/plugin_profile-1.0.0.zip",
       "sha256": "a38c141b46acf4baf65c87cc53478cc4a063a7a4461835146df55e4c504f1680",
-      "size": 9496,
+      "size": 9496
+    },
+    {
+      "id": "plugin_profile",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_profile-1.1.0/plugin_profile-1.1.0.zip",
+      "sha256": "2bf1721d4cdb5b8563317d0ce8a9b95cea659494441aba6a611331cac31e3f3d",
+      "size": 9504,
       "name": "Profile",
-      "description": "Profile cards for members: about me, pronouns, hobbies and favorites with /profile and /profile-edit.",
+      "description": "Profile cards for members: about me, pronouns, hobbies and favorites with /profile show and /profile edit.",
       "developer": {
         "name": "BotHub"
       },
@@ -968,7 +1125,14 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_riotstats-1.0.0/plugin_riotstats-1.0.0.zip",
       "sha256": "c73c04e9898812b2282ac0e5f2eb80b3b654f94ff1466190fa8385691b7e9f05",
-      "size": 48705,
+      "size": 48705
+    },
+    {
+      "id": "plugin_riotstats",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_riotstats-1.1.0/plugin_riotstats-1.1.0.zip",
+      "sha256": "68dd370f1c4f31332431dc7ccee57e6e8769fa820f73df53410502c74bffb2a2",
+      "size": 48751,
       "name": "Riot Games Stats Tracker",
       "description": "Stats of Riot games: Valorant, League of Legends, TFT and Legends of Runeterra. Ranks, recent matches, linked members, a tracker for new matches and rank changes, server leaderboards.",
       "developer": {
@@ -1006,9 +1170,16 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_robloxverify-1.0.0/plugin_robloxverify-1.0.0.zip",
       "sha256": "c0a5d10e5232c72b2b6b32d9cd283f5c98a74a42bc13a9266844862d05fa4b7e",
-      "size": 22505,
+      "size": 22505
+    },
+    {
+      "id": "plugin_robloxverify",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_robloxverify-1.1.0/plugin_robloxverify-1.1.0.zip",
+      "sha256": "2d8f9d8a7deac89b89919de78ae2659ac025c2b30b2e9c3f11aea6408b1982d8",
+      "size": 22494,
       "name": "Roblox Verification",
-      "description": "Roblox account verification: members prove their account with a phrase in their Roblox profile and get a verified role, roles by group rank (rank binds) and game passes, and their Roblox name as nickname. /roblox-profile shows any Roblox profile.",
+      "description": "Roblox account verification: members prove their account with a phrase in their Roblox profile and get a verified role, roles by group rank (rank binds) and game passes, and their Roblox name as nickname. /roblox profile shows any Roblox profile.",
       "developer": {
         "name": "BotHub"
       },
@@ -1045,9 +1216,16 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_rps-1.0.0/plugin_rps-1.0.0.zip",
       "sha256": "813e0a3138728eb40d289cc4986f41cb744d00853a17b876bc2cc69f6bc266a8",
-      "size": 11032,
+      "size": 11032
+    },
+    {
+      "id": "plugin_rps",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_rps-1.1.0/plugin_rps-1.1.0.zip",
+      "sha256": "f5060c38aae1347473f38b4e9a82fa38406a2a420d68ac3ca047c03bb4581e3f",
+      "size": 11059,
       "name": "Rock Paper Scissors",
-      "description": "Rock, paper, scissors against the bot (/rps) or as a duel (/rps-duel), with optional bets from the Economy module.",
+      "description": "Rock, paper, scissors against the bot (/rps play) or as a duel (/rps duel), with optional bets from the Economy module.",
       "developer": {
         "name": "BotHub"
       },
@@ -1122,9 +1300,16 @@
       "version": "1.1.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_soundboard-1.1.0/plugin_soundboard-1.1.0.zip",
       "sha256": "1efe56940140769d258630ba8fac31d51e9b1a76a2a52261abafa8f866311d95",
-      "size": 15700,
+      "size": 15700
+    },
+    {
+      "id": "plugin_soundboard",
+      "version": "1.2.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_soundboard-1.2.0/plugin_soundboard-1.2.0.zip",
+      "sha256": "94712b3a2712cbb129d1afe12272ea44f8dbdbd5a97ba9417342e7b3d14b6a70",
+      "size": 15712,
       "name": "Soundboard",
-      "description": "Sound clips members play in their voice channel: a panel with a button per sound, /soundboard-play, uploads with /soundboard-add.",
+      "description": "Sound clips members play in their voice channel: a panel with a button per sound, /soundboard play, uploads with /soundboard add.",
       "developer": {
         "name": "BotHub"
       },
@@ -1165,9 +1350,16 @@
       "version": "1.1.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_staffactivity-1.1.0/plugin_staffactivity-1.1.0.zip",
       "sha256": "9dcc978c8daf93b701062959bfc736cdac1ff728c490220a1eb6a674d8730717",
-      "size": 12494,
+      "size": 12494
+    },
+    {
+      "id": "plugin_staffactivity",
+      "version": "1.2.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_staffactivity-1.2.0/plugin_staffactivity-1.2.0.zip",
+      "sha256": "43bed89a266eccbb2e26605e915f9165442db92ede28e9651801bb2bfd09aaf7",
+      "size": 12488,
       "name": "Staff Activity",
-      "description": "Who of the staff is on duty right now: /duty-on, /duty-idle and /duty-off, shown on a live status board (green, yellow, red) by team. Bots of a team show their Discord status.",
+      "description": "Who of the staff is on duty right now: /duty on, /duty idle and /duty off, shown on a live status board (green, yellow, red) by team. Bots of a team show their Discord status.",
       "developer": {
         "name": "BotHub"
       },
@@ -1207,9 +1399,16 @@
       "version": "1.1.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_steamcalc-1.1.0/plugin_steamcalc-1.1.0.zip",
       "sha256": "cf2bf19270f95ba01077b536b8ae2fbfce781d5a4f3cad5ed3d05431d803694a",
-      "size": 19075,
+      "size": 19075
+    },
+    {
+      "id": "plugin_steamcalc",
+      "version": "1.2.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_steamcalc-1.2.0/plugin_steamcalc-1.2.0.zip",
+      "sha256": "a2e41a212ac5df876e71af6d05fdebc30ef870dfa7f884252f9000bde7e10e5d",
+      "size": 19067,
       "name": "Steam Calc & Stats",
-      "description": "What a Steam account is worth (/steam-calc), Steam profiles (/steam-profile) and achievements (/steam-achievements, tracker posting new unlocks).",
+      "description": "What a Steam account is worth (/steam calc), Steam profiles (/steam profile) and achievements (/steam achievements, tracker posting new unlocks).",
       "developer": {
         "name": "BotHub"
       },
@@ -1283,7 +1482,14 @@
       "version": "1.1.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_stocks-1.1.0/plugin_stocks-1.1.0.zip",
       "sha256": "1a1a10a65cba95179404fae9623ee28ad084471afb22e0f909455f1623cba42f",
-      "size": 14285,
+      "size": 14285
+    },
+    {
+      "id": "plugin_stocks",
+      "version": "1.2.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_stocks-1.2.0/plugin_stocks-1.2.0.zip",
+      "sha256": "a0a6b8f8f3f2820f5af70abd53edb50bb8b233f973c220f2de1a1eeca4299967",
+      "size": 14294,
       "name": "Stock Market",
       "description": "A fictional stock market per server: prices move every interval, members buy and sell shares with Economy money; a live price board in a channel of your choice.",
       "developer": {
@@ -1318,7 +1524,14 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_tempattachments-1.0.0/plugin_tempattachments-1.0.0.zip",
       "sha256": "e633b1825db504c2a0666662ba2f71aedbffd61758ff21d6d25c151e81de4571",
-      "size": 14992,
+      "size": 14992
+    },
+    {
+      "id": "plugin_tempattachments",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_tempattachments-1.1.0/plugin_tempattachments-1.1.0.zip",
+      "sha256": "8df1621859e559375e0f11cd976d64093c2cad93834e00ccaa353fa675414b97",
+      "size": 15005,
       "name": "Temp Attachments",
       "description": "Files or texts behind an access button: password, start and end date, max. uses, once per member and role limits.",
       "developer": {
@@ -1545,7 +1758,14 @@
       "version": "1.2.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_websitestatus-1.2.0/plugin_websitestatus-1.2.0.zip",
       "sha256": "c9cd630eeedf4680936b77bfc6fb9bbdbda076a32d974e9bf5281367f31db952",
-      "size": 29082,
+      "size": 29082
+    },
+    {
+      "id": "plugin_websitestatus",
+      "version": "1.3.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_websitestatus-1.3.0/plugin_websitestatus-1.3.0.zip",
+      "sha256": "2de461c67042edc7cb3145bb493262841adb97145900325265d64ce1c604dca2",
+      "size": 29045,
       "name": "Website Status Check",
       "description": "Watches websites, cloud services, platforms and game servers (AWS, Google Cloud, Azure, Cloudflare, Discord, GitHub, PlayStation, Xbox, Minecraft, Steam …): a status board in a channel and alerts when something goes down.",
       "developer": {
@@ -1638,9 +1858,16 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_work-1.0.0/plugin_work-1.0.0.zip",
       "sha256": "f56b386266857a0b27fea82eeb1b0795a6c16eed4f3f5b156e1f68d442c80b3c",
-      "size": 11086,
+      "size": 11086
+    },
+    {
+      "id": "plugin_work",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_work-1.1.0/plugin_work-1.1.0.zip",
+      "sha256": "4b5942b43e656d2650a73047b93ac0a600fae3bffd50f3fdf9fb5d0163f6f1f4",
+      "size": 11098,
       "name": "Work",
-      "description": "A job system: the bot owner sets jobs with pay range and cooldown; members take one (/job-accept), earn with /work and quit with /job-leave. Pay goes to the Economy module.",
+      "description": "A job system: the bot owner sets jobs with pay range and cooldown; members take one (/job accept), earn with /job work and quit with /job leave. Pay goes to the Economy module.",
       "developer": {
         "name": "BotHub"
       },
