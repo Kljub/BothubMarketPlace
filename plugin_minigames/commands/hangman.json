@@ -1,5 +1,5 @@
 {
-  "name": "hangman",
+  "name": "minigame hangman",
   "description": "Play a game of hangman",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "hangman",
+          "command_name": "minigame hangman",
           "description": "Play a game of hangman"
         },
         "position": {

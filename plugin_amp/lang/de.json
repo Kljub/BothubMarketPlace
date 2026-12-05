@@ -93,6 +93,6 @@
   "plugin.plugin_amp.setting.managers_hint": "Anmelden, starten, stoppen, neu starten, Backups, Einstellungen und Server erstellen. Server auflisten und ihre Info sehen darf jeder.",
   "plugin.plugin_amp.setting.instances": "Spieleserver, die Discord sehen darf",
   "plugin.plugin_amp.setting.instances_hint": "Wird nach der Anmeldung und alle 15 Minuten aus AMP geladen. Hake bis zu 25 an; die Option „server“ der Commands listet sie. Keiner angehakt: alle sind sichtbar.",
-  "plugin.plugin_amp.setting.templates": "Vorlagen für /amp-create",
+  "plugin.plugin_amp.setting.templates": "Vorlagen für /amp create",
   "plugin.plugin_amp.setting.templates_hint": "Deployment-Vorlagen des AMP-Controllers (AMP-Editionen mit Vorlagen). Keine angehakt: Server erstellen ist aus."
 }

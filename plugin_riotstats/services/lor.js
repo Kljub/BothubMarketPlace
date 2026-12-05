@@ -1,5 +1,5 @@
 // Service "lor": Legends of Runeterra matches (requests through
-// services/riot.js). The API has no ranks below Master, so /lor shows the
+// services/riot.js). The API has no ranks below Master, so /riot lor shows the
 // last matches: win rate, regions, game modes.
 import { riotId } from './henrik.js';
 import { t } from './i18n.js';

@@ -1,5 +1,5 @@
 {
-  "name": "anisearch-manga",
+  "name": "anisearch manga",
   "description": "Searches a manga on AniList",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "anisearch-manga",
+          "command_name": "anisearch manga",
           "description": "Searches a manga on AniList"
         },
         "position": {

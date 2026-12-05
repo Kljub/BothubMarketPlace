@@ -1,5 +1,5 @@
 {
-  "name": "imagine",
+  "name": "arc imagine",
   "description": "Generates an image from a prompt (Arc en Ciel)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "imagine",
+          "command_name": "arc imagine",
           "description": "Generates an image from a prompt (Arc en Ciel)"
         },
         "position": {

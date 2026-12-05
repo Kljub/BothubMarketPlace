@@ -1,5 +1,5 @@
 {
-  "name": "amp-backup",
+  "name": "amp backup",
   "description": "Take a backup of a game server (managers)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "amp-backup",
+          "command_name": "amp backup",
           "description": "Take a backup of a game server (managers)"
         },
         "position": {

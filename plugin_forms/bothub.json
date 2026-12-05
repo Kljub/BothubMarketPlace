@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_forms",
   "name": "Forms",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Your own questions for members: a button opens the form, the answers arrive in a channel of your server, to accept or decline.",
   "developer": {
     "name": "BotHub"

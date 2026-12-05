@@ -1,5 +1,5 @@
 // Service "tasks" ("scheduler"): bothub.json "services.tasks".
-//   link_poll (every 1m): finishes the plex.tv logins of /plex-link, gives
+//   link_poll (every 1m): finishes the plex.tv logins of /plex link, gives
 //   the linked role and tells the member by DM.
 //   library_options (every 30m): the "Server:Library" list of the settings.
 import { pollLinks } from './accounts.js';

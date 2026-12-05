@@ -1,5 +1,5 @@
 {
-  "name": "plex-link",
+  "name": "plex link",
   "description": "Links your Plex account",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "plex-link",
+          "command_name": "plex link",
           "description": "Links your Plex account",
           "hide_replies": true
         },

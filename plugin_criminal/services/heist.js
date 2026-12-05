@@ -1,4 +1,4 @@
-// /rob-bank: a team robs a member's bank. The leader opens a lobby, others
+// /crime rob-bank: a team robs a member's bank. The leader opens a lobby, others
 // join with a button; at "heist_min_crew" members the leader starts. Chance
 // grows by 5 % per member above the minimum (max. 90 %). Success: a share of
 // the victim's bank (capped) is split evenly into the crew's wallets

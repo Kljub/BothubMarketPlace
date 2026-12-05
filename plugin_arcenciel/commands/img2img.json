@@ -1,5 +1,5 @@
 {
-  "name": "img2img",
+  "name": "arc img2img",
   "description": "Generates a new image from your image and a prompt (Arc en Ciel)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "img2img",
+          "command_name": "arc img2img",
           "description": "Generates a new image from your image and a prompt (Arc en Ciel)"
         },
         "position": {

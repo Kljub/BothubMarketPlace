@@ -3,7 +3,7 @@
   "id": "plugin_deadlock",
   "name": "Deadlock Tracker",
   "version": "1.0.0",
-  "description": "Stats of Valve's Deadlock: members link up to 5 Steam accounts, then /deadlock-stats shows rank, win rate, KDA and top heroes, /deadlock-matches the recent matches and /deadlock-leaderboard the server by rank (deadlock-api.com, no API key).",
+  "description": "Stats of Valve's Deadlock: members link up to 5 Steam accounts, then /deadlock stats shows rank, win rate, KDA and top heroes, /deadlock matches the recent matches and /deadlock leaderboard the server by rank (deadlock-api.com, no API key).",
   "developer": {
     "name": "BotHub"
   },

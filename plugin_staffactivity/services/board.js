@@ -1,7 +1,7 @@
 // Service "board": the duty status of the staff and the live board.
 //
 // Status per member: on (green), idle (yellow), off (red), set with
-// /duty-on, /duty-idle, /duty-off (an optional note). Teams come from the
+// /duty on, /duty idle, /duty off (an optional note). Teams come from the
 // settings (name + role); a member shows in every team whose role they
 // have. With "show_off" members of a team role without a status show as
 // off. The board is one message in the board channel, edited on every

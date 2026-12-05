@@ -5,7 +5,7 @@ the bot too.
 
 - **Automatic:** every ban (or only bans on the source servers you list)
   spreads to all servers of the bot, except the ones you leave out.
-- **By hand:** `/globalban <user> [reason]` and `/globalunban <user>` (need
+- **By hand:** `/globalban add <user> [reason]` and `/globalban remove <user>` (need
   Ban Members).
 - **Unbans follow** (optional): unbanning a globally banned user on a source
   server unbans them everywhere.

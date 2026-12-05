@@ -1,7 +1,7 @@
 // Service "forms": the forms of the settings page, their questions, the
 // panel with the button, the modal and the answers.
 //
-// A form (settings "forms"): name (what /form and the button use), title,
+// A form (settings "forms"): name (what /form open and the button use), title,
 // questions (one per line, at most 5; "(long)" at the end gives a big text
 // box, "(optional)" makes it optional), answers channel, text and button of
 // the panel, review (Accept / Decline buttons), role on accept, once (one

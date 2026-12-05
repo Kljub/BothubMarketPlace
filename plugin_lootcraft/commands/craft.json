@@ -1,5 +1,5 @@
 {
-  "name": "craft",
+  "name": "loot craft",
   "description": "Crafts items from bars and materials",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "craft",
+          "command_name": "loot craft",
           "description": "Crafts items from bars and materials"
         },
         "position": {

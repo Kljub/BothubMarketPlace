@@ -1,6 +1,6 @@
 {
   "plugin.plugin_rps.name": "Schere, Stein, Papier",
-  "plugin.plugin_rps.description": "Schere, Stein, Papier gegen den Bot (/rps) oder als Duell (/rps-duel), mit optionalem Einsatz aus dem Economy-Modul.",
+  "plugin.plugin_rps.description": "Schere, Stein, Papier gegen den Bot (/rps play) oder als Duell (/rps duel), mit optionalem Einsatz aus dem Economy-Modul.",
   "plugin.plugin_rps.setting.currency": "Name der Währung",
   "plugin.plugin_rps.setting.currency_hint": "Wie in den Antworten gezeigt (die Guthaben kommen aus dem Economy-Modul).",
   "plugin.plugin_rps.setting.max_bet": "Höchster Einsatz",

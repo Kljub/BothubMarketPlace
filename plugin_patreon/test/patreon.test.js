@@ -98,7 +98,7 @@ test('full sync over pages: roles by tier and amount, no announcement on the fir
   assert.deepEqual(ctx.sent.map((s) => s.message.content), [`🎉 <@${CLEO}> is now a patron (Silver)! Thank you!`]);
 });
 
-test('/patreon shows the pledge; webhook updates one patron at once; joining gives roles back', async () => {
+test('/patreon status shows the pledge; webhook updates one patron at once; joining gives roles back', async () => {
   const state = { members: [m('p1', { discord: ANN, tiers: ['t1'], cents: 1000, name: 'Ann' })] };
   const ctx = ctxWith(state, { language: 'de' });
   await runAll(ctx);
@@ -127,7 +127,7 @@ test('/patreon shows the pledge; webhook updates one patron at once; joining giv
   assert.deepEqual(roles(ctx, 'member.addRole').sort(), [`${BEN}>${GOLD}`, `${BEN}>${PATRON}`, `${BEN}>${SILVER}`].sort());
 });
 
-test('missing token: /patreon-sync explains it', async () => {
+test('missing token: /patreon sync explains it', async () => {
   const ctx = ctxWith({ members: [] }, {}, {});
   const out = await runBlock(plugin, 'sync_now', ctx, { interaction: 'i' });
   assert.equal(out.port, 'failed');

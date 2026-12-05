@@ -174,7 +174,7 @@ export async function verify(ctx, guild, discordId, input) {
   return { text: t(L, 'verify.done', { display: p.displayName, name: p.name, roles: list ? t(L, 'verify.roles', { list }) : '' }), linked: true, link };
 }
 
-/** /roblox-unlink: the link goes, the roles of every server too. */
+/** /roblox unlink: the link goes, the roles of every server too. */
 export async function unlink(ctx, discordId) {
   const link = await linkOf(ctx, discordId);
   if (!link) return false;

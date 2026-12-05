@@ -1,5 +1,5 @@
 {
-  "name": "roblox-update",
+  "name": "roblox update",
   "description": "Update the Roblox roles of a member (rank binds, game passes)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "roblox-update",
+          "command_name": "roblox update",
           "description": "Update the Roblox roles of a member (rank binds, game passes)"
         },
         "position": {

@@ -1,5 +1,5 @@
 {
-  "name": "patreon",
+  "name": "patreon status",
   "description": "Shows your Patreon pledge (or a member's) and its roles",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "patreon",
+          "command_name": "patreon status",
           "description": "Shows your Patreon pledge (or a member's) and its roles"
         },
         "position": {

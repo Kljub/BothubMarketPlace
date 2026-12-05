@@ -1,4 +1,4 @@
-// Trivia: /trivia posts a question with four answers (Open Trivia Database,
+// Trivia: /minigame trivia posts a question with four answers (Open Trivia Database,
 // opentdb.com; a few built-in questions when it cannot be reached). Every
 // member may answer once; the first right answer wins "trivia_reward"
 // (once per "trivia_cooldown_minutes"). Unanswered questions end after two

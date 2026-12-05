@@ -1,5 +1,5 @@
 // Service "reports": user reports like Downdetector, inside the server.
-// Members report a website or service with /sitereport; when at least
+// Members report a website or service with /site report; when at least
 // "report_threshold" members did so within "report_window" minutes, the
 // next check shows it as a warning (even when its check is green), with
 // the number of reports. One report per member and entry per window.

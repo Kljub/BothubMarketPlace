@@ -1,5 +1,5 @@
 {
-  "name": "arc-models",
+  "name": "arc models",
   "description": "Shows the Arc en Ciel models and lets you pick yours",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "arc-models",
+          "command_name": "arc models",
           "description": "Shows the Arc en Ciel models and lets you pick yours"
         },
         "position": {

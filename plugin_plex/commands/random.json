@@ -1,5 +1,5 @@
 {
-  "name": "plex-random",
+  "name": "plex random",
   "description": "A random title from Plex",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "plex-random",
+          "command_name": "plex random",
           "description": "A random title from Plex",
           "hide_replies": false,
           "visibility_option": "visibility"

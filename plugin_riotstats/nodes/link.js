@@ -1,4 +1,4 @@
-// Node plugin.plugin_riotstats.link (/riot-link, /riot-unlink): a member
+// Node plugin.plugin_riotstats.link (/riot link, /riot unlink): a member
 // links their Riot ID on this server (for the game commands without a name,
 // the leaderboard and the tracker) or removes the link. One Riot ID serves
 // every Riot game.

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_minigames",
   "name": "Minigames",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Dice duels, 5 dice, higher or lower, scratch cards, double or steal, mastermind, hangman, match pairs (memory), lights out, 2048, Connect 4, chess, trivia, begging and fishing. Bets and rewards use the Economy module.",
   "developer": {
     "name": "BotHub"

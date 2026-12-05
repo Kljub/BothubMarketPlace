@@ -31,7 +31,7 @@ test('questions: max 5, long and optional marks', () => {
   ]);
 });
 
-test('/form-panel posts the button; the button opens the modal', async () => {
+test('/form panel posts the button; the button opens the modal', async () => {
   const ctx = ctxWith();
   const out = await runBlock(plugin, 'panel', ctx, { config: { name: 'APPLY' }, vars: { 'server.id': GUILD, 'channel.id': HERE } });
   assert.equal(out.port, 'next');

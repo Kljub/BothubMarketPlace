@@ -1,5 +1,5 @@
 {
-  "name": "deadlock-unlink",
+  "name": "deadlock unlink",
   "description": "Remove a linked Steam account (empty: all)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "deadlock-unlink",
+          "command_name": "deadlock unlink",
           "description": "Remove a linked Steam account (empty: all)"
         },
         "position": {

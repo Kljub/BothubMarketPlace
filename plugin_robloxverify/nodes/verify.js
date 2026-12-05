@@ -1,4 +1,4 @@
-// Node plugin.plugin_robloxverify.verify: /roblox-verify [username]. Step 1
+// Node plugin.plugin_robloxverify.verify: /roblox verify [username]. Step 1
 // gives a phrase for the Roblox profile, step 2 (button "Done" or the
 // command again) checks it and gives the roles. Ports "replied", "next"
 // (linked), "pending" (waiting for the phrase), "failed".

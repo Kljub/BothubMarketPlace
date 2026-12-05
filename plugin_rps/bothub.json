@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "plugin_rps",
   "name": "Rock Paper Scissors",
-  "version": "1.0.0",
-  "description": "Rock, paper, scissors against the bot (/rps) or as a duel (/rps-duel), with optional bets from the Economy module.",
+  "version": "1.1.0",
+  "description": "Rock, paper, scissors against the bot (/rps play) or as a duel (/rps duel), with optional bets from the Economy module.",
   "developer": {
     "name": "BotHub"
   },

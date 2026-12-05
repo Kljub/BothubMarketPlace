@@ -4,10 +4,10 @@ A fictional stock market per server: prices move every interval, members buy and
 
 ## Commands
 
-- `/stocks`: Shows the stock market with prices and changes
-- `/stock-buy`: Buys shares of a stock
-- `/stock-sell`: Sells shares of a stock
-- `/portfolio`: Shows your shares and their worth
+- `/stocks market`: Shows the stock market with prices and changes
+- `/stocks buy`: Buys shares of a stock
+- `/stocks sell`: Sells shares of a stock
+- `/stocks portfolio`: Shows your shares and their worth
 
 ## Price board
 

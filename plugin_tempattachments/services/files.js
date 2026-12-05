@@ -42,7 +42,7 @@ export async function save(ctx, f) {
 
 export async function create(ctx, f) {
   const ids = await readJson(ctx, 'ids', []);
-  if (ids.length >= MAX_FILES) throw new Error(`At most ${MAX_FILES} temporary files; delete old ones with /tempfile-delete.`);
+  if (ids.length >= MAX_FILES) throw new Error(`At most ${MAX_FILES} temporary files; delete old ones with /tempfile delete.`);
   await save(ctx, f);
   await ctx.storage.set(`n:${f.guild}:${key(f.name)}`, f.id);
   await writeJson(ctx, 'ids', [...ids, f.id]);

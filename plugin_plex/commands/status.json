@@ -1,5 +1,5 @@
 {
-  "name": "plex-status",
+  "name": "plex status",
   "description": "Shows the state of the Plex server",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "plex-status",
+          "command_name": "plex status",
           "description": "Shows the state of the Plex server",
           "hide_replies": true,
           "visibility_option": "visibility"

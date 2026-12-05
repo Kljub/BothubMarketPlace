@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "plugin_robloxverify",
   "name": "Roblox Verification",
-  "version": "1.0.0",
-  "description": "Roblox account verification: members prove their account with a phrase in their Roblox profile and get a verified role, roles by group rank (rank binds) and game passes, and their Roblox name as nickname. /roblox-profile shows any Roblox profile.",
+  "version": "1.1.0",
+  "description": "Roblox account verification: members prove their account with a phrase in their Roblox profile and get a verified role, roles by group rank (rank binds) and game passes, and their Roblox name as nickname. /roblox profile shows any Roblox profile.",
   "developer": {
     "name": "BotHub"
   },

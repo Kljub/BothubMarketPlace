@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_lootcraft",
   "name": "Loot & Craft",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Mine ores, coal and gems, smelt ores into bars, craft items and sell them for Economy money. Items, drops and recipes can be changed per bot.",
   "developer": {
     "name": "BotHub"

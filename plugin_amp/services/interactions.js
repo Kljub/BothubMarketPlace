@@ -2,7 +2,7 @@
 // login modal ("ampl"), plus the login panel and the dropdown lists of the
 // settings page.
 //   amp  data "login" / "logout"           login panel
-//        data "<action>:<instance id>"     buttons under /amp-info
+//        data "<action>:<instance id>"     buttons under /amp info
 //   ampl fields user, password, code       Core/Login
 import { AmpError, instances, login, loginOf, logout, templates } from './amp.js';
 import { lang, t } from './i18n.js';

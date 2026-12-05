@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_riotstats",
   "name": "Riot Games Stats Tracker",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Stats of Riot games: Valorant, League of Legends, TFT and Legends of Runeterra. Ranks, recent matches, linked members, a tracker for new matches and rank changes, server leaderboards.",
   "developer": {
     "name": "BotHub"

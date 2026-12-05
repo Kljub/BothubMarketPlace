@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_amp",
   "name": "AMP Game Servers",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "AMP (CubeCoders) in Discord: log in with a button, list your game servers with state and players, start, stop and restart them, take backups, change settings and create new servers from deployment templates.",
   "developer": {
     "name": "BotHub"

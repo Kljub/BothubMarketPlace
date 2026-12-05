@@ -1,6 +1,6 @@
 // Jobs: the bot owner lists them on the settings page (name, key, emoji,
-// pay range, cooldown); members take one with /job-accept, earn with /work
-// and quit with /job-leave. A member's job: storage "emp:<guild>:<user>" =
+// pay range, cooldown); members take one with /job accept, earn with /job work
+// and quit with /job leave. A member's job: storage "emp:<guild>:<user>" =
 // { job, last }.
 import { money } from './econ.js';
 import { readJson, setting, writeJson } from './util.js';
@@ -30,7 +30,7 @@ export async function list(ctx, { interaction }) {
   const all = jobs(ctx);
   if (!all.length) return answer(ctx, interaction, false, 'ℹ️ No jobs yet: the bot owner adds them on the plugin page.');
   const lines = all.map((j) => `${j.emoji} **${j.name}** (\`${j.key}\`) · ${money(ctx, j.min)}–${money(ctx, j.max)} · every ${duration(j.cooldown)}${j.description ? `\n　${j.description}` : ''}`);
-  return answer(ctx, interaction, true, { embeds: [{ color: '#5865f2', title: '💼 Jobs', description: `${lines.join('\n')}\n\nTake one with /job-accept.` }] }, String(all.length));
+  return answer(ctx, interaction, true, { embeds: [{ color: '#5865f2', title: '💼 Jobs', description: `${lines.join('\n')}\n\nTake one with /job accept.` }] }, String(all.length));
 }
 
 export async function accept(ctx, { config, vars, interaction }) {
@@ -38,11 +38,11 @@ export async function accept(ctx, { config, vars, interaction }) {
   const user = vars['user.id'];
   if (!guild || !user) return answer(ctx, interaction, false, '❌ Only on a server.');
   const job = findJob(ctx, config.job);
-  if (!job) return answer(ctx, interaction, false, '❌ Unknown job. See /job-list.');
+  if (!job) return answer(ctx, interaction, false, '❌ Unknown job. See /job list.');
   const emp = await readJson(ctx, `emp:${guild}:${user}`, null);
   if (emp?.job === job.key) return answer(ctx, interaction, false, `ℹ️ You already work as ${job.emoji} **${job.name}**.`);
   await writeJson(ctx, `emp:${guild}:${user}`, { job: job.key, last: 0 });
-  return answer(ctx, interaction, true, `✅ You work as ${job.emoji} **${job.name}** now. Earn with /work.`, job.key);
+  return answer(ctx, interaction, true, `✅ You work as ${job.emoji} **${job.name}** now. Earn with /job work.`, job.key);
 }
 
 export async function leave(ctx, { vars, interaction }) {
@@ -59,7 +59,7 @@ export async function work(ctx, { vars, interaction }, rng = Math.random) {
   if (!guild || !user) return answer(ctx, interaction, false, '❌ Only on a server.');
   const emp = await readJson(ctx, `emp:${guild}:${user}`, null);
   const job = emp && findJob(ctx, emp.job);
-  if (!job) return answer(ctx, interaction, false, '❌ You have no job (or it was removed). Take one with /job-accept.');
+  if (!job) return answer(ctx, interaction, false, '❌ You have no job (or it was removed). Take one with /job accept.');
   const next = emp.last + job.cooldown * 60_000;
   if (Date.now() < next) return answer(ctx, interaction, false, `⏳ Your next shift starts <t:${Math.floor(next / 1000)}:R>.`);
   const pay = job.min + Math.floor(rng() * (job.max - job.min + 1));

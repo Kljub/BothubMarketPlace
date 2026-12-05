@@ -1,5 +1,5 @@
 {
-  "name": "plex-libraries",
+  "name": "plex libraries",
   "description": "Lists the Plex libraries and their IDs",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "plex-libraries",
+          "command_name": "plex libraries",
           "description": "Lists the Plex libraries and their IDs",
           "permissions": {
             "allowed_roles": [

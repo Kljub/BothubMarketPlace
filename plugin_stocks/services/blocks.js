@@ -76,13 +76,13 @@ async function answer(ctx, interaction, ok, message, result = '') {
 const who = (vars) => (vars['server.id'] && vars['user.id'] ? [vars['server.id'], vars['user.id']] : null);
 const feeOf = (ctx, n) => Math.ceil((n * int(setting(ctx, 'fee_percent', 1), 0, 50, 0)) / 100);
 
-/** The market of a server as a message (the /stocks answer and the price board). */
+/** The market of a server as a message (the /stocks market answer and the price board). */
 export async function marketMessage(ctx, guild, now = Date.now()) {
   await loadCurrency(ctx);
   const m = await market(ctx, guild, now);
   const next = (stepNow(ctx, now) + 1) * int(setting(ctx, 'update_minutes', 60), 5, 1440, 60) * 60;
   const lines = stockList(ctx).map((s) => `\`${s.symbol.padEnd(6)}\` **${s.name}** · ${money(ctx, m[s.symbol].price)} · ${change(m[s.symbol])}`);
-  return { lines, message: { embeds: [{ color: '#0ea5e9', title: '🏦 Stock market', description: `${lines.join('\n')}\n\nNext prices <t:${next}:R> · /stock-buy · /stock-sell · /portfolio` }] } };
+  return { lines, message: { embeds: [{ color: '#0ea5e9', title: '🏦 Stock market', description: `${lines.join('\n')}\n\nNext prices <t:${next}:R> · /stocks buy · /stocks sell · /stocks portfolio` }] } };
 }
 
 export async function stocks(ctx, { vars, interaction }) {
@@ -126,7 +126,7 @@ export async function buy(ctx, { config, vars, interaction }) {
   const id = who(vars);
   if (!id) return answer(ctx, interaction, false, '❌ Only on a server.');
   const s = stockList(ctx).find((x) => x.symbol === sym(config.symbol));
-  if (!s) return answer(ctx, interaction, false, '❌ Unknown stock. See /stocks.');
+  if (!s) return answer(ctx, interaction, false, '❌ Unknown stock. See /stocks market.');
   const shares = int(config.shares, 1, 1e6, 0);
   if (!shares) return answer(ctx, interaction, false, '❌ Name a number of shares from 1.');
   const price = (await market(ctx, id[0]))[s.symbol].price;
@@ -149,7 +149,7 @@ export async function sell(ctx, { config, vars, interaction }) {
   const id = who(vars);
   if (!id) return answer(ctx, interaction, false, '❌ Only on a server.');
   const s = stockList(ctx).find((x) => x.symbol === sym(config.symbol));
-  if (!s) return answer(ctx, interaction, false, '❌ Unknown stock. See /stocks.');
+  if (!s) return answer(ctx, interaction, false, '❌ Unknown stock. See /stocks market.');
   const pf = await readJson(ctx, `pf:${id[0]}:${id[1]}`, {});
   const h = pf[s.symbol];
   if (!h?.shares) return answer(ctx, interaction, false, `❌ You hold no ${s.symbol} shares.`);
@@ -174,7 +174,7 @@ export async function portfolio(ctx, { vars, interaction }) {
   const m = await market(ctx, id[0]);
   await wallet(ctx).get(...id);
   const rows = Object.entries(pf).filter(([k, h]) => m[k] && h.shares > 0);
-  if (!rows.length) return answer(ctx, interaction, true, '💼 You hold no shares. See /stocks.', '0');
+  if (!rows.length) return answer(ctx, interaction, true, '💼 You hold no shares. See /stocks market.', '0');
   let worth = 0;
   let invested = 0;
   const lines = rows.map(([k, h]) => {

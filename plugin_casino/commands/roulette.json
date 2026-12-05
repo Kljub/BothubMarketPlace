@@ -1,5 +1,5 @@
 {
-  "name": "roulette",
+  "name": "casino roulette",
   "description": "European roulette: a number (0-36) or red, black, even, odd, low, high",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "roulette",
+          "command_name": "casino roulette",
           "description": "European roulette: a number (0-36) or red, black, even, odd, low, high"
         },
         "position": {

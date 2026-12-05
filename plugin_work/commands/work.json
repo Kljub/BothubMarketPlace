@@ -1,5 +1,5 @@
 {
-  "name": "work",
+  "name": "job work",
   "description": "Works a shift of your job and earns coins",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "work",
+          "command_name": "job work",
           "description": "Works a shift of your job and earns coins"
         },
         "position": {

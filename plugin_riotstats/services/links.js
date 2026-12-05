@@ -1,4 +1,4 @@
-// Service "links": members link their Riot ID (/riot-link), per server.
+// Service "links": members link their Riot ID (/riot link), per server.
 // Storage: "l:<guild>:<user>" = { name, tag } (the Riot ID; each game finds its account),
 // "li:<guild>" = [user IDs], "lg" = [guild IDs with links].
 import { readJson, writeJson } from './storage.js';

@@ -1,6 +1,6 @@
 {
   "plugin.plugin_globalbans.name": "Global Bans",
-  "plugin.plugin_globalbans.description": "A member banned on one server is banned on every server of the bot too; unbans can follow. /globalban and /globalunban by hand.",
+  "plugin.plugin_globalbans.description": "A member banned on one server is banned on every server of the bot too; unbans can follow. /globalban add and /globalban remove by hand.",
   "plugin.plugin_globalbans.setting.sources": "Source servers (IDs)",
   "plugin.plugin_globalbans.setting.sources_hint": "Bans on these servers are spread to all others. Empty: a ban on any server of the bot counts.",
   "plugin.plugin_globalbans.setting.exclude": "Servers left out (IDs)",

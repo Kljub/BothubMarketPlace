@@ -1,5 +1,5 @@
 {
-  "name": "deadlock-leaderboard",
+  "name": "deadlock leaderboard",
   "description": "Linked members of this server by Deadlock rank",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "deadlock-leaderboard",
+          "command_name": "deadlock leaderboard",
           "description": "Linked members of this server by Deadlock rank"
         },
         "position": {

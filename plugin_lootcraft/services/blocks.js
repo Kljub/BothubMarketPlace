@@ -1,5 +1,5 @@
-// Loot & Craft: members mine (/mine, with cooldown) and find ores, coal and
-// gems; /smelt turns ores into bars, /craft turns bars into items, /sell pays
+// Loot & Craft: members mine (/loot mine, with cooldown) and find ores, coal and
+// gems; /loot smelt turns ores into bars, /loot craft turns bars into items, /loot sell pays
 // the item value into the Economy module. The bot owner can replace items,
 // drops and recipes on the settings page; empty lists use the defaults below.
 // Storage: "inv:<guild>:<user>" = { item: count }, "mine:<guild>:<user>" = last mining time.
@@ -114,7 +114,7 @@ export async function mine(ctx, { vars, interaction }, rng = Math.random) {
   await writeJson(ctx, invKey(g, u), clean(inv));
   const all = items(ctx);
   const lines = Object.entries(found).map(([k, n]) => `• ${label(all, k, n)}`);
-  return answer(ctx, interaction, true, { embeds: [{ color: '#a16207', title: '⛏️ You went mining', description: `${lines.join('\n')}\n\nSee /inventory · smelt with /smelt.` }] }, Object.entries(found).map(([k, n]) => `${k}:${n}`).join(','));
+  return answer(ctx, interaction, true, { embeds: [{ color: '#a16207', title: '⛏️ You went mining', description: `${lines.join('\n')}\n\nSee /loot inventory · smelt with /loot smelt.` }] }, Object.entries(found).map(([k, n]) => `${k}:${n}`).join(','));
 }
 
 export async function inventory(ctx, { vars, interaction }) {
@@ -123,7 +123,7 @@ export async function inventory(ctx, { vars, interaction }) {
   const inv = await readJson(ctx, invKey(...id), {});
   const all = items(ctx);
   const rows = Object.entries(inv).filter(([, n]) => n > 0).sort((a, b) => (findItem(all, b[0])?.value ?? 0) * b[1] - (findItem(all, a[0])?.value ?? 0) * a[1]);
-  if (!rows.length) return answer(ctx, interaction, true, '🎒 Your bag is empty. Start with /mine.', '0');
+  if (!rows.length) return answer(ctx, interaction, true, '🎒 Your bag is empty. Start with /loot mine.', '0');
   await wallet(ctx).get(...id); // loads the currency name
   const worth = rows.reduce((s, [k, n]) => s + (findItem(all, k)?.value ?? 0) * n, 0);
   const lines = rows.map(([k, n]) => `${label(all, k, n)}${findItem(all, k)?.value ? ` · ${money(ctx, findItem(all, k).value * n)}` : ''}`);
@@ -136,7 +136,7 @@ export async function recipes(ctx, { interaction }) {
   const rs = recipeTable(ctx);
   const smelt = rs.filter((r) => r.kind === 'smelt').map(line);
   const craft = rs.filter((r) => r.kind === 'craft').map(line);
-  const description = [smelt.length ? `**🔥 /smelt**\n${smelt.join('\n')}` : '', craft.length ? `**🛠️ /craft**\n${craft.join('\n')}` : ''].filter(Boolean).join('\n\n');
+  const description = [smelt.length ? `**🔥 /loot smelt**\n${smelt.join('\n')}` : '', craft.length ? `**🛠️ /loot craft**\n${craft.join('\n')}` : ''].filter(Boolean).join('\n\n');
   return answer(ctx, interaction, true, { embeds: [{ color: '#f97316', title: '📜 Recipes', description: description.slice(0, 4000) || 'No recipes.' }] }, String(rs.length));
 }
 
@@ -146,7 +146,7 @@ async function make(ctx, { config, vars, interaction }, kind) {
   const all = items(ctx);
   const want = findItem(all, config.item)?.key ?? keyOf(config.item);
   const recipe = recipeTable(ctx).find((r) => r.kind === kind && r.output === want);
-  if (!recipe) return answer(ctx, interaction, false, `❌ No ${kind === 'smelt' ? 'smelting' : 'crafting'} recipe for that. See /recipes.`);
+  if (!recipe) return answer(ctx, interaction, false, `❌ No ${kind === 'smelt' ? 'smelting' : 'crafting'} recipe for that. See /loot recipes.`);
   const inv = await readJson(ctx, invKey(...id), {});
   const can = maxTimes(inv, recipe);
   const asked = keyOf(config.amount) === 'all' ? can : int(config.amount, 1, 1000, 1);
@@ -171,7 +171,7 @@ export async function sell(ctx, { config, vars, interaction }) {
   const inv = await readJson(ctx, invKey(...id), {});
   const every = keyOf(config.item) === 'all';
   const chosen = every ? all.filter((i) => i.value > 0 && inv[i.key] > 0) : [findItem(all, config.item)].filter(Boolean);
-  if (!chosen.length) return answer(ctx, interaction, false, every ? '❌ You have nothing to sell.' : '❌ Unknown item. See /inventory.');
+  if (!chosen.length) return answer(ctx, interaction, false, every ? '❌ You have nothing to sell.' : '❌ Unknown item. See /loot inventory.');
   let total = 0;
   const sold = [];
   for (const it of chosen) {

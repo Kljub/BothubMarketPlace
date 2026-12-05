@@ -56,7 +56,7 @@ test('unbans follow only with sync_unban, only for global bans, without echo', a
   assert.equal(unbans(on).length, 2, 'the unban made by the plugin is not spread again');
 });
 
-test('/globalban bans everywhere, also here; big queues go on in the task', async () => {
+test('/globalban add bans everywhere, also here; big queues go on in the task', async () => {
   const ctx = ctxWith();
   const out = await runBlock(plugin, 'ban', ctx, { config: { user: `<@${BAD}>`, reason: 'raid' }, vars: { 'server.id': A, 'user.id': STAFF, 'user.name': 'mod' } });
   assert.equal(out.port, 'next');

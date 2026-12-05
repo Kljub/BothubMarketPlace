@@ -42,7 +42,7 @@ export async function removeBlock(ctx, { config, interaction }) {
 
 export async function listBlock(ctx, { interaction }) {
   const sounds = await list(ctx);
-  const text = sounds.length ? sounds.map((s) => `🔊 **${s.name}** · played ${s.plays}×`).join('\n') : 'ℹ️ No sounds yet. Add one with /soundboard-add.';
+  const text = sounds.length ? sounds.map((s) => `🔊 **${s.name}** · played ${s.plays}×`).join('\n') : 'ℹ️ No sounds yet. Add one with /soundboard add.';
   return answer(ctx, interaction, true, text);
 }
 

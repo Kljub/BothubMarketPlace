@@ -1,4 +1,4 @@
-// Service "models": /arc-models lists the checkpoints Arc en Ciel offers
+// Service "models": /arc models lists the checkpoints Arc en Ciel offers
 // (GET /options, modelDetails.checkpoints; with a search term GET
 // /models/checkpoints?q=) and lets a member pick one for their own images.
 // The pick is stored per server and member ("model:<guild>:<user>") and wins
@@ -128,7 +128,7 @@ export async function pickModel(ctx, ev, color) {
   const index = Number(ev.values?.[0]);
   const model = saved?.list[index];
   if (!saved || !model) {
-    await ctx.interaction.reply(ev.handle, '❌ This list is out of date. Run /arc-models again.', { ephemeral: true });
+    await ctx.interaction.reply(ev.handle, '❌ This list is out of date. Run /arc models again.', { ephemeral: true });
     return;
   }
   await setUserModel(ctx, ev.guildId, ev.user.id, model.name);
@@ -140,7 +140,7 @@ export async function pickModel(ctx, ev, color) {
 export async function pageModels(ctx, ev, color) {
   const saved = await savedList(ctx, ev.user.id);
   if (!saved) {
-    await ctx.interaction.reply(ev.handle, '❌ This list is out of date. Run /arc-models again.', { ephemeral: true });
+    await ctx.interaction.reply(ev.handle, '❌ This list is out of date. Run /arc models again.', { ephemeral: true });
     return;
   }
   const current = await userModel(ctx, ev.guildId, ev.user.id);

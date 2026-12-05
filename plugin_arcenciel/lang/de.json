@@ -1,6 +1,6 @@
 {
   "plugin.plugin_arcenciel.name": "ArcEnCiel",
-  "plugin.plugin_arcenciel.description": "KI-Bilder von arcenciel.io in Discord: /imagine, /img2img und /autotag.",
+  "plugin.plugin_arcenciel.description": "KI-Bilder von arcenciel.io in Discord: /arc imagine, /arc img2img und /arc autotag.",
   "plugin.plugin_arcenciel.setting.checkpoint": "Checkpoint (Modell)",
   "plugin.plugin_arcenciel.setting.checkpoint_hint": "Genauer Checkpoint-Name aus Arc en Ciel. Leer: Server-Standard.",
   "plugin.plugin_arcenciel.setting.vae": "VAE (optional)",

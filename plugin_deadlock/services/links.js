@@ -1,5 +1,5 @@
 // Service "links": members link up to 5 Steam accounts per server
-// (/deadlock-link). Storage: "a:<guild>:<user>" = [{ id, name }] (account ID
+// (/deadlock link). Storage: "a:<guild>:<user>" = [{ id, name }] (account ID
 // and Steam name at link time), "li:<guild>" = [user IDs with links].
 import { readJson, writeJson } from './storage.js';
 

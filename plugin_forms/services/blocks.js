@@ -1,4 +1,4 @@
-// The blocks behind /form and /form-panel. With a command they answer it
+// The blocks behind /form open and /form panel. With a command they answer it
 // themselves (port "replied"); in other graphs they hand on (next / failed).
 import { formByName, formsOf, panelMessage } from './forms.js';
 import { openForm } from './interactions.js';

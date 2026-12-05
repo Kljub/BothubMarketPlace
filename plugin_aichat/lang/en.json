@@ -1,6 +1,6 @@
 {
   "plugin.plugin_aichat.name": "AI Chat",
-  "plugin.plugin_aichat.description": "Chat with an AI (OpenAI, Anthropic, Groq, NVIDIA, Ollama or OpenAI-compatible): /ask, an event that answers mentions, conversation memory, persona, optional web search.",
+  "plugin.plugin_aichat.description": "Chat with an AI (OpenAI, Anthropic, Groq, NVIDIA, Ollama or OpenAI-compatible): /ai ask, an event that answers mentions, conversation memory, persona, optional web search.",
   "plugin.plugin_aichat.setting.provider": "Provider",
   "plugin.plugin_aichat.setting.provider_hint": "The key comes from Settings → API / Secrets → AI_API_KEY; Ollama and custom also need AI_URL (the server address).",
   "plugin.plugin_aichat.setting.model": "Model",

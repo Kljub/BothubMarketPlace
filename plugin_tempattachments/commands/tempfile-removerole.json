@@ -1,5 +1,5 @@
 {
-  "name": "tempfile-removerole",
+  "name": "tempfile removerole",
   "description": "Takes a role's access to a temporary file",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "tempfile-removerole",
+          "command_name": "tempfile removerole",
           "description": "Takes a role's access to a temporary file",
           "permissions": {
             "allowed_roles": [

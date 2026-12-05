@@ -12,7 +12,7 @@ const guildOf = (vars) => String(vars['server.id'] || '');
 export async function status(ctx, { config, vars }) {
   const list = await servers(ctx);
   const acc = await account(ctx, userOf(vars, config));
-  const linked = acc ? `Linked as ${acc.username}` : 'Not linked (/plex-link)';
+  const linked = acc ? `Linked as ${acc.username}` : 'Not linked (/plex link)';
   const up = list.filter((s) => s.ok);
   const lines = list.map((s) => `${s.ok ? '🟢' : '🔴'} ${s.name}${s.ok ? ` · ${s.version}` : ` · ${errorText(s)}`}`).join('\n');
   if (!up.length) return { port: 'offline', results: { '': errorText(list[0]), '.linked': linked, '.servers': lines } };

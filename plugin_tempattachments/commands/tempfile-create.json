@@ -1,5 +1,5 @@
 {
-  "name": "tempfile-create",
+  "name": "tempfile create",
   "description": "Posts a file or text members open with a button",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "tempfile-create",
+          "command_name": "tempfile create",
           "description": "Posts a file or text members open with a button",
           "permissions": {
             "allowed_roles": [

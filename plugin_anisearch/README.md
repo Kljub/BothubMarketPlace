@@ -10,11 +10,11 @@ Every command is a graph in the Custom Command Builder (copied to each bot as a 
 
 | Command | What it does |
 |---|---|
-| `/anisearch-anime title` | Embed: English and Japanese name, rating of 10, status, on air (start, end), format (type, episodes), synopsis, trailer, AniList link, age rating and genres |
-| `/anisearch-manga title` | Same for manga: published (start, end), chapters, volumes |
-| `/anisearch-track title` | Follows an anime; new episodes are announced (Manage Server) |
-| `/anisearch-untrack title` | Stops following (title or AniList ID; Manage Server) |
-| `/anisearch-tracked` | The followed anime with their IDs |
+| `/anisearch anime title` | Embed: English and Japanese name, rating of 10, status, on air (start, end), format (type, episodes), synopsis, trailer, AniList link, age rating and genres |
+| `/anisearch manga title` | Same for manga: published (start, end), chapters, volumes |
+| `/anisearch track title` | Follows an anime; new episodes are announced (Manage Server) |
+| `/anisearch untrack title` | Stops following (title or AniList ID; Manage Server) |
+| `/anisearch tracked` | The followed anime with their IDs |
 
 ## Nodes
 

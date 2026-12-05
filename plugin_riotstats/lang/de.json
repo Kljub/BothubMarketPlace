@@ -83,7 +83,7 @@
   "plugin.plugin_riotstats.setting.platform_hint": "Valorant-Ränge von PC- oder Konsolen-Spielern.",
   "plugin.plugin_riotstats.setting.platform.pc": "PC",
   "plugin.plugin_riotstats.setting.platform.console": "Konsole",
-  "plugin.plugin_riotstats.setting.matches_window": "Valorant-Matches in /valorant",
+  "plugin.plugin_riotstats.setting.matches_window": "Valorant-Matches in /riot valorant",
   "plugin.plugin_riotstats.setting.matches_window_hint": "Über wie viele letzte Competitive-Matches K/D, HS %, ADR und Siegquote gezählt werden.",
   "plugin.plugin_riotstats.setting.channel": "Tracker-Kanal",
   "plugin.plugin_riotstats.setting.channel_hint": "Wo neue Matches und Rangwechsel gepostet werden (ein gelisteter Spieler kann einen eigenen Kanal haben). Leer: keine Posts.",

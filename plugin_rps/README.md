@@ -1,8 +1,8 @@
 # Rock Paper Scissors
 
-- `/rps choice [bet]`: one round against the bot. A win pays twice the bet,
+- `/rps play choice [bet]`: one round against the bot. A win pays twice the bet,
   a tie pays it back.
-- `/rps-duel opponent [bet]`: challenges a member. The opponent accepts (or
+- `/rps duel opponent [bet]`: challenges a member. The opponent accepts (or
   declines), then both pick in the same message; each pick is confirmed
   privately, so nobody sees the other's choice. The winner gets both bets.
   Without both picks within 2 minutes the bets are paid back.

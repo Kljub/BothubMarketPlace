@@ -1,6 +1,6 @@
-// Games of luck with a bet: /5dice (one roll of five dice, paid by the
-// hand), /high-low (higher or lower than the card; every right guess raises
-// the multiplier, cash out any time) and /scratchcard (bought at a fixed
+// Games of luck with a bet: /minigame 5dice (one roll of five dice, paid by the
+// hand), /minigame high-low (higher or lower than the card; every right guess raises
+// the multiplier, cash out any time) and /minigame scratchcard (bought at a fixed
 // price; the prize is drawn at purchase, the nine fields are scratched by
 // button).
 import { betOf, money, take, wallet } from './econ.js';

@@ -21,7 +21,7 @@ tells the creator's API which Discord account belongs to a patron.
    `members:pledge:delete`.
 
 Patrons connect Discord in Patreon under Settings → Connected apps →
-Discord. `/patreon` tells members how when no pledge is found.
+Discord. `/patreon status` tells members how when no pledge is found.
 
 ## How roles are given
 
@@ -43,9 +43,9 @@ start, tier change and end.
 
 ## Commands
 
-- `/patreon [member]`: the pledge from the last sync: status, tiers, amount,
+- `/patreon status [member]`: the pledge from the last sync: status, tiers, amount,
   total support, patron since.
-- `/patreon-sync`: starts a full sync now.
+- `/patreon sync`: starts a full sync now.
 
 ## Blocks
 

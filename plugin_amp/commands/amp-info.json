@@ -1,5 +1,5 @@
 {
-  "name": "amp-info",
+  "name": "amp info",
   "description": "Show state, players and address of a game server",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "amp-info",
+          "command_name": "amp info",
           "description": "Show state, players and address of a game server"
         },
         "position": {

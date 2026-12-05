@@ -1,4 +1,4 @@
-// Service "flow": /forge-imagine and /forge-img2img. The block answers at
+// Service "flow": /forge imagine and /forge img2img. The block answers at
 // once ("⏳ …") and the rest runs on in the plugin process: one image after
 // the other (Forge works on one at a time), the answer shows the place in
 // the queue and then the progress in %, the image goes into the channel with

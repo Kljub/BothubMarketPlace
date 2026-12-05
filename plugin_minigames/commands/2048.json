@@ -1,5 +1,5 @@
 {
-  "name": "2048",
+  "name": "minigame 2048",
   "description": "Slide and merge the tiles until you reach 2048",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "2048",
+          "command_name": "minigame 2048",
           "description": "Slide and merge the tiles until you reach 2048"
         },
         "position": {

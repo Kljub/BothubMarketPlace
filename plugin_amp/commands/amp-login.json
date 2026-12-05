@@ -1,5 +1,5 @@
 {
-  "name": "amp-login",
+  "name": "amp login",
   "description": "Log the bot in to AMP or out (managers)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "amp-login",
+          "command_name": "amp login",
           "description": "Log the bot in to AMP or out (managers)"
         },
         "position": {

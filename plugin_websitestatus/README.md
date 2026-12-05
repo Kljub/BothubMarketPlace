@@ -35,7 +35,7 @@ Hypixel) block status queries and always show offline.
 ## User reports
 
 Like Downdetector, but inside the server: members report a problem with
-`/sitereport <name>`. When enough different members (setting, default 3)
+`/site report <name>`. When enough different members (setting, default 3)
 reported a website or service within the time window (15 minutes to 3 hours),
 it shows as 🟡 warning on the board with "👥 3 reports", even when its own
 check is fine, and the warning alert goes out. The report that reaches the
@@ -44,7 +44,7 @@ or service and window. Reports can be switched off.
 
 Each service can also link a public reports page, e.g. its page on
 [allestörungen.de](https://xn--allestrungen-9ib.de/): the link shows in the
-board line, in `/sitestatus` and in the alert. The plugin does not read that
+board line, in `/site status` and in the alert. The plugin does not read that
 site: Downdetector blocks automated access and offers its data only through a
 paid enterprise API.
 
@@ -57,12 +57,12 @@ also on warnings. Plugins cannot ping roles yet, so there is no role ping.
 
 ## Commands
 
-- `/sitestatus [name]`: the status of one website or service (detail,
+- `/site status [name]`: the status of one website or service (detail,
   response time, user reports, last check, reports page), or of all of them
   without a name. Names match without case; a unique part of a name is
   enough.
-- `/sitereport <name>`: report a problem (see user reports).
-- `/sitecheck`: checks everything at once (no waiting for the interval),
+- `/site report <name>`: report a problem (see user reports).
+- `/site check`: checks everything at once (no waiting for the interval),
   updates the board and answers with the results.
 
 Only the caller sees the answers.

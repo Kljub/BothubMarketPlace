@@ -1,5 +1,5 @@
 {
-  "name": "lightsout",
+  "name": "minigame lightsout",
   "description": "Switch off all the lights",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "lightsout",
+          "command_name": "minigame lightsout",
           "description": "Switch off all the lights"
         },
         "position": {

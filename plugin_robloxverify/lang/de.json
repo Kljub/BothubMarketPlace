@@ -1,11 +1,11 @@
 {
   "plugin.plugin_robloxverify.name": "Roblox Verification",
-  "plugin.plugin_robloxverify.description": "Roblox-Konto-Verifizierung: Mitglieder beweisen ihr Konto mit einem Satz im Roblox-Profil und bekommen eine Verifiziert-Rolle, Rollen nach Gruppenrang (Rank-Binds) und Gamepässen sowie ihren Roblox-Namen als Nickname. /roblox-profile zeigt jedes Roblox-Profil.",
+  "plugin.plugin_robloxverify.description": "Roblox-Konto-Verifizierung: Mitglieder beweisen ihr Konto mit einem Satz im Roblox-Profil und bekommen eine Verifiziert-Rolle, Rollen nach Gruppenrang (Rank-Binds) und Gamepässen sowie ihren Roblox-Namen als Nickname. /roblox profile zeigt jedes Roblox-Profil.",
   "plugin.plugin_robloxverify.setting.language": "Sprache",
   "plugin.plugin_robloxverify.setting.language.en": "Englisch",
   "plugin.plugin_robloxverify.setting.language.de": "Deutsch",
   "plugin.plugin_robloxverify.setting.start": "Verifizierung starten mit",
-  "plugin.plugin_robloxverify.setting.start_hint": "Befehl: /roblox-verify (unter Befehle einschalten). Knopf: ein Panel im Panel-Kanal mit Knopf und Formular.",
+  "plugin.plugin_robloxverify.setting.start_hint": "Befehl: /roblox verify (unter Befehle einschalten). Knopf: ein Panel im Panel-Kanal mit Knopf und Formular.",
   "plugin.plugin_robloxverify.setting.start.command": "Befehl",
   "plugin.plugin_robloxverify.setting.start.button": "Knopf",
   "plugin.plugin_robloxverify.setting.panel_channel": "Panel-Kanal",

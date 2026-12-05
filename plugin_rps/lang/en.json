@@ -1,6 +1,6 @@
 {
   "plugin.plugin_rps.name": "Rock Paper Scissors",
-  "plugin.plugin_rps.description": "Rock, paper, scissors against the bot (/rps) or as a duel (/rps-duel), with optional bets from the Economy module.",
+  "plugin.plugin_rps.description": "Rock, paper, scissors against the bot (/rps play) or as a duel (/rps duel), with optional bets from the Economy module.",
   "plugin.plugin_rps.setting.currency": "Currency name",
   "plugin.plugin_rps.setting.currency_hint": "Shown in the answers (balances come from the Economy module).",
   "plugin.plugin_rps.setting.max_bet": "Highest bet",

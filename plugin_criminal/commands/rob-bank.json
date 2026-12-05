@@ -1,5 +1,5 @@
 {
-  "name": "rob-bank",
+  "name": "crime rob-bank",
   "description": "Plan a heist on a member's bank with a crew",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "rob-bank",
+          "command_name": "crime rob-bank",
           "description": "Plan a heist on a member's bank with a crew"
         },
         "position": {

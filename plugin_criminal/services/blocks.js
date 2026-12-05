@@ -1,4 +1,4 @@
-// /steal: tries to take a share of another member's balance. Chance, loot
+// /crime steal: tries to take a share of another member's balance. Chance, loot
 // share, fine and cooldown come from the settings; the fine goes to the
 // victim when "penalty_to_victim" is on. Cooldown per member and server in
 // storage "cd:<guild>:<user>".

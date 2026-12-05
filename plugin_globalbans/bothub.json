@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "plugin_globalbans",
   "name": "Global Bans",
-  "version": "1.0.0",
-  "description": "A member banned on one server is banned on every server of the bot too; unbans can follow. /globalban and /globalunban by hand.",
+  "version": "1.1.0",
+  "description": "A member banned on one server is banned on every server of the bot too; unbans can follow. /globalban add and /globalban remove by hand.",
   "developer": {
     "name": "BotHub"
   },

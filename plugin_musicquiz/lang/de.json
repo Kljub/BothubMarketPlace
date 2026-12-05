@@ -5,7 +5,7 @@
   "plugin.plugin_musicquiz.setting.language.en": "Englisch",
   "plugin.plugin_musicquiz.setting.language.de": "Deutsch",
   "plugin.plugin_musicquiz.setting.source": "Standard-Songs",
-  "plugin.plugin_musicquiz.setting.source_hint": "Gilt, wenn /musicquiz kein Genre hat. Jahrzehnte nehmen eine große Deezer-Playlist des Jahrzehnts; /musicquiz playlist nimmt jede öffentliche Deezer-Playlist.",
+  "plugin.plugin_musicquiz.setting.source_hint": "Gilt, wenn /musicquiz start kein Genre hat. Jahrzehnte nehmen eine große Deezer-Playlist des Jahrzehnts; /musicquiz start playlist nimmt jede öffentliche Deezer-Playlist.",
   "plugin.plugin_musicquiz.setting.mode": "Standard-Frage",
   "plugin.plugin_musicquiz.setting.mode.title": "Songtitel",
   "plugin.plugin_musicquiz.setting.mode.artist": "Künstler",

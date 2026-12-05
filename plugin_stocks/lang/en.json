@@ -11,7 +11,7 @@
   "plugin.plugin_stocks.node.buy.result": "Paid",
   "plugin.plugin_stocks.node.buy.port.replied": "Answered",
   "plugin.plugin_stocks.node.buy.port.failed": "Failed",
-  "plugin.plugin_stocks.node.buy.config.symbol": "Stock symbol (see /stocks)",
+  "plugin.plugin_stocks.node.buy.config.symbol": "Stock symbol (see /stocks market)",
   "plugin.plugin_stocks.node.buy.config.shares": "Number of shares",
   "plugin.plugin_stocks.node.sell.label": "Sell shares",
   "plugin.plugin_stocks.node.sell.description": "Sells shares.",

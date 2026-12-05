@@ -1,5 +1,5 @@
 {
-  "name": "cooldown",
+  "name": "cooldown start",
   "description": "Reminds you when a cooldown is over",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "cooldown",
+          "command_name": "cooldown start",
           "description": "Reminds you when a cooldown is over"
         },
         "position": {

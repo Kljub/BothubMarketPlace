@@ -1,11 +1,11 @@
 # Criminal
 
-`/steal user`: tries to rob another member. On success a share of their
+`/crime steal user`: tries to rob another member. On success a share of their
 balance (capped by "highest loot") goes to the thief; when caught the thief
 pays a fine (to nobody or, if set, to the victim). A cooldown per member
 keeps it from being spammed.
 
-`/rob-bank user`: a bank heist with a crew. The leader opens a lobby, others
+`/crime rob-bank user`: a bank heist with a crew. The leader opens a lobby, others
 join with a button; once the crew is big enough the leader starts. Every
 member above the smallest crew adds 5 % chance (at most 90 %). Success: a
 share of the victim's bank (capped) is split evenly into the crew's wallets.

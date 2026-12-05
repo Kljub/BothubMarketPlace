@@ -63,7 +63,7 @@ export async function playerAchievements(ctx, steamId, appid) {
 
 const pctText = (p) => (p === null || p === undefined ? '' : ` · ${p < 1 ? p.toFixed(2) : p.toFixed(1)} % of players`);
 
-/** The overview embed of /steam-achievements. */
+/** The overview embed of /steam achievements. */
 export function achievementsEmbed(player, game, appid, list, color) {
   const done = list.filter((a) => a.unlocked);
   const pct = list.length ? Math.round((done.length / list.length) * 100) : 0;

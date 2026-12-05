@@ -1,5 +1,5 @@
-// Node plugin.plugin_riotstats.matches (/valorant-matches, /lol-matches,
-// /tft-matches): the last matches of a Riot ID (or of a linked member), one
+// Node plugin.plugin_riotstats.matches (/riot valorant-matches, /riot lol-matches,
+// /riot tft-matches): the last matches of a Riot ID (or of a linked member), one
 // line each. Results: '' (Riot ID), .count, .error.
 // Ports: replied, next, not_found, not_set_up, failed.
 import { guarded, target } from '../services/answer.js';

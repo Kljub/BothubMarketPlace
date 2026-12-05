@@ -1,5 +1,5 @@
 {
-  "name": "valorant",
+  "name": "riot valorant",
   "description": "Valorant rank and stats of a Riot ID",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "valorant",
+          "command_name": "riot valorant",
           "description": "Valorant rank and stats of a Riot ID"
         },
         "position": {

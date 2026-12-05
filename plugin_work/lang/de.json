@@ -1,6 +1,6 @@
 {
   "plugin.plugin_work.name": "Work",
-  "plugin.plugin_work.description": "Job-System: der Bot-Owner legt Jobs mit Lohn-Spanne und Cooldown an; Mitglieder nehmen einen an (/job-accept), arbeiten mit /work und kündigen mit /job-leave.",
+  "plugin.plugin_work.description": "Job-System: der Bot-Owner legt Jobs mit Lohn-Spanne und Cooldown an; Mitglieder nehmen einen an (/job accept), arbeiten mit /job work und kündigen mit /job leave.",
   "plugin.plugin_work.setting.jobs": "Jobs",
   "plugin.plugin_work.setting.jobs.name": "Name",
   "plugin.plugin_work.setting.jobs.key": "Key (a-z, 0-9, _ -)",
@@ -11,7 +11,7 @@
   "plugin.plugin_work.setting.jobs.cooldown_minutes": "Cooldown (Minuten)",
   "plugin.plugin_work.setting.jobs.enabled": "Aktiv",
   "plugin.plugin_work.setting.currency": "Name der Währung",
-  "plugin.plugin_work.setting.jobs_hint": "Mitglieder nehmen einen Job mit seinem Key oder Namen an; /work zahlt eine Zufallssumme aus der Spanne.",
+  "plugin.plugin_work.setting.jobs_hint": "Mitglieder nehmen einen Job mit seinem Key oder Namen an; /job work zahlt eine Zufallssumme aus der Spanne.",
   "plugin.plugin_work.setting.currency_hint": "Nur der Text in den Antworten.",
   "plugin.plugin_work.node.list.label": "Jobs auflisten",
   "plugin.plugin_work.node.list.description": "Liste aller Jobs.",

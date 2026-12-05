@@ -1,5 +1,5 @@
 {
-  "name": "launchtoday",
+  "name": "anisearch today",
   "description": "Shows the anime episodes airing today",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "launchtoday",
+          "command_name": "anisearch today",
           "description": "Shows the anime episodes airing today"
         },
         "position": {

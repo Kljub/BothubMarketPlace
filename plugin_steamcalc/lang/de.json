@@ -1,6 +1,6 @@
 {
   "plugin.plugin_steamcalc.name": "Steam Calc & Stats",
-  "plugin.plugin_steamcalc.description": "Was ein Steam-Konto wert ist (/steam-calc), Steam-Profile (/steam-profile) und Erfolge (/steam-achievements, Tracker für neue Erfolge).",
+  "plugin.plugin_steamcalc.description": "Was ein Steam-Konto wert ist (/steam calc), Steam-Profile (/steam profile) und Erfolge (/steam achievements, Tracker für neue Erfolge).",
   "plugin.plugin_steamcalc.setting.country": "Store-Land (Preise und Währung)",
   "plugin.plugin_steamcalc.setting.country_hint": "Der Kontowert nutzt die Store-Preise dieses Landes.",
   "plugin.plugin_steamcalc.setting.color": "Embed-Farbe",

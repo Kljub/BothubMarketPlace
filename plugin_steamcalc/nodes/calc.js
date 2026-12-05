@@ -1,5 +1,5 @@
-// Nodes plugin.plugin_steamcalc.calc (/steam-calc) and .profile
-// (/steam-profile): the account value and the profile of a Steam player
+// Nodes plugin.plugin_steamcalc.calc (/steam calc) and .profile
+// (/steam profile): the account value and the profile of a Steam player
 // (name, profile link or SteamID64). With a command they answer themselves.
 // Results: '' (player name), .steamid, .value, .games, .playtime, .level.
 // Ports: replied, next, not_found, private, not_set_up, failed.
@@ -59,7 +59,7 @@ function wrap(fn, command) {
 const color = (ctx) => String(setting(ctx, 'color', '#1b2838'));
 const links = (steamId, url) => [[{ type: 'link', url, label: 'Steam profile' }, { type: 'link', url: `https://steamdb.info/calculator/${steamId}/`, label: 'SteamDB calculator', emoji: '🧮' }]];
 
-/** /steam-calc: what the account is worth and how much was played. */
+/** /steam calc: what the account is worth and how much was played. */
 export const calcBlock = wrap(async (ctx, { steamId, p }, reply, interaction) => {
   const list = await games(ctx, steamId);
   if (!list) {
@@ -87,7 +87,7 @@ export const calcBlock = wrap(async (ctx, { steamId, p }, reply, interaction) =>
   return { port: interaction ? 'replied' : 'next', results: { '': p.name, '.steamid': steamId, '.value': value, '.games': String(c.games), '.playtime': hours(c.minutes), '.level': String(lv.level) } };
 }, 'steam-calc');
 
-/** /steam-profile: the profile with status, level, friends and recent games. */
+/** /steam profile: the profile with status, level, friends and recent games. */
 export const profileBlock = wrap(async (ctx, { steamId, p }, reply, interaction) => {
   const [lv, b, fr, list] = await Promise.all([level(ctx, steamId), bans(ctx, steamId), friends(ctx, steamId), games(ctx, steamId)]);
   const recent = (list ?? []).filter((g) => g.twoWeeks > 0).sort((a, x) => x.twoWeeks - a.twoWeeks).slice(0, 5);

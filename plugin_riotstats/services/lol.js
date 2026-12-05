@@ -15,7 +15,7 @@ export const QUEUES = {
   1700: 'Arena', 1710: 'Arena', 900: 'ARURF', 1900: 'URF', 1300: 'Nexus Blitz', 1020: 'One for All', 700: 'Clash', 720: 'ARAM Clash',
   830: 'Co-op vs AI', 840: 'Co-op vs AI', 850: 'Co-op vs AI', 870: 'Co-op vs AI', 880: 'Co-op vs AI', 890: 'Co-op vs AI', 0: 'Custom',
 };
-/** Choices of /lol-matches: queue IDs of the filter. */
+/** Choices of /riot lol-matches: queue IDs of the filter. */
 export const QUEUE_FILTER = { ranked: 420, flex: 440, normal: 400, quickplay: 490, aram: 450, arena: 1700 };
 const ROLES = { TOP: 'Top', JUNGLE: 'Jungle', MIDDLE: 'Mid', BOTTOM: 'Bot', UTILITY: 'Support' };
 
@@ -90,7 +90,7 @@ export function summarize(list) {
 
 const rankLine = (L, e) => (e ? `**${rankName(e)}** · ${e.leaguePoints} LP\n${e.wins} W / ${e.losses} L (${pct(e.wins, e.wins + e.losses)} %)` : t(L, 'unranked'));
 
-/** The embed of /lol. */
+/** The embed of /riot lol. */
 export function statsEmbed(L, acc, prof, sum, color) {
   const fields = [
     { name: t(L, 'lol.solo'), value: rankLine(L, prof.solo), inline: true },
@@ -118,7 +118,7 @@ export function statsEmbed(L, acc, prof, sum, color) {
 const ICON = { true: '🟢', false: '🔴', null: '⚪' };
 const minutes = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
-/** One line of /lol-matches. */
+/** One line of /riot lol-matches. */
 export function matchLine(m) {
   const csm = (m.cs / Math.max(1, m.dur / 60)).toFixed(1);
   return `${ICON[String(m.w)]} **${m.c}** · ${QUEUES[m.q] ?? `Queue ${m.q}`} · ${m.k}/${m.d}/${m.a} · ${m.cs} CS (${csm}) · ${minutes(m.dur)}${m.penta ? ' · PENTA' : ''} · <t:${Math.floor(m.at / 1000)}:R>`;

@@ -1,6 +1,6 @@
 {
   "plugin.plugin_criminal.name": "Criminal",
-  "plugin.plugin_criminal.description": "/steal: die Geldbörse eines Mitglieds beklauen; /rob-bank: eine Crew raubt die Bank eines Mitglieds aus. Chancen, Beute, Strafen und Cooldowns pro Bot; Guthaben aus dem Economy-Modul.",
+  "plugin.plugin_criminal.description": "/crime steal: die Geldbörse eines Mitglieds beklauen; /crime rob-bank: eine Crew raubt die Bank eines Mitglieds aus. Chancen, Beute, Strafen und Cooldowns pro Bot; Guthaben aus dem Economy-Modul.",
   "plugin.plugin_criminal.setting.success_chance": "Erfolgschance (%)",
   "plugin.plugin_criminal.setting.success_chance_hint": "Wie oft ein Diebstahl klappt.",
   "plugin.plugin_criminal.setting.steal_percent": "Beute (% des Opfer-Guthabens)",
@@ -21,7 +21,7 @@
   "plugin.plugin_criminal.node.steal.config.target": "Opfer (Nutzer-ID)",
   "plugin.plugin_criminal.node.steal.result": "Ergebnis (success, caught)",
   "plugin.plugin_criminal.setting.heist_min_crew": "Bankraub: kleinste Crew",
-  "plugin.plugin_criminal.setting.heist_min_crew_hint": "So viele Mitglieder braucht es, bevor der Anführer /rob-bank startet.",
+  "plugin.plugin_criminal.setting.heist_min_crew_hint": "So viele Mitglieder braucht es, bevor der Anführer /crime rob-bank startet.",
   "plugin.plugin_criminal.setting.heist_chance": "Bankraub: Erfolgschance (%)",
   "plugin.plugin_criminal.setting.heist_chance_hint": "+5 % pro Mitglied über der kleinsten Crew, höchstens 90 %.",
   "plugin.plugin_criminal.setting.heist_percent": "Bankraub: Beute (% der Bank des Opfers)",

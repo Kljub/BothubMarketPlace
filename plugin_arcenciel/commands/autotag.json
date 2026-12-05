@@ -1,5 +1,5 @@
 {
-  "name": "autotag",
+  "name": "arc autotag",
   "description": "Finds matching tags for an image (Arc en Ciel)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "autotag",
+          "command_name": "arc autotag",
           "description": "Finds matching tags for an image (Arc en Ciel)"
         },
         "position": {

@@ -1,6 +1,6 @@
 {
   "plugin.plugin_soundboard.name": "Soundboard",
-  "plugin.plugin_soundboard.description": "Sound clips members play in their voice channel: a panel with a button per sound, /soundboard-play, uploads with /soundboard-add.",
+  "plugin.plugin_soundboard.description": "Sound clips members play in their voice channel: a panel with a button per sound, /soundboard play, uploads with /soundboard add.",
   "plugin.plugin_soundboard.setting.volume": "Volume",
   "plugin.plugin_soundboard.setting.volume.25": "25 %",
   "plugin.plugin_soundboard.setting.volume.50": "50 %",
@@ -42,7 +42,7 @@
   "plugin.plugin_soundboard.node.stop.port.replied": "Answered",
   "plugin.plugin_soundboard.node.stop.port.failed": "Failed",
   "plugin.plugin_soundboard.setting.sounds": "Sounds",
-  "plugin.plugin_soundboard.setting.sounds_hint": "Every sound of the soundboard. Upload here or with /soundboard-add; the name is what members pick.",
+  "plugin.plugin_soundboard.setting.sounds_hint": "Every sound of the soundboard. Upload here or with /soundboard add; the name is what members pick.",
   "plugin.plugin_soundboard.setting.sounds.name": "Name (a-z, 0-9, _ and -)",
   "plugin.plugin_soundboard.setting.sounds.file": "Sound"
 }

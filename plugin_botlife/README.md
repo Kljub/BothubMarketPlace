@@ -9,7 +9,7 @@ Version 1.0.0 · developer: BotHub · license: PolyForm-Noncommercial-1.0.0
 
 ## Playing
 
-`/botlife` opens your life in a private panel (only you see it). Without a
+`/botlife play` opens your life in a private panel (only you see it). Without a
 life you are born now: random country, family and talents (options: gender,
 first name).
 
@@ -40,8 +40,8 @@ a child (inherits a share of the estate, generation +1) or start a new life.
 
 Money exists only in BotLife (no economy module).
 
-- `/botlife-profile [member]`: a life as a public card.
-- `/botlife-top [by]`: the server ranking by net worth, age or generations.
+- `/botlife profile [member]`: a life as a public card.
+- `/botlife top [by]`: the server ranking by net worth, age or generations.
 
 ## Settings
 
@@ -72,7 +72,7 @@ services/i18n.js          every text in English and German
 services/view.js          the private panel and the public cards
 services/interactions.js  buttons and selects
 services/flow.js          storage, lock, obituary
-services/blocks.js        /botlife, /botlife-profile, /botlife-top
+services/blocks.js        /botlife play, /botlife profile, /botlife top
 ```
 
 BotLife is a free, non-commercial plugin inspired by BitLife (Candywriter);

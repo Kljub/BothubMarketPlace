@@ -1,5 +1,5 @@
 {
-  "name": "form",
+  "name": "form open",
   "description": "Opens a form of this server",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "form",
+          "command_name": "form open",
           "description": "Opens a form of this server",
           "permissions": {
             "allowed_roles": [

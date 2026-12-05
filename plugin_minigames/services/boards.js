@@ -1,5 +1,5 @@
-// Board games with buttons: /2048 (slide the tiles, reach 2048) and
-// /connect4 (four in a row against a member, with an optional bet, or
+// Board games with buttons: /minigame 2048 (slide the tiles, reach 2048) and
+// /minigame connect4 (four in a row against a member, with an optional bet, or
 // against the bot). Games are stored like the others (core.js).
 import { betOf, money, take, wallet } from './econ.js';
 import { endGame, loadGame, newGame, no, pick, puzzleReward, rng, saveGame, say, who } from './core.js';

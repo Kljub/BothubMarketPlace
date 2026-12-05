@@ -1,4 +1,4 @@
-// Node plugin.plugin_deadlock.matches (/deadlock-matches): the recent matches
+// Node plugin.plugin_deadlock.matches (/deadlock matches): the recent matches
 // of a Deadlock player (typed, a member's or the caller's linked accounts, one
 // embed each): hero, K/D/A, souls, length, mode, result.
 // Results: '' (the lines of the first account), .count, .error.

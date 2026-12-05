@@ -18,7 +18,7 @@ test('riot IDs: Name#TAG, spaces, tracker.gg links; bad input', () => {
   assert.equal(parseRiotId('Kljub#E'), null);
 });
 
-test('/valorant: rank, peak, season and the last competitive matches as an embed', async () => {
+test('/riot valorant: rank, peak, season and the last competitive matches as an embed', async () => {
   const seen = [];
   const state = { ...freshState(), matches: [match('a'), match('b', { won: false, agent: 'Sova', k: 10, d: 15 }), match('c', { agent: 'Jett' }), match('u', { mode: 'Unrated' })] };
   const ctx = ctxWith(state, { seen });
@@ -42,7 +42,7 @@ test('/valorant: rank, peak, season and the last competitive matches as an embed
   assert.equal(seen.filter((r) => r.url.includes('/v2/account/')).length, 1, 'the account is cached');
 });
 
-test('/valorant errors: unknown ID, no ID and no link, no key, refused key', async () => {
+test('/riot valorant errors: unknown ID, no ID and no link, no key, refused key', async () => {
   const ctx = ctxWith();
   assert.equal((await runBlock(plugin, 'stats', ctx, { config: { player: 'Nobody#0000' }, vars: vars() })).port, 'not_found');
   const out = await runBlock(plugin, 'stats', ctx, { config: { player: 'Nobody#0000' }, vars: vars(), interaction: 'cmd-2' });
@@ -81,7 +81,7 @@ test('link, stats without a name, member option, leaderboard, unlink', async () 
   assert.equal(none.port, 'not_set_up');
 });
 
-test('/valorant-matches: one line per match, mode filter', async () => {
+test('/riot valorant-matches: one line per match, mode filter', async () => {
   const ctx = ctxWith({ ...freshState(), matches: [match('a'), match('u', { mode: 'Unrated', won: false, map: 'Bind' })] });
   const out = await runBlock(plugin, 'matches', ctx, { config: { game: 'valorant', player: 'Kljub#EUW', mode: 'all' }, vars: vars(), interaction: 'm-1' });
   assert.equal(out.results['.count'], '2');

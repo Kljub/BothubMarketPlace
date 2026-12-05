@@ -1,5 +1,5 @@
 {
-  "name": "stocks",
+  "name": "stocks market",
   "description": "Shows the stock market with prices and changes",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "stocks",
+          "command_name": "stocks market",
           "description": "Shows the stock market with prices and changes"
         },
         "position": {

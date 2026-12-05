@@ -1,5 +1,5 @@
 {
-  "name": "plex-request",
+  "name": "plex request",
   "description": "Requests a movie or show (Overseerr)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "plex-request",
+          "command_name": "plex request",
           "description": "Requests a movie or show (Overseerr)",
           "hide_replies": false,
           "visibility_option": "visibility"

@@ -1,6 +1,6 @@
-// Duels with a member and an optional bet: /dicebet (both roll 2 dice,
+// Duels with a member and an optional bet: /minigame dicebet (both roll 2 dice,
 // higher wins the pot, a tie pays back; without opponent against the bot)
-// and /dos (double or steal: both pick secretly; both double = both win
+// and /minigame dos (double or steal: both pick secretly; both double = both win
 // their bet, one steals = the pot to the stealer, both steal = both lose).
 import { betOf, money, take, wallet } from './econ.js';
 import { endGame, loadGame, newGame, no, roll, saveGame, say, who } from './core.js';

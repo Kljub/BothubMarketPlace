@@ -206,7 +206,7 @@ export function peopleText(L) {
   return list.map((p) => `${p.g === 'f' ? '👩' : '👨'} **${p.n}** (${p.a}) · ${t(L.lang, `rel.${p.k}`)} · ${t(L.lang, 'ui.closeness', { n: p.c })}`).join('\n').slice(0, 1900);
 }
 
-/** The public card of /botlife-profile. */
+/** The public card of /botlife profile. */
 export function profileMessage(L, userId) {
   const e = lifeEmbed(L, { log: false });
   e.fields.push({ name: `🏦 ${t(L.lang, 'ui.net')}`, value: money(L, L.dead ? L.dead.estate : netWorth(L)), inline: true });

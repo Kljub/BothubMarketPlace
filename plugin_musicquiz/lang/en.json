@@ -5,7 +5,7 @@
   "plugin.plugin_musicquiz.setting.language.en": "English",
   "plugin.plugin_musicquiz.setting.language.de": "German",
   "plugin.plugin_musicquiz.setting.source": "Default songs",
-  "plugin.plugin_musicquiz.setting.source_hint": "Used when /musicquiz has no genre. Decades use a big Deezer playlist of that decade; /musicquiz playlist takes any public Deezer playlist.",
+  "plugin.plugin_musicquiz.setting.source_hint": "Used when /musicquiz start has no genre. Decades use a big Deezer playlist of that decade; /musicquiz start playlist takes any public Deezer playlist.",
   "plugin.plugin_musicquiz.setting.mode": "Default question",
   "plugin.plugin_musicquiz.setting.mode.title": "Song title",
   "plugin.plugin_musicquiz.setting.mode.artist": "Artist",

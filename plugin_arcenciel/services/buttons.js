@@ -1,4 +1,4 @@
-// The buttons under generated images and the model list of /arc-models
+// The buttons under generated images and the model list of /arc models
 // ("discord.interactions.reply").
 import { again } from './generate.js';
 import { pageModels, pickModel, resetModel } from './models.js';

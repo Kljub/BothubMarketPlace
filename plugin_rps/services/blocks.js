@@ -1,4 +1,4 @@
-// The blocks behind /rps and /rps-duel.
+// The blocks behind /rps play and /rps duel.
 import { betOf, choiceOf, DUEL_MS, duelMessage, EMOJI, LABEL, money, newDuel, randomChoice, resolve, take } from './game.js';
 
 async function fail(ctx, interaction, text) {
@@ -6,7 +6,7 @@ async function fail(ctx, interaction, text) {
   return { port: 'failed', results: { '': text } };
 }
 
-/** /rps: against the bot. A win pays twice the bet, a tie pays it back. */
+/** /rps play: against the bot. A win pays twice the bet, a tie pays it back. */
 export async function solo(ctx, { config, vars, interaction }) {
   const guild = vars['server.id'];
   const user = vars['user.id'];
@@ -37,7 +37,7 @@ export async function solo(ctx, { config, vars, interaction }) {
   return { port: 'next', results: { '': result, '.bot': bots } };
 }
 
-/** /rps-duel: challenges a member; the bet of the challenger is taken now. */
+/** /rps duel: challenges a member; the bet of the challenger is taken now. */
 export async function duel(ctx, { config, vars, interaction }) {
   const guild = vars['server.id'];
   const user = vars['user.id'];

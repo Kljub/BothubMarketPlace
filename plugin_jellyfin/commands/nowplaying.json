@@ -1,5 +1,5 @@
 {
-  "name": "jellyfin-nowplaying",
+  "name": "jellyfin nowplaying",
   "description": "Shows what is playing on Jellyfin",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "jellyfin-nowplaying",
+          "command_name": "jellyfin nowplaying",
           "description": "Shows what is playing on Jellyfin",
           "hide_replies": false,
           "visibility_option": "visibility"

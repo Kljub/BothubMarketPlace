@@ -1,5 +1,5 @@
 {
-  "name": "duty-on",
+  "name": "duty on",
   "description": "Sets you on duty (green)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "duty-on",
+          "command_name": "duty on",
           "description": "Sets you on duty (green)",
           "permissions": {
             "allowed_roles": [

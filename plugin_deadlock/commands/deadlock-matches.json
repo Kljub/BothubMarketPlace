@@ -1,5 +1,5 @@
 {
-  "name": "deadlock-matches",
+  "name": "deadlock matches",
   "description": "Recent Deadlock matches",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "deadlock-matches",
+          "command_name": "deadlock matches",
           "description": "Recent Deadlock matches"
         },
         "position": {

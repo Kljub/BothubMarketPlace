@@ -1,5 +1,5 @@
 // Entry file ("main" in bothub.json): ban events spread bans
-// (services/bans.js), /globalban and /globalunban by hand, and the task
+// (services/bans.js), /globalban add and /globalban remove by hand, and the task
 // that works through big queues.
 import ban from './nodes/ban.js';
 import unban from './nodes/unban.js';

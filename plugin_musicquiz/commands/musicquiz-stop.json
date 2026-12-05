@@ -1,5 +1,5 @@
 {
-  "name": "musicquiz-stop",
+  "name": "musicquiz stop",
   "description": "Stop the music quiz of this server",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "musicquiz-stop",
+          "command_name": "musicquiz stop",
           "description": "Stop the music quiz of this server"
         },
         "position": {

@@ -1,5 +1,5 @@
 {
-  "name": "dos",
+  "name": "minigame dos",
   "description": "Double or steal with another member",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "dos",
+          "command_name": "minigame dos",
           "description": "Double or steal with another member"
         },
         "position": {

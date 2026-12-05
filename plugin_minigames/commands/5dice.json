@@ -1,5 +1,5 @@
 {
-  "name": "5dice",
+  "name": "minigame 5dice",
   "description": "Roll five dice: pairs, straights and more pay out",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "5dice",
+          "command_name": "minigame 5dice",
           "description": "Roll five dice: pairs, straights and more pay out"
         },
         "position": {

@@ -60,7 +60,7 @@ function playersOf(metrics) {
   return m ? `${Number(m.RawValue ?? 0)}/${Number(m.MaxValue ?? 0)}` : null;
 }
 
-/** One line of /amp-servers. */
+/** One line of /amp servers. */
 export function line(L, inst) {
   const state = stateOf(inst);
   const players = playersOf(inst.metrics);

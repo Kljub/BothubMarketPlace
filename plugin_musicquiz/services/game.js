@@ -251,7 +251,7 @@ async function finish(ctx, game, L, stopped) {
 }
 
 /**
- * /musicquiz: loads the songs and starts round 1 in the channel. Throws
+ * /musicquiz start: loads the songs and starts round 1 in the channel. Throws
  * QuizError for the member (no server, running quiz, no voice, source).
  */
 export async function startGame(ctx, { guild, channel, host, source, playlist, rounds, mode }) {
@@ -347,7 +347,7 @@ export async function click(ctx, ev) {
   if (answer) await say(...answer);
 }
 
-/** /musicquiz-stop: the host, or anyone a few minutes after the last round started. */
+/** /musicquiz stop: the host, or anyone a few minutes after the last round started. */
 export async function stopGame(ctx, guild, user) {
   const L = lang(ctx);
   let result = 'stop.none';

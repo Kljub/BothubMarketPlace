@@ -93,7 +93,7 @@
   "plugin.plugin_websitestatus.setting.services.service.steam": "Steam game server",
   "plugin.plugin_websitestatus.setting.services.link": "Reports page (optional, https)",
   "plugin.plugin_websitestatus.setting.reports": "User reports",
-  "plugin.plugin_websitestatus.setting.reports_hint": "Members report problems with /sitereport, like on Downdetector. Enough reports in the time window make a website or service a warning, even when its check is fine.",
+  "plugin.plugin_websitestatus.setting.reports_hint": "Members report problems with /site report, like on Downdetector. Enough reports in the time window make a website or service a warning, even when its check is fine.",
   "plugin.plugin_websitestatus.setting.report_threshold": "Warning from reports",
   "plugin.plugin_websitestatus.setting.report_threshold_hint": "Different members within the time window. Each member counts once per website or service.",
   "plugin.plugin_websitestatus.setting.report_window": "Report time window",

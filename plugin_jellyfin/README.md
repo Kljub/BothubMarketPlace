@@ -31,12 +31,12 @@ Version 1.0.0 · developer: BotHub · license: PolyForm-Noncommercial-1.0.0
 
 ## Linking (Quick Connect)
 
-`/jellyfin-link` asks the server for a 6-digit code. The member opens Jellyfin
+`/jellyfin link` asks the server for a 6-digit code. The member opens Jellyfin
 → profile → **Quick Connect** and enters it within 10 minutes; the bot checks
 every minute, gives the linked role and confirms by DM. No password is
 typed in Discord. The session Quick Connect creates is logged out at once;
 no member token is kept. Quick Connect must be on (Dashboard → General →
-Quick Connect, on by default). With several servers: `/jellyfin-link server:2`.
+Quick Connect, on by default). With several servers: `/jellyfin link server:2`.
 
 Links hold for every bot of the instance (global plugin storage), like the
 Jellyfin servers. Favorites, unwatched picks and recommendations use the
@@ -44,25 +44,25 @@ linked member's Jellyfin user (the admin key acts for it).
 
 ## Commands
 
-Every command except /jellyfin-link has the option `visibility`: **Public**
+Every command except /jellyfin link has the option `visibility`: **Public**
 or **Only me**, chosen per use; the bot owner sets the default per command
 on the plugin page. Errors are always only for the member.
 
 | Command | What it does |
 |---|---|
-| `/jellyfin-link [server]` | Quick Connect code; the bot confirms by DM and gives the linked role |
-| `/jellyfin-unlink` | Removes the link and the role |
-| `/jellyfin-status` | Connection, version, playbacks, shared libraries, your link |
-| `/jellyfin-nowplaying` | Active playbacks in the shared libraries |
-| `/jellyfin-search title` | First hit in the shared libraries, with poster |
-| `/jellyfin-random [library] [genre] [unwatched]` | Random title with an "Again" button (unwatched: by you, needs a link) |
-| `/jellyfin-recommend` | Title you have not watched in your favourite genre |
-| `/jellyfin-request title` | Jellyseerr request; DM when approved, available or declined |
-| `/jellyfin-libraries` | Libraries with their IDs (Manage Server) |
-| `/jellyfin-favorites` | Your Jellyfin favorites |
-| `/jellyfin-favorites-add title` | Adds a movie or show to your favorites |
-| `/jellyfin-favorites-remove title` | Removes a title from your favorites |
-| `/jellyfin-play query [kind]` | Plays a song, album, artist or playlist of the shared music libraries in your voice channel (Music module queue) |
+| `/jellyfin link [server]` | Quick Connect code; the bot confirms by DM and gives the linked role |
+| `/jellyfin unlink` | Removes the link and the role |
+| `/jellyfin status` | Connection, version, playbacks, shared libraries, your link |
+| `/jellyfin nowplaying` | Active playbacks in the shared libraries |
+| `/jellyfin search title` | First hit in the shared libraries, with poster |
+| `/jellyfin random [library] [genre] [unwatched]` | Random title with an "Again" button (unwatched: by you, needs a link) |
+| `/jellyfin recommend` | Title you have not watched in your favourite genre |
+| `/jellyfin request title` | Jellyseerr request; DM when approved, available or declined |
+| `/jellyfin libraries` | Libraries with their IDs (Manage Server) |
+| `/jellyfin favorites list` | Your Jellyfin favorites |
+| `/jellyfin favorites add title` | Adds a movie or show to your favorites |
+| `/jellyfin favorites remove title` | Removes a title from your favorites |
+| `/jellyfin play query [kind]` | Plays a song, album, artist or playlist of the shared music libraries in your voice channel (Music module queue) |
 
 All commands are graphs in the Custom Command Builder and can be changed there.
 

@@ -1,5 +1,5 @@
 {
-  "name": "roblox-profile",
+  "name": "roblox profile",
   "description": "Show a Roblox profile (a member's linked account or a username)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "roblox-profile",
+          "command_name": "roblox profile",
           "description": "Show a Roblox profile (a member's linked account or a username)"
         },
         "position": {

@@ -16,7 +16,7 @@ const life = (ctx, user = ANN) => JSON.parse(ctx.store.get(`L:${GUILD}:${user}`)
 const save = (ctx, L, user = ANN) => ctx.store.set(`L:${GUILD}:${user}`, JSON.stringify(L));
 const buttons = (msg) => msg.components.flat().filter((c) => c.key === 'bl').map((c) => c.data);
 
-test('/botlife: a new life in a private panel; again: the same life', async () => {
+test('/botlife play: a new life in a private panel; again: the same life', async () => {
   const ctx = ctxWith({ language: 'de', currency: '€' });
   const out = await runBlock(plugin, 'start', ctx, { config: { gender: 'female', name: 'Ann' }, vars: vars(), interaction: 'cmd-1' });
   assert.equal(out.port, 'replied');

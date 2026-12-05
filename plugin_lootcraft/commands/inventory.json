@@ -1,5 +1,5 @@
 {
-  "name": "inventory",
+  "name": "loot inventory",
   "description": "Shows your materials and items",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "inventory",
+          "command_name": "loot inventory",
           "description": "Shows your materials and items"
         },
         "position": {

@@ -1,5 +1,5 @@
 {
-  "name": "amp-create",
+  "name": "amp create",
   "description": "Create a game server from a template (managers)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "amp-create",
+          "command_name": "amp create",
           "description": "Create a game server from a template (managers)"
         },
         "position": {

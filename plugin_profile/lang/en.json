@@ -1,6 +1,6 @@
 {
   "plugin.plugin_profile.name": "Profile",
-  "plugin.plugin_profile.description": "Profile cards for members: about me, pronouns, hobbies and favorites with /profile and /profile-edit.",
+  "plugin.plugin_profile.description": "Profile cards for members: about me, pronouns, hobbies and favorites with /profile show and /profile edit.",
   "plugin.plugin_profile.setting.color": "Default color of the cards",
   "plugin.plugin_profile.node.show.label": "Show profile",
   "plugin.plugin_profile.node.show.description": "The profile card of a member; own profiles get edit buttons.",

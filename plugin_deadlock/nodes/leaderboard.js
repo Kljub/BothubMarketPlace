@@ -1,4 +1,4 @@
-// Node plugin.plugin_deadlock.leaderboard (/deadlock-leaderboard): every
+// Node plugin.plugin_deadlock.leaderboard (/deadlock leaderboard): every
 // linked account of this server by Deadlock rank (one batch request).
 // Results: '' (the list as text), .count, .error. Ports: replied, next, failed.
 import { DeadlockError, rankName, ranks } from '../services/api.js';

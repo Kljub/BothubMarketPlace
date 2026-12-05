@@ -1,5 +1,5 @@
 {
-  "name": "mastermind",
+  "name": "minigame mastermind",
   "description": "Crack the colour code",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "mastermind",
+          "command_name": "minigame mastermind",
           "description": "Crack the colour code"
         },
         "position": {

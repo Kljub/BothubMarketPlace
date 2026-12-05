@@ -5,7 +5,7 @@ Your own questions for members; the answers arrive in a channel of your server.
 - **Forms** (settings page): name, title, up to 5 questions (one per line;
   `(long)` for a big text box, `(optional)` for an optional one), the answers
   channel, panel text and button text.
-- **Open:** `/form <name>`, or the button that `/form-panel <name>` posts.
+- **Open:** `/form open <name>`, or the button that `/form panel <name>` posts.
 - **Answers:** an embed with every question and answer in the answers channel;
   with review on, Accept / Decline buttons (reviewer roles, optional ping
   role). Accept can give a role.

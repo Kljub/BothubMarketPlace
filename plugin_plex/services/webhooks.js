@@ -32,7 +32,7 @@ export const webhooks = {
     }
   },
 
-  /** Overseerr: approved / available / declined -> DM to the member who asked (/plex-request). */
+  /** Overseerr: approved / available / declined -> DM to the member who asked (/plex request). */
   async overseerr(ctx, payload) {
     const texts = {
       MEDIA_APPROVED: '✅ Your Plex request **{title}** was approved.',

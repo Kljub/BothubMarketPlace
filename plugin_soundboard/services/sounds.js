@@ -1,6 +1,6 @@
 // Service "sounds": the sounds of the bot are the settings list "sounds"
 // ({ _id, name, file }), so the dashboard shows them and can upload new
-// ones; /soundboard-add adds to the same list (ctx.config.set). The audio is
+// ones; /soundboard add adds to the same list (ctx.config.set). The audio is
 // a plugin file (storage.files, mp3, ogg, wav or webm up to 8 MB). Play
 // counts: storage "plays:<name>". Playing joins the member's voice channel;
 // the "idle" task leaves after a minute without sound.
@@ -93,5 +93,5 @@ export function panel(sounds) {
   for (let i = 0; i < sounds.length && i < MAX_SOUNDS; i += 5) {
     rows.push(sounds.slice(i, i + 5).map((s) => ({ key: 'play', data: s.name, label: s.name, emoji: '🔊', style: 'secondary' })));
   }
-  return { embeds: [{ color: '#a855f7', title: '🔊 Soundboard', description: sounds.length ? 'Click a sound: it plays in your voice channel.' : 'No sounds yet. Add one with /soundboard-add.' }], components: rows };
+  return { embeds: [{ color: '#a855f7', title: '🔊 Soundboard', description: sounds.length ? 'Click a sound: it plays in your voice channel.' : 'No sounds yet. Add one with /soundboard add.' }], components: rows };
 }

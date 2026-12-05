@@ -1,6 +1,6 @@
 {
   "plugin.plugin_work.name": "Work",
-  "plugin.plugin_work.description": "A job system: the bot owner sets jobs with pay range and cooldown; members take one (/job-accept), earn with /work and quit with /job-leave.",
+  "plugin.plugin_work.description": "A job system: the bot owner sets jobs with pay range and cooldown; members take one (/job accept), earn with /job work and quit with /job leave.",
   "plugin.plugin_work.setting.jobs": "Jobs",
   "plugin.plugin_work.setting.jobs.name": "Name",
   "plugin.plugin_work.setting.jobs.key": "Key (a-z, 0-9, _ -)",
@@ -11,7 +11,7 @@
   "plugin.plugin_work.setting.jobs.cooldown_minutes": "Cooldown (minutes)",
   "plugin.plugin_work.setting.jobs.enabled": "Active",
   "plugin.plugin_work.setting.currency": "Currency name",
-  "plugin.plugin_work.setting.jobs_hint": "Members take a job by its key or name; /work pays a random amount of the range.",
+  "plugin.plugin_work.setting.jobs_hint": "Members take a job by its key or name; /job work pays a random amount of the range.",
   "plugin.plugin_work.setting.currency_hint": "Only the text in the answers.",
   "plugin.plugin_work.node.list.label": "List jobs",
   "plugin.plugin_work.node.list.description": "All jobs.",

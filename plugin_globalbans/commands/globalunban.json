@@ -1,5 +1,5 @@
 {
-  "name": "globalunban",
+  "name": "globalban remove",
   "description": "Unbans a user on every server of the bot",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "globalunban",
+          "command_name": "globalban remove",
           "description": "Unbans a user on every server of the bot",
           "permissions": {
             "allowed_roles": [

@@ -45,7 +45,7 @@ export const webhooks = {
     }
   },
 
-  /** Jellyseerr: approved / available / declined -> DM to the member who asked (/jellyfin-request). */
+  /** Jellyseerr: approved / available / declined -> DM to the member who asked (/jellyfin request). */
   async jellyseerr(ctx, payload) {
     const texts = {
       MEDIA_APPROVED: '✅ Your Jellyfin request **{title}** was approved.',

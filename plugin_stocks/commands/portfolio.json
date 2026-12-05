@@ -1,5 +1,5 @@
 {
-  "name": "portfolio",
+  "name": "stocks portfolio",
   "description": "Shows your shares and their worth",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "portfolio",
+          "command_name": "stocks portfolio",
           "description": "Shows your shares and their worth"
         },
         "position": {

@@ -1,5 +1,5 @@
 {
-  "name": "amp-power",
+  "name": "amp power",
   "description": "Start, stop or restart a game server (managers)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "amp-power",
+          "command_name": "amp power",
           "description": "Start, stop or restart a game server (managers)"
         },
         "position": {

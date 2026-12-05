@@ -1,5 +1,5 @@
 {
-  "name": "steal",
+  "name": "crime steal",
   "description": "Try to steal coins from another member",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "steal",
+          "command_name": "crime steal",
           "description": "Try to steal coins from another member"
         },
         "position": {

@@ -1,4 +1,4 @@
-// Chess: /chess against a member or the bot, moves with /chess-move
+// Chess: /minigame chess against a member or the bot, moves with /minigame chess-move
 // (e2e4, e7e8q or SAN like Nf3, O-O), "Resign" button. Full rules: castling,
 // en passant, promotion, check, checkmate, stalemate, 50-move rule and bare
 // kings. Square index = rank * 8 + file (a1 = 0, h8 = 63); white pieces are
@@ -223,7 +223,7 @@ function message(g, text, done) {
   const player = (c) => (c === 'w' ? g.user : g.opponent);
   const name = (c) => (player(c) ? `<@${player(c)}>` : '🤖 Bot');
   const head = `⬜ ${name('w')} vs ⬛ ${name('b')}${g.history.length ? `\nMoves: ${g.history.slice(-12).join(' ')}` : ''}`;
-  const status = done ? text : `${text ? `${text}\n` : ''}${s.turn === 'w' ? '⬜' : '⬛'} ${name(s.turn)} to move${inCheck(s) ? ' (check!)' : ''} · \`/chess-move e2e4\` or \`Nf3\``;
+  const status = done ? text : `${text ? `${text}\n` : ''}${s.turn === 'w' ? '⬜' : '⬛'} ${name(s.turn)} to move${inCheck(s) ? ' (check!)' : ''} · \`/minigame chess-move e2e4\` or \`Nf3\``;
   return {
     embeds: [{ color: done ? '#5865f2' : '#f0c040', title: '♟️ Chess', description: `${head}\n${render(s, g.last)}\n${status}` }],
     components: done ? [] : [[{ key: 'chess_resign', data: g.id, label: 'Resign', emoji: '🏳️', style: 'danger' }]],
@@ -283,7 +283,7 @@ export async function chessmove(ctx, { config, vars, interaction }) {
   const { guild, user, error } = who(vars, interaction);
   if (error) return no(ctx, interaction, error);
   const g = await loadGame(ctx, (await ctx.storage.get(`chess:${guild}:${user}`)) ?? '');
-  if (!g || g.kind !== 'chess') return no(ctx, interaction, '❌ You have no chess game. Start one with /chess.');
+  if (!g || g.kind !== 'chess') return no(ctx, interaction, '❌ You have no chess game. Start one with /minigame chess.');
   const mine = g.state.turn === 'w' ? g.user : g.opponent;
   if (mine !== user) return no(ctx, interaction, '⏳ It is not your turn.');
   const m = parseMove(g.state, config.move);

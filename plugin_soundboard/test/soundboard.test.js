@@ -64,7 +64,7 @@ test('the sounds are the settings list: dashboard uploads play, 1.0.0 storage mo
   const played = await runBlock(plugin, 'play', ctx, { vars, config: { sound: 'drum', channel: VOICE } });
   assert.equal(played.port, 'next');
   await runBlock(plugin, 'add', ctx, { vars, config: { name: 'airhorn', attachment: AIRHORN } });
-  assert.deepEqual(ctx.settingsNow.sounds.map((s) => s.name), ['Drum', 'airhorn'], '/soundboard-add shows up on the settings page');
+  assert.deepEqual(ctx.settingsNow.sounds.map((s) => s.name), ['Drum', 'airhorn'], '/soundboard add shows up on the settings page');
 
   const old = ctxWith();
   const f = await old.files.put(Buffer.from('ID3 old').toString('base64'), 'old.mp3');

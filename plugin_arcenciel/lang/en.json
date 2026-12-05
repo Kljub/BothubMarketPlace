@@ -1,6 +1,6 @@
 {
   "plugin.plugin_arcenciel.name": "ArcEnCiel",
-  "plugin.plugin_arcenciel.description": "AI images from arcenciel.io in Discord: /imagine, /img2img and /autotag.",
+  "plugin.plugin_arcenciel.description": "AI images from arcenciel.io in Discord: /arc imagine, /arc img2img and /arc autotag.",
   "plugin.plugin_arcenciel.setting.checkpoint": "Checkpoint (model)",
   "plugin.plugin_arcenciel.setting.checkpoint_hint": "Exact checkpoint name from Arc en Ciel. Empty: the server default.",
   "plugin.plugin_arcenciel.setting.vae": "VAE (optional)",

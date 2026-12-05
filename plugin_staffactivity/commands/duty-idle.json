@@ -1,5 +1,5 @@
 {
-  "name": "duty-idle",
+  "name": "duty idle",
   "description": "Sets you idle (yellow)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "duty-idle",
+          "command_name": "duty idle",
           "description": "Sets you idle (yellow)",
           "permissions": {
             "allowed_roles": [

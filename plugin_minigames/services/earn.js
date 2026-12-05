@@ -1,5 +1,5 @@
-// Small earnings with a cooldown: /beg (low risk: a chance for a few coins)
-// and /fish (a catch from the table below, scaled by "fish_scale" %).
+// Small earnings with a cooldown: /minigame beg (low risk: a chance for a few coins)
+// and /minigame fish (a catch from the table below, scaled by "fish_scale" %).
 import { money, wallet } from './econ.js';
 import { cooldown, no, pick, rng, who } from './core.js';
 import { setting } from './util.js';

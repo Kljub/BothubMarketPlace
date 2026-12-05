@@ -1,5 +1,5 @@
 {
-  "name": "chess-move",
+  "name": "minigame chess-move",
   "description": "Makes a chess move, e.g. e2e4, Nf3 or O-O",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "chess-move",
+          "command_name": "minigame chess-move",
           "description": "Makes a chess move, e.g. e2e4, Nf3 or O-O"
         },
         "position": {

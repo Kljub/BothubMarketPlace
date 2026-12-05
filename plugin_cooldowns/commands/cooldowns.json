@@ -1,5 +1,5 @@
 {
-  "name": "cooldowns",
+  "name": "cooldown list",
   "description": "Shows your running cooldown reminders",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "cooldowns",
+          "command_name": "cooldown list",
           "description": "Shows your running cooldown reminders"
         },
         "position": {

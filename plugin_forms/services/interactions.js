@@ -3,7 +3,7 @@ import { answerMessage, formByName, loadAnswer, modalOf, openKey, saveAnswer, se
 
 const reply = (ctx, ev, text) => ctx.interaction.reply(ev.handle, text, { ephemeral: true });
 
-/** Opens the form of a server for a member (button or /form). */
+/** Opens the form of a server for a member (button or /form open). */
 export async function openForm(ctx, handle, guildId, userId, name) {
   const form = formByName(ctx, guildId, name);
   if (!form) return { ok: false, text: '❌ There is no such form on this server.' };

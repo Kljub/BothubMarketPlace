@@ -1,5 +1,5 @@
 {
-  "name": "sell",
+  "name": "loot sell",
   "description": "Sells items for money",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "sell",
+          "command_name": "loot sell",
           "description": "Sells items for money"
         },
         "position": {

@@ -1,5 +1,5 @@
 {
-  "name": "jellyfin-request",
+  "name": "jellyfin request",
   "description": "Requests a movie or show (Jellyseerr)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "jellyfin-request",
+          "command_name": "jellyfin request",
           "description": "Requests a movie or show (Jellyseerr)",
           "hide_replies": false,
           "visibility_option": "visibility"

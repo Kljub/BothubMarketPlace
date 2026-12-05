@@ -1,5 +1,5 @@
 {
-  "name": "deadlock-link",
+  "name": "deadlock link",
   "description": "Link a Steam account for Deadlock stats (up to 5)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "deadlock-link",
+          "command_name": "deadlock link",
           "description": "Link a Steam account for Deadlock stats (up to 5)"
         },
         "position": {

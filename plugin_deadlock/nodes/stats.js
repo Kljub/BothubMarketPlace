@@ -1,4 +1,4 @@
-// Node plugin.plugin_deadlock.stats (/deadlock-stats): rank, matches, win
+// Node plugin.plugin_deadlock.stats (/deadlock stats): rank, matches, win
 // rate, KDA, top heroes and recent form of a Deadlock player: the one typed,
 // else every linked account of the member named or of the caller (one embed
 // each).

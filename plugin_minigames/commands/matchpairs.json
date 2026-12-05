@@ -1,5 +1,5 @@
 {
-  "name": "matchpairs",
+  "name": "minigame matchpairs",
   "description": "Find all the pairs",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "matchpairs",
+          "command_name": "minigame matchpairs",
           "description": "Find all the pairs"
         },
         "position": {

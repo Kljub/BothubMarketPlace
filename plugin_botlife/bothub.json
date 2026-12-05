@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_botlife",
   "name": "BotLife",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A life simulator like BitLife: be born, grow up, study, work, fall in love, buy houses, break the law and die, year by year in a private panel. Continue as your child.",
   "developer": {
     "name": "BotHub"

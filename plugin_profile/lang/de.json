@@ -1,6 +1,6 @@
 {
   "plugin.plugin_profile.name": "Profil",
-  "plugin.plugin_profile.description": "Steckbriefe für Mitglieder: Über mich, Pronomen, Hobbys und Favoriten mit /profile und /profile-edit.",
+  "plugin.plugin_profile.description": "Steckbriefe für Mitglieder: Über mich, Pronomen, Hobbys und Favoriten mit /profile show und /profile edit.",
   "plugin.plugin_profile.setting.color": "Standardfarbe der Steckbriefe",
   "plugin.plugin_profile.node.show.label": "Profil zeigen",
   "plugin.plugin_profile.node.show.description": "Der Steckbrief eines Mitglieds; eigene Profile bekommen Bearbeiten-Buttons.",

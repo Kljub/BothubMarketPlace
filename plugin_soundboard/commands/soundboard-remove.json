@@ -1,5 +1,5 @@
 {
-  "name": "soundboard-remove",
+  "name": "soundboard remove",
   "description": "Removes a sound",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "soundboard-remove",
+          "command_name": "soundboard remove",
           "description": "Removes a sound",
           "permissions": {
             "allowed_roles": [

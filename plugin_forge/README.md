@@ -5,8 +5,8 @@ server in Discord, like the ArcEnCiel plugin.
 
 | Command | What it does |
 |---|---|
-| `/forge-imagine prompt [neg_prompt] [steps] [cfg] [width] [height] [seed] [model]` | Text to image |
-| `/forge-img2img image prompt [strength] [neg_prompt] [steps] [seed] [model]` | A new image from your image |
+| `/forge imagine prompt [neg_prompt] [steps] [cfg] [width] [height] [seed] [model]` | Text to image |
+| `/forge img2img image prompt [strength] [neg_prompt] [steps] [seed] [model]` | A new image from your image |
 
 The image comes into the channel with a second embed: prompt, negative
 prompt, seed, size, steps, CFG, sampler and model. Buttons under it:

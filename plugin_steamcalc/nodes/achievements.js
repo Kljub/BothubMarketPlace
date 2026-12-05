@@ -1,4 +1,4 @@
-// Node plugin.plugin_steamcalc.achievements (/steam-achievements): progress
+// Node plugin.plugin_steamcalc.achievements (/steam achievements): progress
 // of a player in a game: unlocked of all, latest, rarest unlocked and the
 // easiest still missing. Results: '' (player name), .game, .unlocked,
 // .total, .percent. Ports: replied, next, not_found, private, not_set_up, failed.

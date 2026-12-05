@@ -1,5 +1,5 @@
 {
-  "name": "steam-achievements",
+  "name": "steam achievements",
   "description": "Shows the Steam achievements of a player in a game",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "steam-achievements",
+          "command_name": "steam achievements",
           "description": "Shows the Steam achievements of a player in a game"
         },
         "position": {

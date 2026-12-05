@@ -1,5 +1,5 @@
 {
-  "name": "jellyfin-favorites-add",
+  "name": "jellyfin favorites add",
   "description": "Adds a movie or show to your Jellyfin favorites",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "jellyfin-favorites-add",
+          "command_name": "jellyfin favorites add",
           "description": "Adds a movie or show to your Jellyfin favorites",
           "hide_replies": true,
           "visibility_option": "visibility"

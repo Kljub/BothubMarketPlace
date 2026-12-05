@@ -20,7 +20,7 @@ export default async function show(ctx, { config, vars, interaction }) {
   const results = { '': member.displayName, '.about': String(profile.about ?? ''), '.empty': String(empty) };
   if (interaction) {
     if (empty) {
-      const text = target === me ? '📇 You have no profile yet. Create it with /profile-edit.' : `📇 **${member.displayName}** has no profile yet.`;
+      const text = target === me ? '📇 You have no profile yet. Create it with /profile edit.' : `📇 **${member.displayName}** has no profile yet.`;
       await ctx.interaction.reply(interaction, text, { ephemeral: true });
     } else {
       await ctx.interaction.reply(interaction, profileMessage(profile, member, { color: String(setting(ctx, 'color', '#e879f9')), own: target === me }));

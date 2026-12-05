@@ -1,4 +1,4 @@
-// Node plugin.plugin_riotstats.stats (/valorant, /lol, /tft, /lor): the
+// Node plugin.plugin_riotstats.stats (/riot valorant, /riot lol, /riot tft, /riot lor): the
 // profile of a Riot ID (or of a linked member) in one game. With a command it
 // answers itself with an embed.
 // Results: '' (Riot ID), .rank, .points (RR or LP), .winrate (TFT: top 4 %),

@@ -1,5 +1,5 @@
 {
-  "name": "botlife-top",
+  "name": "botlife top",
   "description": "The BotLife ranking of this server",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "botlife-top",
+          "command_name": "botlife top",
           "description": "The BotLife ranking of this server"
         },
         "position": {

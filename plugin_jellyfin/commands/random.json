@@ -1,5 +1,5 @@
 {
-  "name": "jellyfin-random",
+  "name": "jellyfin random",
   "description": "A random title from Jellyfin",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "jellyfin-random",
+          "command_name": "jellyfin random",
           "description": "A random title from Jellyfin",
           "hide_replies": false,
           "visibility_option": "visibility"

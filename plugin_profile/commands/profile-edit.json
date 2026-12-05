@@ -1,5 +1,5 @@
 {
-  "name": "profile-edit",
+  "name": "profile edit",
   "description": "Edits your profile card",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "profile-edit",
+          "command_name": "profile edit",
           "description": "Edits your profile card"
         },
         "position": {

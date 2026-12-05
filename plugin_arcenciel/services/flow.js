@@ -1,4 +1,4 @@
-// Service "flow": what /imagine, /img2img and /autotag share: the hourly
+// Service "flow": what /arc imagine, /arc img2img and /arc autotag share: the hourly
 // limit per member, the NSFW rule, answering the command and posting the
 // finished image. Generation takes longer than a block may run, so the block
 // answers at once ("⏳ …") and the rest runs on in the plugin process: it

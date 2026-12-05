@@ -1,4 +1,4 @@
-// Cooldown Reminders: members start a reminder for a cooldown (/cooldown
+// Cooldown Reminders: members start a reminder for a cooldown (/cooldown start
 // <name>, e.g. "daily" of another bot's command); when it is over, the bot
 // sends a direct message (or posts in the channel, setting "delivery").
 // The bot owner lists the cooldowns with their minutes; custom ones with a
@@ -58,7 +58,7 @@ export async function list(ctx, { vars, interaction }) {
 export async function stop(ctx, { config, vars, interaction }) {
   const due = await readJson(ctx, 'due', []);
   const rest = due.filter((d) => !(d.g === vars['server.id'] && d.u === vars['user.id'] && (norm(config.name) === 'all' || norm(d.name) === norm(config.name))));
-  if (rest.length === due.length) return answer(ctx, interaction, false, '❌ No such reminder. See /cooldowns.');
+  if (rest.length === due.length) return answer(ctx, interaction, false, '❌ No such reminder. See /cooldown list.');
   await writeJson(ctx, 'due', rest);
   return answer(ctx, interaction, true, `🗑️ Stopped ${due.length - rest.length} reminder(s).`, String(due.length - rest.length));
 }

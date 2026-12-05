@@ -125,7 +125,7 @@ test('status and now playing only show shared libraries', async () => {
   const { ctx } = setup();
   const st = await runBlock(plugin, 'status', ctx, { vars });
   assert.equal(st.port, 'online');
-  assert.deepEqual([st.results['.version'], st.results['.playing'], st.results['.linked'], st.results['.libraries']], ['10.11.2', '1', 'Not linked (/jellyfin-link)', '2']);
+  assert.deepEqual([st.results['.version'], st.results['.playing'], st.results['.linked'], st.results['.libraries']], ['10.11.2', '1', 'Not linked (/jellyfin link)', '2']);
   const np = await runBlock(plugin, 'now_playing', ctx);
   assert.equal(np.results['.count'], '1');
   assert.match(np.results[''], /▶️ \*\*Arrival\*\* \(2016\) · ann/);

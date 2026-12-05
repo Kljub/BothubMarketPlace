@@ -8,11 +8,11 @@ as nickname. Uses the public Roblox web APIs; no key needed.
 
 ## How members verify
 
-1. `/roblox-verify username` (or the button "Verify with Roblox" of the
+1. `/roblox verify username` (or the button "Verify with Roblox" of the
    panel, which asks for the username in a form).
 2. The bot answers privately with a phrase like `bothub river comet maple
    ember`: the member puts it into their Roblox profile ("About") and
-   presses **Done** (or runs `/roblox-verify` again) within 30 minutes.
+   presses **Done** (or runs `/roblox verify` again) within 30 minutes.
 3. The bot finds the phrase in the profile and links the account. The
    phrase can be removed afterwards.
 
@@ -33,15 +33,15 @@ bot.
 Roles are taken away when a rank or a game pass no longer fits (setting).
 The bot updates everyone's roles every 6 to 48 hours (in small steps every
 10 minutes), a member who joins a server gets their roles at once, and
-`/roblox-update [member]` updates one member now.
+`/roblox update [member]` updates one member now.
 
 ## Commands
 
-- `/roblox-verify [username]`
-- `/roblox-profile [member] [username]`: avatar, names, join date,
+- `/roblox verify [username]`
+- `/roblox profile [member] [username]`: avatar, names, join date,
   friends, followers, groups, linked Discord member.
-- `/roblox-update [member]`
-- `/roblox-unlink`
+- `/roblox update [member]`
+- `/roblox unlink`
 
 ## Blocks
 

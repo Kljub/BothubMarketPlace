@@ -1,5 +1,5 @@
 {
-  "name": "jellyfin-status",
+  "name": "jellyfin status",
   "description": "Shows the state of the Jellyfin server",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "jellyfin-status",
+          "command_name": "jellyfin status",
           "description": "Shows the state of the Jellyfin server",
           "hide_replies": true,
           "visibility_option": "visibility"

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_patreon",
   "name": "Patreon Linking",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Patreon tiers become Discord roles: patrons who connected Discord in Patreon get the role of their tier on every server of the bot, automatically and without signing in again. Sync every few minutes plus webhooks, a role for former patrons, announcements of new patrons.",
   "developer": {
     "name": "BotHub"

@@ -1,5 +1,5 @@
 {
-  "name": "soundboard-list",
+  "name": "soundboard list",
   "description": "Lists the sounds",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "soundboard-list",
+          "command_name": "soundboard list",
           "description": "Lists the sounds"
         },
         "position": {

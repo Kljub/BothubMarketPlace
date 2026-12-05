@@ -1,6 +1,6 @@
 # Casino
 
-`/coinflip`, `/dice`, `/slots`, `/roulette`, `/blackjack` (hit, stand,
+`/casino coinflip`, `/casino dice`, `/casino slots`, `/casino roulette`, `/casino blackjack` (hit, stand,
 split once): bets from the bot's Economy module, every result with a
 "🔄 Again" button for the same bet. Each game pays its fair odds (expected
 value 1x the bet) times the RTP setting, so the house edge comes only from

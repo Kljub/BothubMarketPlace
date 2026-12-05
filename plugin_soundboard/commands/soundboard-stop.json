@@ -1,5 +1,5 @@
 {
-  "name": "soundboard-stop",
+  "name": "soundboard stop",
   "description": "Stops the sound and leaves the voice channel",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "soundboard-stop",
+          "command_name": "soundboard stop",
           "description": "Stops the sound and leaves the voice channel"
         },
         "position": {

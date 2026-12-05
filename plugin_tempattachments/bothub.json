@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_tempattachments",
   "name": "Temp Attachments",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Files or texts behind an access button: password, start and end date, max. uses, once per member and role limits.",
   "developer": {
     "name": "BotHub"

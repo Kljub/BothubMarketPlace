@@ -1,5 +1,5 @@
 {
-  "name": "anisearch-tracked",
+  "name": "anisearch tracked",
   "description": "Shows the tracked anime",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "anisearch-tracked",
+          "command_name": "anisearch tracked",
           "description": "Shows the tracked anime"
         },
         "position": {

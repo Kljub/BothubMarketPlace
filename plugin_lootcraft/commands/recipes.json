@@ -1,5 +1,5 @@
 {
-  "name": "recipes",
+  "name": "loot recipes",
   "description": "Lists all smelting and crafting recipes",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "recipes",
+          "command_name": "loot recipes",
           "description": "Lists all smelting and crafting recipes"
         },
         "position": {

@@ -1,5 +1,5 @@
 {
-  "name": "botlife",
+  "name": "botlife play",
   "description": "Your BotLife: live a life year by year",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "botlife",
+          "command_name": "botlife play",
           "description": "Your BotLife: live a life year by year"
         },
         "position": {

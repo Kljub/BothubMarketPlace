@@ -82,7 +82,7 @@ export function rankView(L, game, rank) {
   return { score: lol.rankScore(e), text: e ? `**${lol.rankName(e)}** · ${e.leaguePoints} LP` : t(L, 'unranked') };
 }
 
-/** /valorant, /lol, /tft, /lor: { message, results }. */
+/** /riot valorant, /riot lol, /riot tft, /riot lor: { message, results }. */
 export async function stats(ctx, L, game, acc) {
   if (game === 'valorant') {
     const size = Math.max(5, Math.min(50, Number(setting(ctx, 'matches_window', 20)) || 20));
@@ -118,7 +118,7 @@ export async function stats(ctx, L, game, acc) {
   return { message: { embeds: [lor.statsEmbed(L, acc, list, color(ctx))] }, results: { '.rank': '', '.points': '0', '.winrate': String(sum.rate), '.kda': '', '.games': String(sum.games) } };
 }
 
-/** /valorant-matches, /lol-matches, /tft-matches: { message, count }. */
+/** /riot valorant-matches, /riot lol-matches, /riot tft-matches: { message, count }. */
 export async function matches(ctx, L, game, acc, rawMode) {
   const modes = MODES[game];
   const mode = modes.includes(String(rawMode ?? '').toLowerCase()) ? String(rawMode).toLowerCase() : modes[0];

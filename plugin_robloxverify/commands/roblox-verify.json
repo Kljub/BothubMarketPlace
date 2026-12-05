@@ -1,5 +1,5 @@
 {
-  "name": "roblox-verify",
+  "name": "roblox verify",
   "description": "Link your Roblox account and get your roles",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "roblox-verify",
+          "command_name": "roblox verify",
           "description": "Link your Roblox account and get your roles"
         },
         "position": {

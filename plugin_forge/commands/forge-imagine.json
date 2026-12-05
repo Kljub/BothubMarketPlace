@@ -1,5 +1,5 @@
 {
-  "name": "forge-imagine",
+  "name": "forge imagine",
   "description": "Generates an image from a prompt (Stable Diffusion Forge)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "forge-imagine",
+          "command_name": "forge imagine",
           "description": "Generates an image from a prompt (Stable Diffusion Forge)"
         },
         "position": {

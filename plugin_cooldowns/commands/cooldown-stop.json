@@ -1,5 +1,5 @@
 {
-  "name": "cooldown-stop",
+  "name": "cooldown stop",
   "description": "Stops a cooldown reminder",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "cooldown-stop",
+          "command_name": "cooldown stop",
           "description": "Stops a cooldown reminder"
         },
         "position": {

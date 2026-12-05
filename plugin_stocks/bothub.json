@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_stocks",
   "name": "Stock Market",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "A fictional stock market per server: prices move every interval, members buy and sell shares with Economy money; a live price board in a channel of your choice.",
   "developer": {
     "name": "BotHub"

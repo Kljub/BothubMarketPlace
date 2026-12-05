@@ -19,7 +19,7 @@ test('profile: empty at first, edit form, saved card with buttons', async () => 
   let out = await runBlock(plugin, 'show', ctx, { config: { user: '' }, vars: vars(), interaction: 'cmd-1' });
   assert.equal(out.results['.empty'], 'true');
   assert.match(ctx.answers.at(-1).message, /no profile yet/);
-  // /profile-edit favorites opens the second form.
+  // /profile edit favorites opens the second form.
   out = await runBlock(plugin, 'edit', ctx, { config: { section: 'favorites' }, vars: vars(), interaction: 'cmd-2' });
   assert.equal(out.port, 'opened');
   const modal = ctx.answers.filter((a) => a.kind === 'showModal').at(-1).modal;

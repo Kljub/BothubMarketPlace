@@ -26,16 +26,16 @@ plugin never sees the keys: the bot adds them to the requests
 
 | Command | What it shows |
 |---|---|
-| `/valorant [player] [member]` | Rank, RR, last change, peak, season, level, player card; K/D, KDA, HS %, ADR, ACS and win rate of the last competitive matches; agents, maps |
-| `/valorant-matches [player] [member] [mode]` | Last 8 matches (competitive, unrated, swiftplay, spikerush, deathmatch, teamdeathmatch, premier, all) |
-| `/lol [player] [member]` | Solo/Duo and Flex rank with LP and win rate, level, top 3 mastery; last 10 matches: win rate, KDA, CS/min, main role, champions |
-| `/lol-matches [player] [member] [mode]` | Last 8 matches (all, ranked, flex, normal, quickplay, aram, arena) |
-| `/tft [player] [member]` | Ranked, Double Up and Hyper Roll ranks, level; last 10 games: average place, top 4 %, wins, favorite traits |
-| `/tft-matches [player] [member] [mode]` | Last 8 games with place and traits (all, ranked, normal, hyperroll, doubleup) |
-| `/lor [player] [member]` | Last matches of Legends of Runeterra: win rate, regions, modes (the API has no ranks below Master) |
-| `/riot-link player` | Links your Riot ID on this server; it is used for every game |
-| `/riot-unlink` | Removes the link |
-| `/riot-leaderboard [game]` | Linked members by rank in Valorant, LoL or TFT |
+| `/riot valorant [player] [member]` | Rank, RR, last change, peak, season, level, player card; K/D, KDA, HS %, ADR, ACS and win rate of the last competitive matches; agents, maps |
+| `/riot valorant-matches [player] [member] [mode]` | Last 8 matches (competitive, unrated, swiftplay, spikerush, deathmatch, teamdeathmatch, premier, all) |
+| `/riot lol [player] [member]` | Solo/Duo and Flex rank with LP and win rate, level, top 3 mastery; last 10 matches: win rate, KDA, CS/min, main role, champions |
+| `/riot lol-matches [player] [member] [mode]` | Last 8 matches (all, ranked, flex, normal, quickplay, aram, arena) |
+| `/riot tft [player] [member]` | Ranked, Double Up and Hyper Roll ranks, level; last 10 games: average place, top 4 %, wins, favorite traits |
+| `/riot tft-matches [player] [member] [mode]` | Last 8 games with place and traits (all, ranked, normal, hyperroll, doubleup) |
+| `/riot lor [player] [member]` | Last matches of Legends of Runeterra: win rate, regions, modes (the API has no ranks below Master) |
+| `/riot link player` | Links your Riot ID on this server; it is used for every game |
+| `/riot unlink` | Removes the link |
+| `/riot leaderboard [game]` | Linked members by rank in Valorant, LoL or TFT |
 
 A player is a Riot ID with the tag (`Name#EUW`) or a tracker.gg profile link.
 Without a player the command uses your linked Riot ID (or the member's).
@@ -60,7 +60,7 @@ is posted.
 ## Settings
 
 Language (en/de), embed color, Riot account region, Valorant platform
-(PC/console), Valorant matches counted in `/valorant`, tracker channel,
+(PC/console), Valorant matches counted in `/riot valorant`, tracker channel,
 tracking per game, post every match, post rank changes, ping the linked
 member, max. tracked players, tracked players list.
 

@@ -1,5 +1,5 @@
 {
-  "name": "sitestatus",
+  "name": "site status",
   "description": "Shows the status of a website or service",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "sitestatus",
+          "command_name": "site status",
           "description": "Shows the status of a website or service"
         },
         "position": {

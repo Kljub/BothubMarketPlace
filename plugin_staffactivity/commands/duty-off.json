@@ -1,5 +1,5 @@
 {
-  "name": "duty-off",
+  "name": "duty off",
   "description": "Sets you off duty (red)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "duty-off",
+          "command_name": "duty off",
           "description": "Sets you off duty (red)",
           "permissions": {
             "allowed_roles": [

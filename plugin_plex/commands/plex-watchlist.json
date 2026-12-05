@@ -1,5 +1,5 @@
 {
-  "name": "plex-watchlist",
+  "name": "plex watchlist list",
   "description": "Shows your Plex watchlist",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "plex-watchlist",
+          "command_name": "plex watchlist list",
           "description": "Shows your Plex watchlist",
           "hide_replies": true,
           "visibility_option": "visibility"

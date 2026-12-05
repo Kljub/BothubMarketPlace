@@ -9,7 +9,7 @@ import { rankName, rankScore } from '../services/lol.js';
 
 const RIOT_ONLY = { RIOT_API_KEY: 'riot-key' };
 
-test('/lol: ranks, mastery and the last matches; matches are cached', async () => {
+test('/riot lol: ranks, mastery and the last matches; matches are cached', async () => {
   const seen = [];
   const ctx = ctxWith(freshState(), { seen });
   const out = await runBlock(plugin, 'stats', ctx, { config: { game: 'lol', player: 'Kljub#EUW' }, vars: vars(), interaction: 'c-1' });
@@ -32,7 +32,7 @@ test('/lol: ranks, mastery and the last matches; matches are cached', async () =
   assert.equal(seen.filter((r) => /\/matches\/L\d$/.test(r.url)).length, before, 'known matches are not loaded again');
 });
 
-test('/lol-matches: queue filter goes to Riot', async () => {
+test('/riot lol-matches: queue filter goes to Riot', async () => {
   const seen = [];
   const ctx = ctxWith(freshState(), { seen });
   const out = await runBlock(plugin, 'matches', ctx, { config: { game: 'lol', player: 'Kljub#EUW', mode: 'aram' }, vars: vars(), interaction: 'm-1' });
@@ -41,7 +41,7 @@ test('/lol-matches: queue filter goes to Riot', async () => {
   assert.match(ctx.answers.at(-1).message.embeds[0].description, /^🔴 \*\*Ezreal\*\* · ARAM · 3\/7\/4 · 200 CS \(6\.7\) · 30:00 · <t:1760000000:R>$/);
 });
 
-test('/tft and /tft-matches: rank, average place, traits; TFT falls back to RIOT_API_KEY', async () => {
+test('/riot tft and /riot tft-matches: rank, average place, traits; TFT falls back to RIOT_API_KEY', async () => {
   const ctx = ctxWith(freshState(), { secrets: RIOT_ONLY });
   const out = await runBlock(plugin, 'stats', ctx, { config: { game: 'tft', player: 'Kljub#EUW' }, vars: vars(), interaction: 't-1' });
   assert.deepEqual([out.results['.rank'], out.results['.kda'], out.results['.winrate']], ['Platinum IV', '3.00', '50']);
@@ -56,7 +56,7 @@ test('/tft and /tft-matches: rank, average place, traits; TFT falls back to RIOT
   assert.match(none.results['.error'], /RIOT_TFT_API_KEY or RIOT_API_KEY/);
 });
 
-test('/lor: last matches with regions', async () => {
+test('/riot lor: last matches with regions', async () => {
   const ctx = ctxWith();
   const out = await runBlock(plugin, 'stats', ctx, { config: { game: 'lor', player: 'Kljub#EUW' }, vars: vars(), interaction: 'r-1' });
   assert.deepEqual([out.results['.winrate'], out.results['.games']], ['50', '2']);

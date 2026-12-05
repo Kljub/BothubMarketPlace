@@ -1,6 +1,6 @@
-// Node plugin.plugin_riotstats.leaderboard (/riot-leaderboard): the linked
+// Node plugin.plugin_riotstats.leaderboard (/riot leaderboard): the linked
 // members of this server by rank in one game (values saved by the tracker,
-// the game commands and /riot-link; no requests).
+// the game commands and /riot link; no requests).
 // Results: '' (the list as text), .count, .error. Ports: replied, next, failed.
 import { guarded } from '../services/answer.js';
 import { cachedAccount, GAME_NAMES, RANKED, rankView, stateKey } from '../services/games.js';

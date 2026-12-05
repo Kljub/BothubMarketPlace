@@ -1,5 +1,5 @@
 {
-  "name": "dice",
+  "name": "casino dice",
   "description": "Guess the die (1-6), 6x the bet",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "dice",
+          "command_name": "casino dice",
           "description": "Guess the die (1-6), 6x the bet"
         },
         "position": {

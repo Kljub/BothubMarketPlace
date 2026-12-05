@@ -1,5 +1,5 @@
 {
-  "name": "rps",
+  "name": "rps play",
   "description": "Rock, paper, scissors against the bot",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "rps",
+          "command_name": "rps play",
           "description": "Rock, paper, scissors against the bot"
         },
         "position": {

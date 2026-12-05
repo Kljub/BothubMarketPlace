@@ -29,7 +29,7 @@ export async function call(ctx, request) {
     throw err;
   }
   if (res.status === 401) throw new ArcError('Arc en Ciel refused the API key (wrong or revoked key).');
-  if (res.status === 403) throw new ArcError('The API key may not do this (scope GeneratorWrite needed; /autotag also needs the Artist role on Arc en Ciel).');
+  if (res.status === 403) throw new ArcError('The API key may not do this (scope GeneratorWrite needed; /arc autotag also needs the Artist role on Arc en Ciel).');
   if (res.status === 429) throw new ArcError('Arc en Ciel: too many requests or no quota left right now. Try again later.');
   if (res.status >= 400) {
     const reason = res.json && typeof res.json === 'object' ? String(res.json.error ?? res.json.message ?? '') : '';
@@ -66,7 +66,7 @@ export function jobBody(ctx, input, sfwMode) {
     const v = String(setting(ctx, key, '')).trim();
     if (v) body[field] = v;
   }
-  // The member's own model (/arc-models) wins over the settings page.
+  // The member's own model (/arc models) wins over the settings page.
   if (String(input.model ?? '').trim()) body.modelName = String(input.model).trim();
   if (input.imagePath) {
     body.imagePath = input.imagePath;

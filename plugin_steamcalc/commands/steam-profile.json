@@ -1,5 +1,5 @@
 {
-  "name": "steam-profile",
+  "name": "steam profile",
   "description": "Shows the Steam profile of a player",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "steam-profile",
+          "command_name": "steam profile",
           "description": "Shows the Steam profile of a player"
         },
         "position": {

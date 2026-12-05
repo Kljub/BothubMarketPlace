@@ -1,5 +1,5 @@
 // Node plugin.plugin_websitestatus.report: a member reports a problem with a
-// website or service of the settings (/sitereport). Enough reports in the
+// website or service of the settings (/site report). Enough reports in the
 // window make it a warning (services/reports.js); the report that reaches
 // the threshold starts a check round at once, so board and alerts follow.
 // Ports: "replied" (command), "next", "duplicate" (reported already),

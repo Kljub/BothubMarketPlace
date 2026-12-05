@@ -1,11 +1,11 @@
 {
   "plugin.plugin_robloxverify.name": "Roblox Verification",
-  "plugin.plugin_robloxverify.description": "Roblox account verification: members prove their account with a phrase in their Roblox profile and get a verified role, roles by group rank (rank binds) and game passes, and their Roblox name as nickname. /roblox-profile shows any Roblox profile.",
+  "plugin.plugin_robloxverify.description": "Roblox account verification: members prove their account with a phrase in their Roblox profile and get a verified role, roles by group rank (rank binds) and game passes, and their Roblox name as nickname. /roblox profile shows any Roblox profile.",
   "plugin.plugin_robloxverify.setting.language": "Language",
   "plugin.plugin_robloxverify.setting.language.en": "English",
   "plugin.plugin_robloxverify.setting.language.de": "German",
   "plugin.plugin_robloxverify.setting.start": "Start the verification with",
-  "plugin.plugin_robloxverify.setting.start_hint": "Command: /roblox-verify (switch it on under Commands). Button: a panel in the panel channel with a button and a form.",
+  "plugin.plugin_robloxverify.setting.start_hint": "Command: /roblox verify (switch it on under Commands). Button: a panel in the panel channel with a button and a form.",
   "plugin.plugin_robloxverify.setting.start.command": "Command",
   "plugin.plugin_robloxverify.setting.start.button": "Button",
   "plugin.plugin_robloxverify.setting.panel_channel": "Panel channel",

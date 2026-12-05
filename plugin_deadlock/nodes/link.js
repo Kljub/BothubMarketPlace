@@ -1,4 +1,4 @@
-// Node plugin.plugin_deadlock.link (/deadlock-link, /deadlock-unlink): a
+// Node plugin.plugin_deadlock.link (/deadlock link, /deadlock unlink): a
 // member links a Steam account on this server (up to 5, setting
 // "max_accounts") or removes one or all of them.
 // Results: '' (account name), .accountid, .count (linked accounts), .error.

@@ -1,5 +1,5 @@
 {
-  "name": "valorant-matches",
+  "name": "riot valorant-matches",
   "description": "The last Valorant matches of a Riot ID",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "valorant-matches",
+          "command_name": "riot valorant-matches",
           "description": "The last Valorant matches of a Riot ID"
         },
         "position": {

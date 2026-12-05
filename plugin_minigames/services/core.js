@@ -65,7 +65,7 @@ export async function puzzleReward(ctx, guild, user) {
   return `\nReward: ${money(ctx, amount)}.`;
 }
 
-/** Cooldown check for /beg and /fish: text when still waiting, else null (and starts it). */
+/** Cooldown check for /minigame beg and /minigame fish: text when still waiting, else null (and starts it). */
 export async function cooldown(ctx, name, guild, user, minutes) {
   const key = `cd:${name}:${guild}:${user}`;
   const ms = Number(minutes) * 60_000;

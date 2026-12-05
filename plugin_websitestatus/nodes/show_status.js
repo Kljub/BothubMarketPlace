@@ -1,5 +1,5 @@
 // Node plugin.plugin_websitestatus.show_status: the status of one website or
-// service (/sitestatus name), or of all of them (no name), from the last
+// service (/site status name), or of all of them (no name), from the last
 // check round. Answers the command ephemeral; ports "replied", "next",
 // "not_found".
 import { entries, findEntry, line, STATUS, TEXT } from '../services/monitor.js';

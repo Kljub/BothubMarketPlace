@@ -93,7 +93,7 @@
   "plugin.plugin_websitestatus.setting.services.service.steam": "Steam-Gameserver",
   "plugin.plugin_websitestatus.setting.services.link": "Meldeseite (optional, https)",
   "plugin.plugin_websitestatus.setting.reports": "Nutzermeldungen",
-  "plugin.plugin_websitestatus.setting.reports_hint": "Mitglieder melden Probleme mit /sitereport, wie bei allestörungen.de. Genug Meldungen im Zeitfenster machen eine Website oder einen Dienst zur Warnung, auch wenn der Check in Ordnung ist.",
+  "plugin.plugin_websitestatus.setting.reports_hint": "Mitglieder melden Probleme mit /site report, wie bei allestörungen.de. Genug Meldungen im Zeitfenster machen eine Website oder einen Dienst zur Warnung, auch wenn der Check in Ordnung ist.",
   "plugin.plugin_websitestatus.setting.report_threshold": "Warnung ab Meldungen",
   "plugin.plugin_websitestatus.setting.report_threshold_hint": "Verschiedene Mitglieder im Zeitfenster. Jedes Mitglied zählt einmal pro Website oder Dienst.",
   "plugin.plugin_websitestatus.setting.report_window": "Zeitfenster der Meldungen",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "plugin_staffactivity",
   "name": "Staff Activity",
-  "version": "1.1.0",
-  "description": "Who of the staff is on duty right now: /duty-on, /duty-idle and /duty-off, shown on a live status board (green, yellow, red) by team. Bots of a team show their Discord status.",
+  "version": "1.2.0",
+  "description": "Who of the staff is on duty right now: /duty on, /duty idle and /duty off, shown on a live status board (green, yellow, red) by team. Bots of a team show their Discord status.",
   "developer": {
     "name": "BotHub"
   },

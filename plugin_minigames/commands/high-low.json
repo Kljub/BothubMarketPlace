@@ -1,5 +1,5 @@
 {
-  "name": "high-low",
+  "name": "minigame high-low",
   "description": "Higher or lower? Every right guess raises the prize",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "high-low",
+          "command_name": "minigame high-low",
           "description": "Higher or lower? Every right guess raises the prize"
         },
         "position": {

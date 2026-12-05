@@ -1,5 +1,5 @@
 {
-  "name": "sitecheck",
+  "name": "site check",
   "description": "Checks the websites now and shows their status",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "sitecheck",
+          "command_name": "site check",
           "description": "Checks the websites now and shows their status"
         },
         "position": {

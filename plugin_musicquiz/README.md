@@ -2,7 +2,7 @@
 
 Version 1.0.0
 
-Guess the song. `/musicquiz` starts a quiz in the channel: each round a
+Guess the song. `/musicquiz start` starts a quiz in the channel: each round a
 30 second clip plays in the voice channel and a message shows four answers
 as buttons. The first member with the right answer wins the round (1 point);
 a wrong guess locks that member out until the next round. The round message
@@ -18,7 +18,7 @@ account):
   metal, German music, latin, country, jazz, classical, films & games, kids
 - Decades: 60s, 70s, 80s, 90s, 2000s, 2010s (the biggest Deezer playlist of
   that decade)
-- Any public Deezer playlist: `/musicquiz playlist:https://www.deezer.com/playlist/…`
+- Any public Deezer playlist: `/musicquiz start playlist:https://www.deezer.com/playlist/…`
 
 Songs repeat no artist while the source has enough different ones. The
 question is the song title, the artist, or mixed.
@@ -34,12 +34,12 @@ question is the song title, the artist, or mixed.
 
 ## Commands
 
-- `/musicquiz [genre] [rounds] [mode] [playlist]`: starts the quiz; the
+- `/musicquiz start [genre] [rounds] [mode] [playlist]`: starts the quiz; the
   member must be in a voice channel, the bot joins it.
-- `/musicquiz-stop`: ends the quiz. The starter can do so at once, others
+- `/musicquiz stop`: ends the quiz. The starter can do so at once, others
   three minutes after the last round started. "⏹️ Stop quiz" on the round
   message does the same.
-- `/musicquiz-top [by]`: the server leaderboard by points, right answers or
+- `/musicquiz top [by]`: the server leaderboard by points, right answers or
   quiz wins.
 
 One quiz runs per server at a time.

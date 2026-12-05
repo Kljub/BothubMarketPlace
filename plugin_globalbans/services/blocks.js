@@ -1,4 +1,4 @@
-// Blocks behind /globalban and /globalunban: ban or unban a user on every
+// Blocks behind /globalban add and /globalban remove: ban or unban a user on every
 // server of the bot (also the one the command runs on).
 import { enqueue, ids, isTrusted, work } from './bans.js';
 

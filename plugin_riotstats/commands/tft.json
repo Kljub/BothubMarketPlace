@@ -1,5 +1,5 @@
 {
-  "name": "tft",
+  "name": "riot tft",
   "description": "Teamfight Tactics ranks and stats of a Riot ID",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "tft",
+          "command_name": "riot tft",
           "description": "Teamfight Tactics ranks and stats of a Riot ID"
         },
         "position": {

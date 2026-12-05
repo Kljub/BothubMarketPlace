@@ -2,12 +2,12 @@
 
 Sound clips members play in their voice channel.
 
-- `/soundboard` posts a panel with a button per sound (max. 25); a click
+- `/soundboard panel` posts a panel with a button per sound (max. 25); a click
   plays it in the clicker's voice channel.
-- `/soundboard-play sound`, `/soundboard-list`, `/soundboard-stop`.
+- `/soundboard play sound`, `/soundboard list`, `/soundboard stop`.
 - Sounds are listed on the plugin's settings page (with a player); upload
-  new ones there, or with `/soundboard-add name file`, and remove with
-  `/soundboard-remove name` (need "Manage Server"): mp3, ogg, wav or webm up
+  new ones there, or with `/soundboard add name file`, and remove with
+  `/soundboard remove name` (need "Manage Server"): mp3, ogg, wav or webm up
   to 8 MB, stored by BotHub.
 
 The bot leaves the voice channel a minute after the last sound. While other
@@ -21,4 +21,4 @@ Settings: volume.
 (the member's voice channel), `discord.guilds.read` (idle check).
 
 Ported from the v2 Soundboard plugin: uploads moved from the dashboard to
-`/soundboard-add`; the panel is new.
+`/soundboard add`; the panel is new.

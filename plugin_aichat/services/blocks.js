@@ -1,5 +1,5 @@
-// /ask and /ask-reset. The answer takes longer than a block may run, so
-// /ask answers at once ("thinking") and the rest runs on in the plugin
+// /ai ask and /ai reset. The answer takes longer than a block may run, so
+// /ai ask answers at once ("thinking") and the rest runs on in the plugin
 // process, then edits that answer (the handle lives 15 minutes). In an event
 // (e.g. "AI: answer mentions") "Post the answer" does the same with a
 // message in the event's channel.

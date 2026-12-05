@@ -36,7 +36,7 @@ const LABELS = { pronouns: 'Pronouns', age: 'Age', location: 'From', hobbies: 'H
 const ready = new WeakSet();
 async function ensureVariable(ctx) {
   if (ready.has(ctx)) return;
-  await ctx.variables.create({ key: VAR, name: 'Member profile', description: 'Profile card of /profile (one per member and server).', type: 'object', owner: 'member', perServer: true, default: {} });
+  await ctx.variables.create({ key: VAR, name: 'Member profile', description: 'Profile card of /profile show (one per member and server).', type: 'object', owner: 'member', perServer: true, default: {} });
   ready.add(ctx);
 }
 

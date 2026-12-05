@@ -1,4 +1,4 @@
-// Service "music": /jellyfin-play puts songs of the shared Jellyfin music
+// Service "music": /jellyfin play puts songs of the shared Jellyfin music
 // libraries into the bot's music queue (ctx.music.enqueue,
 // "modules.music.queue"): a song, an album, all songs of an artist or a
 // playlist. Each song is passed as a secret request (address secret

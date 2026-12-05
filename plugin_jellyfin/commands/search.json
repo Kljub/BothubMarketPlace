@@ -1,5 +1,5 @@
 {
-  "name": "jellyfin-search",
+  "name": "jellyfin search",
   "description": "Searches the Jellyfin libraries",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "jellyfin-search",
+          "command_name": "jellyfin search",
           "description": "Searches the Jellyfin libraries",
           "hide_replies": false,
           "visibility_option": "visibility"

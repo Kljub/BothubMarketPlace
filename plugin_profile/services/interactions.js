@@ -7,7 +7,7 @@ const color = (ctx) => String(setting(ctx, 'color', '#e879f9'));
 
 async function onlyOwner(ctx, ev, ownerId) {
   if (ev.user.id === ownerId) return true;
-  await ctx.interaction.reply(ev.handle, '❌ This is not your profile. Use /profile-edit for your own.', { ephemeral: true });
+  await ctx.interaction.reply(ev.handle, '❌ This is not your profile. Use /profile edit for your own.', { ephemeral: true });
   return false;
 }
 

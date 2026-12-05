@@ -1,5 +1,5 @@
 {
-  "name": "jellyfin-link",
+  "name": "jellyfin link",
   "description": "Links your Jellyfin account",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "jellyfin-link",
+          "command_name": "jellyfin link",
           "description": "Links your Jellyfin account",
           "hide_replies": true
         },

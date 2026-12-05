@@ -1,5 +1,5 @@
 {
-  "name": "patreon-sync",
+  "name": "patreon sync",
   "description": "Reads all patrons from Patreon now and updates the roles",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "patreon-sync",
+          "command_name": "patreon sync",
           "description": "Reads all patrons from Patreon now and updates the roles"
         },
         "position": {

@@ -93,6 +93,6 @@
   "plugin.plugin_amp.setting.managers_hint": "Log in, start, stop, restart, backups, settings and creating servers. Everyone may list servers and see their info.",
   "plugin.plugin_amp.setting.instances": "Game servers Discord may see",
   "plugin.plugin_amp.setting.instances_hint": "Loaded from AMP after the login and every 15 minutes. Check up to 25; the option \"server\" of the commands lists them. None checked: all are visible.",
-  "plugin.plugin_amp.setting.templates": "Templates for /amp-create",
+  "plugin.plugin_amp.setting.templates": "Templates for /amp create",
   "plugin.plugin_amp.setting.templates_hint": "Deployment templates of the AMP controller (AMP editions with templates). None checked: creating servers is off."
 }

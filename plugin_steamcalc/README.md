@@ -3,13 +3,13 @@
 Two commands for any Steam player (custom URL name, profile link or
 SteamID64):
 
-- **/steam-calc**: what the account is worth (current store prices of the
+- **/steam calc**: what the account is worth (current store prices of the
   owned games, and without sales), games owned and never played, total
   playtime and price per hour, level, badges, member since, bans and the
   five most played games. Link to the SteamDB calculator.
-- **/steam-profile**: status (or the game being played), level, member
+- **/steam profile**: status (or the game being played), level, member
   since, friends, games, bans and the games of the last two weeks.
-- **/steam-achievements**: progress of a player in a game (unlocked of
+- **/steam achievements**: progress of a player in a game (unlocked of
   all), the latest, the rarest unlocked and the easiest still missing (with
   how many players have each).
 - **Achievement tracker**: players of the settings are checked every 30

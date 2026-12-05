@@ -1,6 +1,6 @@
 // Service "watchlist": the member's Plex watchlist on Plex Discover
 // (https://discover.provider.plex.tv, "http.outbound", services.hosts),
-// with the member's own token from /plex-link (accounts.js, tok:<id>).
+// with the member's own token from /plex link (accounts.js, tok:<id>).
 import { clientId, tokenOf } from './accounts.js';
 
 const DISCOVER = 'https://discover.provider.plex.tv';

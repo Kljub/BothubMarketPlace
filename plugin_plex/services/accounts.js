@@ -4,7 +4,7 @@
 // "storage.global"):
 //   acc:<discordId>      {username, uuid, email, linkedAt}
 //   plexname:<lower>     discordId   (webhook "media.play" -> member)
-//   tok:<discordId>      the member's plex.tv token (watchlist); deleted by /plex-unlink
+//   tok:<discordId>      the member's plex.tv token (watchlist); deleted by /plex unlink
 // Per bot (ctx.storage):
 //   pin:<discordId>      {id, code, guild, expires}  (pending link, 15 min)
 // Links made before 1.2.0 live in ctx.storage; they move over when read.
@@ -102,7 +102,7 @@ export async function pollLinks(ctx) {
     const me = await ctx.http.get(`${PLEX_TV}/user`, { headers: plexHeaders(ctx, token) });
     await ctx.storage.delete(`pin:${userId}`);
     if (me.status >= 400 || !me.json?.username) continue;
-    // The member's token is kept for the watchlist only (global storage, removed by /plex-unlink).
+    // The member's token is kept for the watchlist only (global storage, removed by /plex unlink).
     const acc = { username: String(me.json.username), uuid: String(me.json.uuid ?? ''), email: String(me.json.email ?? ''), linkedAt: new Date().toISOString() };
     await ctx.globalStorage.set(`acc:${userId}`, JSON.stringify(acc));
     await ctx.globalStorage.set(`plexname:${acc.username.toLowerCase().slice(0, 100)}`, userId);

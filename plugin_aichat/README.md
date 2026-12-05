@@ -2,9 +2,9 @@
 
 Chat with an AI from Discord.
 
-- `/ask question [web]`: answers in the channel (the bot shows "thinking"
+- `/ai ask question [web]`: answers in the channel (the bot shows "thinking"
   and edits the answer in when it arrives, up to 60 seconds).
-- `/ask-reset`: the AI forgets your conversation.
+- `/ai reset`: the AI forgets your conversation.
 - Event **AI: answer mentions** (Custom Events, starts switched off): when
   someone mentions the bot (`@Bot …`) or replies to one of its messages,
   the AI answers in that channel. It is a normal builder event (trigger

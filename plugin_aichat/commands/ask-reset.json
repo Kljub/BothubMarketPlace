@@ -1,5 +1,5 @@
 {
-  "name": "ask-reset",
+  "name": "ai reset",
   "description": "The AI forgets your conversation",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "ask-reset",
+          "command_name": "ai reset",
           "description": "The AI forgets your conversation"
         },
         "position": {

@@ -1,4 +1,4 @@
-// Service "music": /plex-play puts songs of the shared Plex music libraries
+// Service "music": /plex play puts songs of the shared Plex music libraries
 // into the bot's music queue (ctx.music.enqueue, "modules.music.queue"): a
 // song, an album, all songs of an artist or a playlist. Each song is passed
 // as a secret request (address secret PLEX_URL… + the part's path, token

@@ -1,5 +1,5 @@
 {
-  "name": "fish",
+  "name": "minigame fish",
   "description": "Go fishing for coins",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "fish",
+          "command_name": "minigame fish",
           "description": "Go fishing for coins"
         },
         "position": {

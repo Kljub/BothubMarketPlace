@@ -1,5 +1,5 @@
 {
-  "name": "stock-sell",
+  "name": "stocks sell",
   "description": "Sells shares of a stock",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "stock-sell",
+          "command_name": "stocks sell",
           "description": "Sells shares of a stock"
         },
         "position": {

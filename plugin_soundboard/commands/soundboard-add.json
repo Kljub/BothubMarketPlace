@@ -1,5 +1,5 @@
 {
-  "name": "soundboard-add",
+  "name": "soundboard add",
   "description": "Adds a sound (mp3, ogg, wav, webm; max. 8 MB)",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "soundboard-add",
+          "command_name": "soundboard add",
           "description": "Adds a sound (mp3, ogg, wav, webm; max. 8 MB)",
           "permissions": {
             "allowed_roles": [

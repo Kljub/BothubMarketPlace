@@ -133,7 +133,7 @@ test('missing Steam key and broken status pages are warnings, not outages', asyn
   assert.match(text, /🟡 Status: \*\*Warning\*\* - Discord - unreadable status page/);
 });
 
-test('status block finds services by name; /sitecheck counts services', async () => {
+test('status block finds services by name; /site check counts services', async () => {
   const ctx = ctxWith(fresh());
   const out = await runBlock(plugin, 'check_now', ctx, { interaction: 'c' });
   assert.equal(out.results['.online'], '4');
@@ -148,7 +148,7 @@ test('durations', () => {
   assert.equal(duration(50 * 3_600_000), '2 d 2 h');
 });
 
-test('user reports: threshold makes a warning, one per member, /sitestatus shows it', async () => {
+test('user reports: threshold makes a warning, one per member, /site status shows it', async () => {
   const ctx = ctxWith(fresh(), { alert_on: 'warning', alert_after: '1', report_threshold: '2' });
   await runTask(plugin, 'tick', ctx);
   const report = (user, site = 'disc') => runBlock(plugin, 'report', ctx, { config: { site }, vars: { 'user.id': user }, interaction: `i-${user}` });

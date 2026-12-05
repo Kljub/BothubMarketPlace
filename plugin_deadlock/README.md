@@ -17,11 +17,11 @@ win rate, KDA, top heroes and recent matches for all of them.
 
 | Command | What it does |
 |---|---|
-| `/deadlock-link account:<…>` | Links a Steam account: profile link (`steamcommunity.com/profiles/…` or `/id/…`), SteamID64, SteamID3 or Deadlock account ID. Up to 5 per member (setting). Linking the same account again updates its name. |
-| `/deadlock-unlink [account:<…>]` | Removes one account (its number in the list, its name or its link) or, empty, all of them. |
-| `/deadlock-stats [player] [member]` | One embed per account: rank with badge, matches, wins and win rate, time played, matches in the last 30 days, KDA per match, damage and souls per minute, top 3 heroes, the last 10 results. Empty: your linked accounts; `member`: theirs; `player`: any Steam account or a Steam name. |
-| `/deadlock-matches [player] [member]` | The recent matches per account: hero, K/D/A, souls, length, mode, result. |
-| `/deadlock-leaderboard` | Every linked account of the server by rank (top 25). |
+| `/deadlock link account:<…>` | Links a Steam account: profile link (`steamcommunity.com/profiles/…` or `/id/…`), SteamID64, SteamID3 or Deadlock account ID. Up to 5 per member (setting). Linking the same account again updates its name. |
+| `/deadlock unlink [account:<…>]` | Removes one account (its number in the list, its name or its link) or, empty, all of them. |
+| `/deadlock stats [player] [member]` | One embed per account: rank with badge, matches, wins and win rate, time played, matches in the last 30 days, KDA per match, damage and souls per minute, top 3 heroes, the last 10 results. Empty: your linked accounts; `member`: theirs; `player`: any Steam account or a Steam name. |
+| `/deadlock matches [player] [member]` | The recent matches per account: hero, K/D/A, souls, length, mode, result. |
+| `/deadlock leaderboard` | Every linked account of the server by rank (top 25). |
 
 Links are kept per server.
 
@@ -30,7 +30,7 @@ Links are kept per server.
 - **Language**: English or German.
 - **Embed color** (stats embeds take the color of the rank).
 - **Max. Steam accounts per member** (1-5, default 5).
-- **Matches in /deadlock-matches** (3-15, default 8).
+- **Matches in /deadlock matches** (3-15, default 8).
 
 ## Blocks
 

@@ -1,4 +1,4 @@
-// Block behind /duty-on, /duty-idle and /duty-off: sets the status of the
+// Block behind /duty on, /duty idle and /duty off: sets the status of the
 // member who runs it (config.status: on, idle, off; config.note).
 import { isStaff, setStatus, texts, updateBoard } from './board.js';
 

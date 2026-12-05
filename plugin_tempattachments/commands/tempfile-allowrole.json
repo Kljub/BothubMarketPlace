@@ -1,5 +1,5 @@
 {
-  "name": "tempfile-allowrole",
+  "name": "tempfile allowrole",
   "description": "Lets a role open a temporary file",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "tempfile-allowrole",
+          "command_name": "tempfile allowrole",
           "description": "Lets a role open a temporary file",
           "permissions": {
             "allowed_roles": [

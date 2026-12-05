@@ -1,6 +1,6 @@
 {
   "plugin.plugin_steamcalc.name": "Steam Calc & Stats",
-  "plugin.plugin_steamcalc.description": "What a Steam account is worth (/steam-calc), Steam profiles (/steam-profile) and achievements (/steam-achievements, tracker for new unlocks).",
+  "plugin.plugin_steamcalc.description": "What a Steam account is worth (/steam calc), Steam profiles (/steam profile) and achievements (/steam achievements, tracker for new unlocks).",
   "plugin.plugin_steamcalc.setting.country": "Store country (prices and currency)",
   "plugin.plugin_steamcalc.setting.country_hint": "The account value uses the store prices of this country.",
   "plugin.plugin_steamcalc.setting.color": "Embed color",

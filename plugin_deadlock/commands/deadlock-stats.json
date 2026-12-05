@@ -1,5 +1,5 @@
 {
-  "name": "deadlock-stats",
+  "name": "deadlock stats",
   "description": "Deadlock rank, win rate, KDA and top heroes",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "deadlock-stats",
+          "command_name": "deadlock stats",
           "description": "Deadlock rank, win rate, KDA and top heroes"
         },
         "position": {

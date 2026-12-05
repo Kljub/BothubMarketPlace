@@ -1,5 +1,5 @@
 {
-  "name": "rps-duel",
+  "name": "rps duel",
   "description": "Challenge a member to rock, paper, scissors",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "rps-duel",
+          "command_name": "rps duel",
           "description": "Challenge a member to rock, paper, scissors"
         },
         "position": {

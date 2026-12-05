@@ -1,7 +1,7 @@
 // Logic of the BotLife blocks (nodes/<name>.js hand it to the SDK):
-//   start   (/botlife): opens the private panel, a new life when there is none
-//   profile (/botlife-profile): a member's life as a public card
-//   top     (/botlife-top): the server ranking
+//   start   (/botlife play): opens the private panel, a new life when there is none
+//   profile (/botlife profile): a member's life as a public card
+//   top     (/botlife top): the server ranking
 import { COUNTRIES } from './data.js';
 import { LifeError, newLife, money, netWorth } from './engine.js';
 import { lang, loadLife, options, rng, serverLives, withLife } from './flow.js';

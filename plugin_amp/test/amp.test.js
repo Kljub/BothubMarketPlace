@@ -159,7 +159,7 @@ test('power, backup, start of a stopped instance and access', async () => {
   assert.match(back.results[''], /Backup of \*\*Survival\*\* started: \*\*before update\*\*/);
   const backupCall = api.calls.find((c) => c.path.endsWith('/LocalFileBackupPlugin/TakeBackup'));
   assert.equal(backupCall.body.Title, 'before update');
-  // A button under /amp-info.
+  // A button under /amp info.
   await runComponent(plugin, 'amp', ctx, { data: `restart:${MC}`, user: { id: ADMIN, name: 'k', displayName: 'k' }, guildId: GUILD, channelId: CHANNEL });
   assert.match(text(lastAnswer(ctx)), /Restart of \*\*Survival\*\* sent/);
   assert.equal(api.state.mcState, 20);

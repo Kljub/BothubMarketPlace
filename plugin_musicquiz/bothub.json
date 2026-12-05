@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plugin_musicquiz",
   "name": "Music Quiz",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Guess the song: 30 second clips play in the voice channel, members pick the right title or artist with buttons. Charts, genres, decades or any Deezer playlist, points and a server leaderboard.",
   "developer": {
     "name": "BotHub"

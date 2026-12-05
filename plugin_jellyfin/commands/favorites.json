@@ -1,5 +1,5 @@
 {
-  "name": "jellyfin-favorites",
+  "name": "jellyfin favorites list",
   "description": "Shows your Jellyfin favorites",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "jellyfin-favorites",
+          "command_name": "jellyfin favorites list",
           "description": "Shows your Jellyfin favorites",
           "hide_replies": true,
           "visibility_option": "visibility"

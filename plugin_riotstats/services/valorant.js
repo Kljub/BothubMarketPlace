@@ -94,7 +94,7 @@ export function rankOf(data, L) {
   };
 }
 
-/** The embed of /valorant. */
+/** The embed of /riot valorant. */
 export function statsEmbed(L, acc, rank, sum, color) {
   const fields = [];
   if (rank) {
@@ -129,14 +129,14 @@ export function statsEmbed(L, acc, rank, sum, color) {
 
 const ICON = { win: '🟢', loss: '🔴', draw: '⚪' };
 
-/** One line of /valorant-matches. */
+/** One line of /riot valorant-matches. */
 export function matchLine(L, m) {
   const n = matchNumbers(m);
   const head = n.outcome ? `${ICON[n.outcome.result]} **${n.map}** ${n.outcome.score}` : `🔹 **${n.map}**`;
   return `${head} · ${n.mode} · ${n.agent} · ${n.k}/${n.d}/${n.a} · ACS ${n.acs} · HS ${n.hs} % · <t:${n.at}:R>`;
 }
 
-/** The embed of /valorant-matches. */
+/** The embed of /riot valorant-matches. */
 export function matchesEmbed(L, acc, matches, mode, color) {
   return {
     color,

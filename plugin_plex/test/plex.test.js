@@ -91,7 +91,7 @@ test('status and now playing only show shared libraries', async () => {
   const { ctx } = setup();
   const st = await runBlock(plugin, 'status', ctx, { vars });
   assert.equal(st.port, 'online');
-  assert.deepEqual([st.results['.version'], st.results['.playing'], st.results['.linked']], ['1.40.0', '1', 'Not linked (/plex-link)']);
+  assert.deepEqual([st.results['.version'], st.results['.playing'], st.results['.linked']], ['1.40.0', '1', 'Not linked (/plex link)']);
   const np = await runBlock(plugin, 'now_playing', ctx);
   assert.equal(np.results['.count'], '1');
   assert.doesNotMatch(np.results[''], /Hidden/);
@@ -244,7 +244,7 @@ test('several Plex servers: search, libraries and webhooks per server', async ()
   assert.deepEqual(ctx.sent.map((m) => m.message.embeds[0].title), ['🆕 Frieren 2']);
 });
 
-test('watchlist: list, add and remove with the member token from /plex-link', async () => {
+test('watchlist: list, add and remove with the member token from /plex link', async () => {
   const pin = { confirmed: false };
   const listed = [{ ratingKey: 'w1', title: 'Heat', year: 1995, type: 'movie' }];
   const calls = [];
@@ -276,7 +276,7 @@ test('watchlist: list, add and remove with the member token from /plex-link', as
   assert.ok(calls.some((c) => c.startsWith('PUT /actions/addToWatchlist')));
 
   await runBlock(plugin, 'unlink_account', ctx, { vars });
-  assert.equal(ctx.globalStore.get(`tok:${USER}`), undefined, '/plex-unlink deletes the token');
+  assert.equal(ctx.globalStore.get(`tok:${USER}`), undefined, '/plex unlink deletes the token');
 });
 
 test('links made before 1.2.0 (per bot) move to the global storage', async () => {

@@ -1,5 +1,5 @@
 {
-  "name": "jellyfin-play",
+  "name": "jellyfin play",
   "description": "Plays music from Jellyfin in your voice channel",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "jellyfin-play",
+          "command_name": "jellyfin play",
           "description": "Plays music from Jellyfin in your voice channel"
         },
         "position": {

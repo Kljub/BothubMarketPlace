@@ -2,7 +2,7 @@
 
 Who of your staff is on duty right now, on a live board in a channel.
 
-- `/duty-on [note]` 🟢, `/duty-idle [note]` 🟡, `/duty-off` 🔴.
+- `/duty on [note]` 🟢, `/duty idle [note]` 🟡, `/duty off` 🔴.
 - **Teams** (settings): e.g. Support and Admins, each with its role. Only
   members with a team role can set a status; the board lists each team with
   its members, on duty first, with "since" and the note.

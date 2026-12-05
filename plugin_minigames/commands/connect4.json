@@ -1,5 +1,5 @@
 {
-  "name": "connect4",
+  "name": "minigame connect4",
   "description": "Four in a row against a member (with a bet) or the bot",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "connect4",
+          "command_name": "minigame connect4",
           "description": "Four in a row against a member (with a bet) or the bot"
         },
         "position": {

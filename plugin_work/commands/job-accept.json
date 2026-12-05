@@ -1,5 +1,5 @@
 {
-  "name": "job-accept",
+  "name": "job accept",
   "description": "Takes a job",
   "graph": {
     "schemaVersion": 1,
@@ -9,7 +9,7 @@
         "type": "trigger.slash",
         "typeVersion": 1,
         "config": {
-          "command_name": "job-accept",
+          "command_name": "job accept",
           "description": "Takes a job"
         },
         "position": {

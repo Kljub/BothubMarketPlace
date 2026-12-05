@@ -1,7 +1,7 @@
 // Puzzles without a bet; solving one pays "puzzle_reward" (once per
-// cooldown, core.puzzleReward). /mastermind (crack a code of 4 colours in
-// 10 tries), /hangman (guess the word letter by letter, 6 mistakes),
-// /matchpairs (find the 10 pairs of 20 cards), /lightsout (switch off all
+// cooldown, core.puzzleReward). /minigame mastermind (crack a code of 4 colours in
+// 10 tries), /minigame hangman (guess the word letter by letter, 6 mistakes),
+// /minigame matchpairs (find the 10 pairs of 20 cards), /minigame lightsout (switch off all
 // 25 lights; a light toggles itself and its neighbours).
 import { endGame, loadGame, newGame, no, pick, puzzleReward, roll, saveGame, say, shuffle, who } from './core.js';
 import { setting } from './util.js';
