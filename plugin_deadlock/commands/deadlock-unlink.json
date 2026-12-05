@@ -1,0 +1,73 @@
+{
+  "name": "deadlock-unlink",
+  "description": "Remove a linked Steam account (empty: all)",
+  "graph": {
+    "schemaVersion": 1,
+    "nodes": [
+      {
+        "id": "trigger",
+        "type": "trigger.slash",
+        "typeVersion": 1,
+        "config": {
+          "command_name": "deadlock-unlink",
+          "description": "Remove a linked Steam account (empty: all)"
+        },
+        "position": {
+          "x": 400,
+          "y": 240
+        }
+      },
+      {
+        "id": "opt_account",
+        "type": "option.text",
+        "typeVersion": 1,
+        "config": {
+          "name": "account",
+          "description": "Number, name or profile link of the account (empty: all)",
+          "required": false,
+          "variable": "account"
+        },
+        "position": {
+          "x": 120,
+          "y": 40
+        }
+      },
+      {
+        "id": "step",
+        "type": "plugin.plugin_deadlock.link",
+        "typeVersion": 1,
+        "config": {
+          "action": "unlink",
+          "account": "{option_account}",
+          "variable": "deadlock"
+        },
+        "position": {
+          "x": 400,
+          "y": 420
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": {
+          "node": "opt_account",
+          "port": "option"
+        },
+        "to": {
+          "node": "trigger",
+          "port": "options"
+        }
+      },
+      {
+        "from": {
+          "node": "trigger",
+          "port": "next"
+        },
+        "to": {
+          "node": "step",
+          "port": "in"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "fields": [
+    {
+      "key": "language",
+      "type": "select",
+      "options": [
+        "en",
+        "de"
+      ],
+      "default": "en"
+    },
+    {
+      "key": "color",
+      "type": "color",
+      "default": "#c8a45c"
+    },
+    {
+      "key": "max_accounts",
+      "type": "number",
+      "min": 1,
+      "max": 5,
+      "default": 5,
+      "hint": true
+    },
+    {
+      "key": "match_count",
+      "type": "number",
+      "min": 3,
+      "max": 15,
+      "default": 8,
+      "hint": true
+    }
+  ]
+}

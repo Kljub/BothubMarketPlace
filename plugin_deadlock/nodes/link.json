@@ -1,0 +1,70 @@
+{
+  "category": "action",
+  "labelKey": "plugin.plugin_deadlock.node.link.label",
+  "descriptionKey": "plugin.plugin_deadlock.node.link.description",
+  "inputs": [
+    {
+      "name": "in",
+      "type": "flow",
+      "multiple": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "replied",
+      "type": "flow"
+    },
+    {
+      "name": "next",
+      "type": "flow"
+    },
+    {
+      "name": "not_found",
+      "type": "flow"
+    },
+    {
+      "name": "failed",
+      "type": "flow"
+    }
+  ],
+  "results": [
+    {
+      "suffix": "",
+      "labelKey": "plugin.plugin_deadlock.node.link.result"
+    },
+    {
+      "suffix": ".accountid",
+      "labelKey": "plugin.plugin_deadlock.node.link.result_accountid"
+    },
+    {
+      "suffix": ".count",
+      "labelKey": "plugin.plugin_deadlock.node.link.result_count"
+    },
+    {
+      "suffix": ".error",
+      "labelKey": "plugin.plugin_deadlock.node.link.result_error"
+    }
+  ],
+  "config": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "action": {
+        "type": "string",
+        "enum": [
+          "link",
+          "unlink"
+        ],
+        "default": "link"
+      },
+      "account": {
+        "type": "string",
+        "maxLength": 200
+      },
+      "variable": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_]{0,31}$"
+      }
+    }
+  }
+}

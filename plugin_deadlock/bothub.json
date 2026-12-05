@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "plugin_deadlock",
+  "name": "Deadlock Tracker",
+  "version": "1.0.0",
+  "description": "Stats of Valve's Deadlock: members link up to 5 Steam accounts, then /deadlock-stats shows rank, win rate, KDA and top heroes, /deadlock-matches the recent matches and /deadlock-leaderboard the server by rank (deadlock-api.com, no API key).",
+  "developer": {
+    "name": "BotHub"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": "🎯",
+  "category": "fun",
+  "sdk": {
+    "version": 1,
+    "permissions": [
+      "storage",
+      "http.outbound",
+      "discord.interactions.reply"
+    ]
+  },
+  "main": "index.js",
+  "commands": [
+    "commands/deadlock-link.json",
+    "commands/deadlock-unlink.json",
+    "commands/deadlock-stats.json",
+    "commands/deadlock-matches.json",
+    "commands/deadlock-leaderboard.json"
+  ],
+  "services": {
+    "hosts": [
+      "api.deadlock-api.com",
+      "steamcommunity.com"
+    ]
+  },
+  "nodes": [
+    "link",
+    "stats",
+    "matches",
+    "leaderboard"
+  ],
+  "dashboard": {
+    "settings": "dashboard/settings.json"
+  },
+  "lang": {
+    "en": "lang/en.json",
+    "de": "lang/de.json"
+  }
+}

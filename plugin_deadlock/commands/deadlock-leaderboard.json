@@ -1,0 +1,46 @@
+{
+  "name": "deadlock-leaderboard",
+  "description": "Linked members of this server by Deadlock rank",
+  "graph": {
+    "schemaVersion": 1,
+    "nodes": [
+      {
+        "id": "trigger",
+        "type": "trigger.slash",
+        "typeVersion": 1,
+        "config": {
+          "command_name": "deadlock-leaderboard",
+          "description": "Linked members of this server by Deadlock rank"
+        },
+        "position": {
+          "x": 400,
+          "y": 240
+        }
+      },
+      {
+        "id": "step",
+        "type": "plugin.plugin_deadlock.leaderboard",
+        "typeVersion": 1,
+        "config": {
+          "variable": "deadlock"
+        },
+        "position": {
+          "x": 400,
+          "y": 420
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": {
+          "node": "trigger",
+          "port": "next"
+        },
+        "to": {
+          "node": "step",
+          "port": "in"
+        }
+      }
+    ]
+  }
+}
