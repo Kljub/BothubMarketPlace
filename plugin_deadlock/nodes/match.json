@@ -1,0 +1,66 @@
+{
+  "category": "action",
+  "labelKey": "plugin.plugin_deadlock.node.match.label",
+  "descriptionKey": "plugin.plugin_deadlock.node.match.description",
+  "inputs": [
+    {
+      "name": "in",
+      "type": "flow",
+      "multiple": true
+    }
+  ],
+  "outputs": [
+    {
+      "name": "replied",
+      "type": "flow"
+    },
+    {
+      "name": "next",
+      "type": "flow"
+    },
+    {
+      "name": "not_found",
+      "type": "flow"
+    },
+    {
+      "name": "failed",
+      "type": "flow"
+    }
+  ],
+  "results": [
+    {
+      "suffix": "",
+      "labelKey": "plugin.plugin_deadlock.node.match.result"
+    },
+    {
+      "suffix": ".winner",
+      "labelKey": "plugin.plugin_deadlock.node.match.result_winner"
+    },
+    {
+      "suffix": ".duration",
+      "labelKey": "plugin.plugin_deadlock.node.match.result_duration"
+    },
+    {
+      "suffix": ".error",
+      "labelKey": "plugin.plugin_deadlock.node.match.result_error"
+    }
+  ],
+  "config": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "match": {
+        "type": "string",
+        "maxLength": 200
+      },
+      "player": {
+        "type": "string",
+        "maxLength": 200
+      },
+      "variable": {
+        "type": "string",
+        "pattern": "^[A-Za-z][A-Za-z0-9_]{0,31}$"
+      }
+    }
+  }
+}

@@ -17,7 +17,7 @@ Policies**.
 | 🧬 **BotLife** | A life simulator like BitLife: school, jobs, love, family, houses, crime and prison, death and the next generation, in a private panel | `/botlife play`, `/botlife profile`, `/botlife top` |
 | 🎰 **Casino** | Coinflip, dice, slots, roulette and blackjack with bets; payout rate (RTP) per bot | `/casino …` (5) |
 | 🕵️ **Criminal** | Rob another member's wallet, or a member's bank with a crew: chance, loot, fine and cooldown per bot | `/crime steal`, `/crime rob-bank` |
-| 🎯 **Deadlock Tracker** | Deadlock stats: members link up to 5 Steam accounts; rank, win rate, KDA, top heroes, recent matches, server leaderboard (deadlock-api.com, no key) | `/deadlock stats`, `/deadlock matches`, `/deadlock link` … (5) |
+| 🎯 **Deadlock Tracker** | Deadlock stats: members link up to 5 Steam accounts; rank, win rate, KDA, top heroes, recent matches, single matches with teams, timeline and build, server leaderboard (deadlock-api.com, no key) | `/deadlock stats`, `/deadlock matches`, `/deadlock match` … (6) |
 | 😀 **Emoji Manager** | Emoji menus and emoji uploads | `/emoji-menu …` (4) |
 | 🪼 **Jellyfin** | Jellyfin for Discord: search with posters, now playing, random picks, recommendations, Jellyseerr requests, Quick Connect linking with a role, favorites, music in voice, new-content notices | `/jellyfin …` (13) |
 | 🎮 **Minigames** | Dice duels, 5 dice, higher or lower, scratch cards, double or steal, mastermind, hangman, match pairs, lights out, begging, fishing | `/minigame …` (16) |

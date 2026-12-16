@@ -1,0 +1,98 @@
+{
+  "name": "deadlock match",
+  "description": "One Deadlock match by its ID",
+  "graph": {
+    "schemaVersion": 1,
+    "nodes": [
+      {
+        "id": "trigger",
+        "type": "trigger.slash",
+        "typeVersion": 1,
+        "config": {
+          "command_name": "deadlock match",
+          "description": "One Deadlock match by its ID: teams, timeline, build"
+        },
+        "position": {
+          "x": 400,
+          "y": 240
+        }
+      },
+      {
+        "id": "opt_match",
+        "type": "option.text",
+        "typeVersion": 1,
+        "config": {
+          "name": "id",
+          "description": "Match ID (shown in /deadlock matches)",
+          "required": true,
+          "variable": "id"
+        },
+        "position": {
+          "x": 380,
+          "y": 40
+        }
+      },
+      {
+        "id": "opt_player",
+        "type": "option.text",
+        "typeVersion": 1,
+        "config": {
+          "name": "player",
+          "description": "Player whose build to show (empty: your linked account in the match)",
+          "required": false,
+          "variable": "player"
+        },
+        "position": {
+          "x": 120,
+          "y": 40
+        }
+      },
+      {
+        "id": "step",
+        "type": "plugin.plugin_deadlock.match",
+        "typeVersion": 1,
+        "config": {
+          "match": "{option_id}",
+          "player": "{option_player}",
+          "variable": "deadlock"
+        },
+        "position": {
+          "x": 400,
+          "y": 420
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": {
+          "node": "opt_match",
+          "port": "option"
+        },
+        "to": {
+          "node": "trigger",
+          "port": "options"
+        }
+      },
+      {
+        "from": {
+          "node": "opt_player",
+          "port": "option"
+        },
+        "to": {
+          "node": "trigger",
+          "port": "options"
+        }
+      },
+      {
+        "from": {
+          "node": "trigger",
+          "port": "next"
+        },
+        "to": {
+          "node": "step",
+          "port": "in"
+        }
+      }
+    ]
+  }
+}

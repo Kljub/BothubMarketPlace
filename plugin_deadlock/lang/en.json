@@ -1,6 +1,6 @@
 {
   "plugin.plugin_deadlock.name": "Deadlock Tracker",
-  "plugin.plugin_deadlock.description": "Stats of Valve's Deadlock: members link up to 5 Steam accounts, then /deadlock stats shows rank, win rate, KDA and top heroes, /deadlock matches the recent matches and /deadlock leaderboard the server by rank (deadlock-api.com, no API key).",
+  "plugin.plugin_deadlock.description": "Stats of Valve's Deadlock: members link up to 5 Steam accounts, then /deadlock stats shows rank, win rate, KDA and top heroes, /deadlock matches the recent matches, /deadlock match one match with teams, timeline and build and /deadlock leaderboard the server by rank (deadlock-api.com, no API key).",
   "plugin.plugin_deadlock.setting.language": "Language",
   "plugin.plugin_deadlock.setting.language.en": "English",
   "plugin.plugin_deadlock.setting.language.de": "German",
@@ -58,5 +58,18 @@
   "plugin.plugin_deadlock.node.matches.port.failed": "Failed",
   "plugin.plugin_deadlock.node.leaderboard.port.replied": "Answered",
   "plugin.plugin_deadlock.node.leaderboard.port.next": "Done",
-  "plugin.plugin_deadlock.node.leaderboard.port.failed": "Failed"
+  "plugin.plugin_deadlock.node.leaderboard.port.failed": "Failed",
+  "plugin.plugin_deadlock.node.match.label": "Deadlock match",
+  "plugin.plugin_deadlock.node.match.description": "Loads one Deadlock match by its ID: teams, timeline and the build of one player.",
+  "plugin.plugin_deadlock.node.match.result": "Summary",
+  "plugin.plugin_deadlock.node.match.result_winner": "Winning team",
+  "plugin.plugin_deadlock.node.match.result_duration": "Duration",
+  "plugin.plugin_deadlock.node.match.result_error": "Error",
+  "plugin.plugin_deadlock.node.match.config.match": "Match ID",
+  "plugin.plugin_deadlock.node.match.config.player": "Player for the build (empty: your linked account in the match)",
+  "plugin.plugin_deadlock.node.match.config.variable": "Variable",
+  "plugin.plugin_deadlock.node.match.port.replied": "Answered",
+  "plugin.plugin_deadlock.node.match.port.next": "Done",
+  "plugin.plugin_deadlock.node.match.port.not_found": "Not found",
+  "plugin.plugin_deadlock.node.match.port.failed": "Failed"
 }

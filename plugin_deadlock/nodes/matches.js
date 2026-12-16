@@ -1,6 +1,7 @@
 // Node plugin.plugin_deadlock.matches (/deadlock matches): the recent matches
 // of a Deadlock player (typed, a member's or the caller's linked accounts, one
-// embed each): hero, K/D/A, souls, length, mode, result.
+// embed each): hero, K/D/A, souls, length, mode, result and the match ID
+// (for /deadlock match).
 // Results: '' (the lines of the first account), .count, .error.
 // Ports: replied, next, not_found, failed.
 import { DeadlockError, heroNames, matchHistory, profiles } from '../services/api.js';
@@ -36,6 +37,7 @@ export default async function matches(ctx, { config, vars, interaction }) {
       time: clock(m.seconds),
       mode: t(L, m.brawl ? 'mode.brawl' : `mode.${m.mode}`),
       when: `<t:${m.start}:R>`,
+      id: m.id,
     })).join('\n') || t(L, 'no_matches'));
     const color = String(setting(ctx, 'color', '#c8a45c'));
     await reply.send({

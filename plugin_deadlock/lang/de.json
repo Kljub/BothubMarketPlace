@@ -1,6 +1,6 @@
 {
   "plugin.plugin_deadlock.name": "Deadlock Tracker",
-  "plugin.plugin_deadlock.description": "Stats aus Valves Deadlock: Mitglieder verknüpfen bis zu 5 Steam-Konten, dann zeigt /deadlock stats Rang, Siegquote, KDA und Top-Helden, /deadlock matches die letzten Matches und /deadlock leaderboard den Server nach Rang (deadlock-api.com, kein API-Key).",
+  "plugin.plugin_deadlock.description": "Stats aus Valves Deadlock: Mitglieder verknüpfen bis zu 5 Steam-Konten, dann zeigt /deadlock stats Rang, Siegquote, KDA und Top-Helden, /deadlock matches die letzten Matches, /deadlock match ein Match mit Teams, Verlauf und Build und /deadlock leaderboard den Server nach Rang (deadlock-api.com, kein API-Key).",
   "plugin.plugin_deadlock.setting.language": "Sprache",
   "plugin.plugin_deadlock.setting.language.en": "Englisch",
   "plugin.plugin_deadlock.setting.language.de": "Deutsch",
@@ -58,5 +58,18 @@
   "plugin.plugin_deadlock.node.matches.port.failed": "Fehlgeschlagen",
   "plugin.plugin_deadlock.node.leaderboard.port.replied": "Beantwortet",
   "plugin.plugin_deadlock.node.leaderboard.port.next": "Fertig",
-  "plugin.plugin_deadlock.node.leaderboard.port.failed": "Fehlgeschlagen"
+  "plugin.plugin_deadlock.node.leaderboard.port.failed": "Fehlgeschlagen",
+  "plugin.plugin_deadlock.node.match.label": "Deadlock-Match",
+  "plugin.plugin_deadlock.node.match.description": "Lädt ein Deadlock-Match per ID: Teams, Verlauf und den Build eines Spielers.",
+  "plugin.plugin_deadlock.node.match.result": "Zusammenfassung",
+  "plugin.plugin_deadlock.node.match.result_winner": "Siegerteam",
+  "plugin.plugin_deadlock.node.match.result_duration": "Dauer",
+  "plugin.plugin_deadlock.node.match.result_error": "Fehler",
+  "plugin.plugin_deadlock.node.match.config.match": "Match-ID",
+  "plugin.plugin_deadlock.node.match.config.player": "Spieler für den Build (leer: dein verknüpftes Konto im Match)",
+  "plugin.plugin_deadlock.node.match.config.variable": "Variable",
+  "plugin.plugin_deadlock.node.match.port.replied": "Beantwortet",
+  "plugin.plugin_deadlock.node.match.port.next": "Fertig",
+  "plugin.plugin_deadlock.node.match.port.not_found": "Nicht gefunden",
+  "plugin.plugin_deadlock.node.match.port.failed": "Fehlgeschlagen"
 }

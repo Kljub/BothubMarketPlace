@@ -21,6 +21,28 @@ const RANKS = {
   [SMURF]: { badge: 71, rank: 7, subrank: 1, last_match: null },
 };
 const HEROES = { 1: 'Infernus', 64: 'Drifter' };
+const ITEMS = {
+  500: { type: 'upgrade', name: 'Headshot Booster', item_slot_type: 'weapon', item_tier: 1 },
+  501: { type: 'upgrade', name: 'Extra Stamina', item_slot_type: 'vitality', item_tier: 1 },
+  900: { type: 'ability', name: 'Kinetic Pulse' },
+};
+const fin = (dmg) => ({ player_damage: dmg, player_healing: 1200, player_damage_taken: 30000, level: 30 });
+/** The bulk metadata of one match (strings for enums, as the API sends them). */
+const MATCH = {
+  match_id: 155479099, start_time: '2026-12-16 18:54:37', winning_team: 'Team1', duration_s: 2354, match_mode: 'Ranked', game_mode: 'Normal',
+  banned_hero_ids: [1],
+  objectives: [
+    { team_objective: 'Tier1Lane1', team: 'Team0', destroyed_time_s: 548 },
+    { team_objective: 'Core', team: 'Team0', destroyed_time_s: 0 },
+    { team_objective: 'Titan', team: 'Team0', destroyed_time_s: 2350 },
+  ],
+  mid_boss: [{ team_killed: 'Team1', team_claimed: 'Team1', destroyed_time_s: 1709 }],
+  players: [
+    { account_id: MAIN, team: 'Team0', hero_id: 64, kills: 6, deaths: 8, assists: 15, net_worth: 42776, last_hits: 151, denies: 7, player_level: 34, final_stats: fin(44389),
+      items: [{ item_id: 900, game_time_s: 11, sold_time_s: 0 }, { item_id: 501, game_time_s: 300, sold_time_s: 0 }, { item_id: 500, game_time_s: 120, sold_time_s: 0 }, { item_id: 777, game_time_s: 60, sold_time_s: 900 }] },
+    { account_id: SMURF, team: 'Team1', hero_id: 1, kills: 12, deaths: 3, assists: 9, net_worth: 51000, last_hits: 200, denies: 2, player_level: 36, final_stats: fin(60000), items: [] },
+  ],
+};
 
 /** A fake deadlock-api.com and steamcommunity.com. */
 const web = (seen = []) => ({
@@ -48,6 +70,9 @@ const web = (seen = []) => ({
         { match_id: 11, hero_id: 64, start_time: 1796255011, game_mode: 1, match_mode: 4, player_team: 0, match_result: 0, player_match_outcome: 1, player_kills: 14, player_deaths: 8, player_assists: 7, net_worth: 58194, last_hits: 198, match_duration_s: 2679 },
       ] };
     }
+    if (path === '/v1/matches/metadata') return { json: Number(req.query.match_ids) === MATCH.match_id ? [MATCH] : [] };
+    const item = /^\/v1\/assets\/items\/(\d+)$/.exec(path);
+    if (item) return ITEMS[item[1]] ? { json: { id: Number(item[1]), ...ITEMS[item[1]] } } : { status: 404, json: {} };
     const hero = /^\/v1\/assets\/heroes\/(\d+)$/.exec(path);
     if (hero) return HEROES[hero[1]] ? { json: { id: Number(hero[1]), name: HEROES[hero[1]] } } : { status: 404, json: {} };
     return { status: 404, json: {} };
@@ -137,7 +162,7 @@ test('matches: lines with hero, K/D/A, souls, mode; German texts', async () => {
   const embed = ctx.answers.at(-1).message.embeds[0];
   assert.match(embed.title, /Letzte Matches: NightShade/);
   const [first, second] = embed.description.split('\n');
-  assert.match(first, /^🟩 \*\*Drifter\*\* · 14\/8\/7 · 58\.2k Souls · 44:39 · Ranked/);
+  assert.match(first, /^🟩 \*\*Drifter\*\* · 14\/8\/7 · 58\.2k Souls · 44:39 · Ranked .* · `11`$/);
   assert.match(second, /^🟥 .*Unranked/);
   assert.equal(embed.footer.text.split(' ')[0], '1-1');
 });
@@ -155,4 +180,36 @@ test('leaderboard: linked accounts by rank in one request', async () => {
   assert.match(lines[0], /^🥇 <@333333333333333333> · Smurfy — \*\*Emissary 1\*\*/);
   assert.match(lines[1], /^🥈 <@222222222222222222> · NightShade — \*\*Sentinel 2\*\*/);
   assert.equal(seen.length, 1);
+});
+
+test('match: teams, timeline and the build of the caller in it', async () => {
+  const ctx = ctxWith();
+  await runBlock(plugin, 'link', ctx, { config: { action: 'link', account: String(MAIN) }, vars: vars() });
+  const out = await runBlock(plugin, 'match', ctx, { config: { match: 'https://example.com/match/155479099' }, vars: vars(), interaction: 'x-1' });
+  assert.equal(out.port, 'replied');
+  assert.deepEqual([out.results['.winner'], out.results['.duration']], ['Sapphire Flame', '39:14']);
+  const embed = ctx.answers.at(-1).message.embeds[0];
+  assert.match(embed.title, /Match 155479099/);
+  assert.match(embed.description, /Ranked · 39:14 · <t:1797447277:f>/);
+  assert.match(embed.description, /Bans: Infernus/);
+  assert.match(embed.fields[0].name, /^🟧 Amber Hand · 42\.8k souls · 6 kills$/);
+  assert.match(embed.fields[0].value, /^▸ \*\*Drifter\*\* NightShade · 6\/8\/15 · 42\.8k · 44\.4k dmg$/);
+  assert.match(embed.fields[1].name, /Sapphire Flame 🏆/);
+  assert.equal(embed.fields[2].value, '`9:08` 🟧 Amber Hand loses a Guardian\n`28:29` 🟦 Sapphire Flame takes the Rejuvenator\n`39:10` 🟧 Amber Hand loses the Patron');
+  assert.match(embed.fields[3].name, /🟥 NightShade · Drifter/);
+  assert.match(embed.fields[3].value, /\*\*Build:\*\* Headshot Booster \(2:00\) · Extra Stamina \(5:00\)$/, 'shop items only, in buy order, sold ones left out');
+  assert.equal(await ctx.storage.get('item:900'), '-', 'abilities are cached as no item');
+});
+
+test('match: typed player, unknown and bad IDs', async () => {
+  const ctx = ctxWith({ config: { language: 'de' } });
+  let out = await runBlock(plugin, 'match', ctx, { config: { match: '155479099', player: String(SMURF) }, vars: vars(), interaction: 'x-2' });
+  const embed = ctx.answers.at(-1).message.embeds[0];
+  assert.match(embed.fields.at(-1).name, /🟩 Smurfy · Infernus/);
+  assert.match(embed.fields[2].value, /Amber Hand verliert einen Guardian/);
+  out = await runBlock(plugin, 'match', ctx, { config: { match: '42' }, vars: vars() });
+  assert.equal(out.port, 'failed');
+  assert.match(out.results['.error'], /keine Daten zu Match 42/);
+  out = await runBlock(plugin, 'match', ctx, { config: { match: 'abc' }, vars: vars() });
+  assert.match(out.results['.error'], /keine Match-ID/);
 });
