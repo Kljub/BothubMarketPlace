@@ -431,9 +431,16 @@
       "version": "1.0.0",
       "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_deadlock-1.0.0/plugin_deadlock-1.0.0.zip",
       "sha256": "ed46998a12f822fa95ff53f7af7b2c7c8a1ecabb5ec8c336d3a967f8c909862e",
-      "size": 24265,
+      "size": 24265
+    },
+    {
+      "id": "plugin_deadlock",
+      "version": "1.1.0",
+      "url": "https://github.com/Kljub/BothubMarketPlace/releases/download/plugin_deadlock-1.1.0/plugin_deadlock-1.1.0.zip",
+      "sha256": "cc74242791e6f18f6636cc78fbc13a3c1edc74ce71d565a50b9770e26798dc58",
+      "size": 30766,
       "name": "Deadlock Tracker",
-      "description": "Stats of Valve's Deadlock: members link up to 5 Steam accounts, then /deadlock stats shows rank, win rate, KDA and top heroes, /deadlock matches the recent matches and /deadlock leaderboard the server by rank (deadlock-api.com, no API key).",
+      "description": "Stats of Valve's Deadlock: members link up to 5 Steam accounts, then /deadlock stats shows rank, win rate, KDA and top heroes, /deadlock matches the recent matches, /deadlock match one match with teams, timeline and build and /deadlock leaderboard the server by rank (deadlock-api.com, no API key).",
       "developer": {
         "name": "BotHub"
       },
@@ -449,10 +456,10 @@
         ]
       },
       "layers": {
-        "commands": 5,
+        "commands": 6,
         "events": 0,
         "services": 0,
-        "nodes": 4,
+        "nodes": 5,
         "dashboard": 1
       },
       "voice": false
